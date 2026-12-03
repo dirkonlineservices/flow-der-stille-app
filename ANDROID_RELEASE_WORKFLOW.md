@@ -108,6 +108,19 @@ Das fertige Bundle liegt dann automatisch unter:
 
 ---
 
+## ⚠️ Lesson learned (2026-12-03): uploading is not submitting
+
+Version 5.3.8 (107) was uploaded on 2026-11-22. It then sat as a **draft** until 2026-12-03, and Android kept running 5.3.7 from 15.11. Two things were missing:
+
+1. **Send it for review.** After you save the release, open **Veröffentlichungen – Übersicht**. Click **"Änderungen zur Überprüfung einreichen"** and confirm. Then check that the page shows "Änderungen, die überprüft werden".
+2. **Pass the pre-checks.** If the page shows "1 Problem ansehen", fix that item first. In this case the **trader status declaration at app level** (EU DSA) was missing. Its settings: "Ja, mein Händlerstatus gilt für diese App"; terms URL `https://www.flow-der-stille.de/agb`. It is now saved for this app.
+
+Also commit the versionCode bump in the repo every time. 107 had been uploaded but the repo still said 106. Next free number after 5.3.9: **109**.
+
+Play Console runs in the Chrome account of the Flow der Stille developer account (`/console/u/1/`). The private googlemail account has no developer account.
+
+---
+
 ## 📋 Antigravity-Prompt zum Wiederverwenden
 
 Wenn du beim nächsten Mal Antigravity bitten möchtest, das Release vorzubereiten, kannst du folgenden Prompt verwenden:
