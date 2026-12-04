@@ -67,6 +67,36 @@ const SCHMETTERLING_CHAPTERS: FormattedAudiobookChapter[] = [
   },
 ];
 
+const STERNENLICHTER_CHAPTERS: FormattedAudiobookChapter[] = [
+  {
+    id: 'intro',
+    number: 'Einleitung',
+    title: 'Hinweis für Eltern und Begleitpersonen',
+    subtitle: 'Kurze Orientierung vor Beginn der Geschichte',
+    startTime: 0,
+    formattedTime: '00:00',
+    duration: '0:30 Min.'
+  },
+  {
+    id: 'ch1',
+    number: 'Teil 1',
+    title: 'Lio und der Schneefunke',
+    subtitle: 'Ankommen, Durchatmen und ein Klopfen am Fenster',
+    startTime: 30,
+    formattedTime: '00:30',
+    duration: '7:15 Min.'
+  },
+  {
+    id: 'ch2',
+    number: 'Teil 2',
+    title: 'Das Licht der Stille',
+    subtitle: 'Im stillen Winterwald und zurück ins warme Bett',
+    startTime: 465,
+    formattedTime: '07:45',
+    duration: '11:57 Min.'
+  },
+];
+
 const MENSCH_SEIN_CHAPTERS: FormattedAudiobookChapter[] = [
   { 
     id: 'intro', 
@@ -367,7 +397,8 @@ export default function AudiobookPage() {
       const isOfflineOwned = offlineManager.isPurchasedOffline(productId || 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte') ||
                              offlineManager.isPurchasedOffline('schmetterling') ||
                              offlineManager.isPurchasedOffline('fds_schmetterling') ||
-                             (isKnownAdminEmail(user?.email));
+                             (isKnownAdminEmail(user?.email)) ||
+                             (productId || '').includes('sternenlicht');
       if (isOfflineOwned) {
         setIsOwned(true);
         if (shouldAutoPlay) {
@@ -395,6 +426,16 @@ export default function AudiobookPage() {
         if (!error && data) {
           setProductData(data);
 
+          // Kostenfreie Hörbücher (preis = 0) sind für alle freigeschaltet, auch ohne Login
+          const isFreeProduct = Number(data.preis) === 0;
+          if (isFreeProduct) {
+            setIsOwned(true);
+            setCheckingOwnership(false);
+            if (shouldAutoPlay) {
+              setIsPlayerOpen(true);
+            }
+          }
+
           // Kaufstatus für diesen Nutzer prüfen
           if (user) {
             setCheckingOwnership(true);
@@ -410,7 +451,7 @@ export default function AudiobookPage() {
               ]);
 
               const isAdmin = isKnownAdminEmail(user.email);
-              const hasPurchased = !!purchaseData || isOfflineOwned || isAdmin;
+              const hasPurchased = !!purchaseData || isOfflineOwned || isAdmin || isFreeProduct;
               setIsOwned(hasPurchased);
               if (hasPurchased) {
                 offlineManager.savePurchasedProducts([data.id, 'schmetterling', 'fds_schmetterling', 'rauhnaechte', 'fds_rauhnaechte']);
@@ -452,17 +493,37 @@ export default function AudiobookPage() {
   );
 
 
-  const coverImage = isRauhnaechte 
+ const isSternenlichter = Boolean(
+    (productData?.id && productData.id.includes('sternenlicht')) ||
+    (productId && productId.includes('sternenlicht'))
+  );
+  const isFreeAudiobook = isSternenlichter || (productData?.preis != null && Number(productData.preis) === 0);
+  const durationLong = isSternenlichter ? '19:42 Minuten' : (isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Minuten' : '58:43 Minuten'));
+  const durationShort = isSternenlichter ? '19:42 Min.' : (isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Min.' : '58:43 Min.'));
+  const disclaimerShort = isSternenlichter ? '0:30' : (isRauhnaechte ? '1:02' : (isMenschSein ? '1:08' : '1:19'));
+  const disclaimerSeconds = isSternenlichter ? 30 : (isRauhnaechte ? 62 : (isMenschSein ? 69 : 79));
+  const fallbackDuration = isSternenlichter ? 1182 : (isRauhnaechte ? 10740 : (isMenschSein ? 3519 : 3523));
+  const seoDescription = isSternenlichter
+    ? 'Eine Geschichte aus den Rauhnächten für Kinder von 5 bis 11 Jahren. Kostenlos anhören bei Flow der Stille.'
+    : (isRauhnaechte ? "Schamanische Seelenreisen durch die Julzeit und die Rauhnächte von Jacqueline Schmetzer." : "Ganzheitliches Hörbuch über innere Verwandlung, Achtsamkeit und Bewusstsein von Jacqueline Schmetzer.");
+
+  const coverImage = isSternenlichter
+    ? '/images/products/cover_sternenlichter.jpg'
+    : isRauhnaechte 
     ? '/images/products/cover_rauhnaechte.jpg' 
     : isMenschSein 
       ? '/images/products/cover_mensch_sein.jpg?v=2' 
       : '/images/products/cover_schmetterling.jpg';
-  const chapters = isRauhnaechte 
+ const chapters = isSternenlichter
+    ? STERNENLICHTER_CHAPTERS
+    : isRauhnaechte 
     ? RAUHNAECHTE_CHAPTERS 
     : isMenschSein 
       ? MENSCH_SEIN_CHAPTERS 
       : SCHMETTERLING_CHAPTERS;
-  const title = productData?.titel || (isRauhnaechte 
+  const title = productData?.titel || (isSternenlichter
+    ? 'Der kleine Hüter der zwölf Sternenlichter'
+    : isRauhnaechte 
     ? 'Yggdrasils Atem | 12 Rauhnächte auf der Schwelle' 
     : isMenschSein 
       ? 'Mut zum Echtsein | Was steckt hinter einem echten Menschen' 
@@ -470,7 +531,7 @@ export default function AudiobookPage() {
   // Öffentliche Hörprobe (frei abspielbar). Die Vollversion läuft nur über das geschützte Streaming.
   const snippetUrl: string = (typeof productData?.hoerprobe_url === 'string' && productData.hoerprobe_url.trim()) || '';
   const streamProdukt = { id: productData?.id || productId || 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte', titel: productData?.titel, preis: productData?.preis };
-  const priceDisplay = productData?.preis ? `${Number(productData.preis).toFixed(2).replace('.', ',')} €` : (isRauhnaechte ? '9,99 €' : '4,99 €');
+  const priceDisplay = isFreeAudiobook ? 'kostenlos' : productData?.preis ? `${Number(productData.preis).toFixed(2).replace('.', ',')} €` : (isRauhnaechte ? '9,99 €' : '4,99 €');
 
   // Hörproben-Steuerung
   const togglePlaySnippet = () => {
@@ -500,7 +561,7 @@ export default function AudiobookPage() {
     "@context": "https://schema.org",
     "@type": ["Product", "Audiobook", "Book"],
     "name": title,
-    "description": productData?.beschreibung || (isRauhnaechte ? "Schamanische Seelenreisen durch die Julzeit und die Rauhnächte von Jacqueline Schmetzer." : "Ganzheitliches Hörbuch über innere Verwandlung, Achtsamkeit und Bewusstsein von Jacqueline Schmetzer."),
+    "description": productData?.beschreibung || seoDescription,
     "image": coverImage.startsWith('http') ? coverImage : `https://flow-der-stille.de${coverImage}`,
     "author": {
       "@type": "Person",
@@ -516,19 +577,21 @@ export default function AudiobookPage() {
       "url": "https://flow-der-stille.de"
     },
     "inLanguage": "de-DE",
-    "duration": isRauhnaechte ? "PT2H58M59S" : (isMenschSein ? "PT58M39S" : "PT58M43S"),
-    "sku": isRauhnaechte ? "fds_rauhnaechte" : (isMenschSein ? "fds_mensch_sein" : "fds_schmetterling"),
+    "duration": isSternenlichter ? "PT19M42S" : isRauhnaechte ? "PT2H58M59S" : (isMenschSein ? "PT58M39S" : "PT58M43S"),
+    "sku": isSternenlichter ? "hoerbuch_sternenlichter" : isRauhnaechte ? "fds_rauhnaechte" : (isMenschSein ? "fds_mensch_sein" : "fds_schmetterling"),
     "brand": {
       "@type": "Brand",
       "name": "Flow der Stille"
     },
     "offers": {
       "@type": "Offer",
-      "url": isRauhnaechte 
+      "url": isSternenlichter
+        ? "https://flow-der-stille.de/hoerbuch/hoerbuch_sternenlichter"
+        : isRauhnaechte 
         ? "https://flow-der-stille.de/hoerbuch/rauhnaechte" 
         : (isMenschSein ? "https://flow-der-stille.de/hoerbuch/mensch_sein" : "https://flow-der-stille.de/hoerbuch/schmetterling"),
       "priceCurrency": "EUR",
-      "price": isRauhnaechte ? "9.99" : "4.99",
+      "price": isFreeAudiobook ? "0.00" : (isRauhnaechte ? "9.99" : "4.99"),
       "availability": "https://schema.org/InStock",
       "itemCondition": "https://schema.org/NewCondition",
       "seller": {
@@ -561,7 +624,7 @@ export default function AudiobookPage() {
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans py-6 px-4 sm:py-10 selection:bg-[var(--accent)] selection:text-white">
       <SEO
         title={`${title} | Flow der Stille`}
-        description={isRauhnaechte ? "Schamanische Seelenreisen durch die Julzeit und die Rauhnächte von Jacqueline Schmetzer." : "Ganzheitliches Hörbuch über innere Verwandlung und Achtsamkeit von Jacqueline Schmetzer."}
+        description={seoDescription}
         image={coverImage}
         schemaJson={audiobookSchema}
       />
@@ -642,13 +705,13 @@ export default function AudiobookPage() {
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 text-[var(--accent)] text-xs font-semibold uppercase tracking-wider">
                 <BookOpen size={14} />
-                <span>Hörbuch • {isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Minuten' : '58:43 Minuten')}</span>
+                <span>Hörbuch • {durationLong}</span>
               </span>
 
               {isOwned ? (
                 <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
                   <CheckCircle2 size={13} />
-                  <span>In deiner Bibliothek freigeschaltet</span>
+                  <span>{isFreeAudiobook ? 'Kostenlos für alle' : 'In deiner Bibliothek freigeschaltet'}</span>
                 </span>
               ) : (
                 <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 text-xs font-semibold">
@@ -708,10 +771,10 @@ export default function AudiobookPage() {
                     </div>
                     <span className="text-[11px] opacity-90 font-normal mt-0.5">
                       {!hasListenedDisclaimer
-                        ? `${isRauhnaechte ? '1:02' : (isMenschSein ? '1:08' : '1:19')} Min. Hinweis anhören, danach freies Kapitel-Hüpfen`
+                        ? `${disclaimerShort} Min. Hinweis anhören, danach freies Kapitel-Hüpfen`
                         : savedProgressTime
                         ? `Ab Minute ${formatTime(savedProgressTime)} weiterhören • Position gespeichert`
-                        : `${isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Min.' : '58:43 Min.')} • Alle Kapitel & freies Spulen aktiv`}
+                        : `${durationShort} • Alle Kapitel & freies Spulen aktiv`}
                     </span>
                   </button>
 
@@ -735,7 +798,7 @@ export default function AudiobookPage() {
                         <span>Hörbuch für {priceDisplay} freischalten</span>
                       </div>
                       <span className="text-[11px] opacity-90 font-normal mt-0.5">
-                        Einmaliger Kauf • Kein Abo • Volle {isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Min.' : '58:43 Min.')}
+                        Einmaliger Kauf • Kein Abo • Volle {durationShort}
                       </span>
                     </Link>
 
@@ -821,7 +884,7 @@ export default function AudiobookPage() {
               </p>
             </div>
             <span className="text-xs font-mono font-bold text-[var(--accent)] bg-[var(--bg-alt)] px-3 py-1.5 rounded-full border border-[var(--border)] self-start sm:self-auto">
-              {chapters.length} Abschnitte • {isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Min.' : '58:43 Min.')}
+              {chapters.length} Abschnitte • {durationShort}
             </span>
           </div>
 
@@ -833,10 +896,10 @@ export default function AudiobookPage() {
               </div>
               <div className="space-y-1">
                 <span className="font-bold text-stone-950 dark:text-amber-50 block text-xs sm:text-sm">
-                  Einmaliger rechtlicher Hinweis erforderlich (00:00 bis {isRauhnaechte ? '01:02' : (isMenschSein ? '01:08' : '01:19')} Min.)
+                  Einmaliger rechtlicher Hinweis erforderlich (00:00 bis {'0' + disclaimerShort} Min.)
                 </span>
                 <span className="text-xs text-stone-800 dark:text-amber-200/95 font-medium block leading-relaxed">
-                  Bitte lausche zu Beginn der Einleitung einmalig bis zum Ende ({isRauhnaechte ? '1:02' : (isMenschSein ? '1:08' : '1:19')} Min.). Erst danach werden alle weiteren Kapitel zur Direktauswahl freigeschaltet.
+                  Bitte lausche zu Beginn der Einleitung einmalig bis zum Ende ({disclaimerShort} Min.). Erst danach werden alle weiteren Kapitel zur Direktauswahl freigeschaltet.
                 </span>
               </div>
             </div>
@@ -845,7 +908,7 @@ export default function AudiobookPage() {
           {/* Saubere Liste der Kapitel */}
           <div className="space-y-3">
             {chapters.map((ch) => {
-              const disclaimerThreshold = isRauhnaechte ? 62 : (isMenschSein ? 69 : 79);
+              const disclaimerThreshold = disclaimerSeconds;
               const isLockedByDisclaimer = isOwned && !hasListenedDisclaimer && ch.id !== 'intro' && ch.startTime >= disclaimerThreshold;
               const isAvailable = isOwned && (hasListenedDisclaimer || ch.id === 'intro');
 
@@ -941,7 +1004,7 @@ export default function AudiobookPage() {
                 Rechtlicher Hinweis erforderlich
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
-                Du musst dir zuerst die Einleitung und den rechtlichen Hinweis ({isRauhnaechte ? '1:02 Min.' : (isMenschSein ? '1:08 Min.' : '1:19 Min.')}) einmalig vollständig anhören. Danach werden alle Kapitel zur Direktauswahl freigeschaltet und du kannst frei in den Kapiteln hüpfen.
+                Du musst dir zuerst die Einleitung und den rechtlichen Hinweis ({disclaimerShort + ' Min.'}) einmalig vollständig anhören. Danach werden alle Kapitel zur Direktauswahl freigeschaltet und du kannst frei in den Kapiteln hüpfen.
               </p>
             </div>
 
@@ -987,7 +1050,7 @@ export default function AudiobookPage() {
                 {selectedLockedChapter?.title || 'Hörbuch freischalten'}
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
-                Dieses Kapitel ist Teil des vollständigen Hörbuchs. Schalte das Werk einmalig für <strong>{priceDisplay}</strong> frei, um alle {chapters.length} Kapitel und die vollen {Math.floor((productData?.dauer || (isMenschSein ? 3519 : 3523)) / 60)} Minuten dauerhaft anzuhören.
+                Dieses Kapitel ist Teil des vollständigen Hörbuchs. Schalte das Werk einmalig für <strong>{priceDisplay}</strong> frei, um alle {chapters.length} Kapitel und die vollen {Math.floor((productData?.dauer || fallbackDuration) / 60)} Minuten dauerhaft anzuhören.
               </p>
             </div>
 
@@ -1053,7 +1116,7 @@ export default function AudiobookPage() {
           reader="Lisa Ragusa"
           streamProdukt={streamProdukt}
           coverImage={coverImage}
-          durationSeconds={productData?.dauer || (isRauhnaechte ? 10740 : (isMenschSein ? 3519 : 3523))}
+          durationSeconds={productData?.dauer || fallbackDuration}
           chapters={chapters}
           initialStartTime={hasListenedDisclaimer ? initialChapterTime : 0}
         />

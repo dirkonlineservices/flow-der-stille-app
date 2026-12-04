@@ -711,6 +711,74 @@ export default function AudiobooksHub() {
               </div>
             </div>
           </div>
+
+          {/* Werk 4: Der kleine Hüter der zwölf Sternenlichter (kostenlose Kindergeschichte) */}
+          <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-10 border border-[var(--border)] shadow-xl flex flex-col md:flex-row gap-8 items-center relative">
+            <div className="absolute top-4 right-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 border border-[var(--accent)]/30 text-[var(--accent)] text-xs font-semibold">
+              <Gift size={12} />
+              <span>Kostenlos · Für Kinder</span>
+            </div>
+
+            <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
+              <img
+                src="/images/products/cover_sternenlichter.jpg"
+                alt="Hörbuch Cover: Der kleine Hüter der zwölf Sternenlichter"
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
+            </div>
+
+            <div className="space-y-4 flex-1 text-center md:text-left">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs font-mono text-[var(--text-muted)]">
+                <Clock size={13} className="text-[var(--accent)]" />
+                <span>19:42 Minuten | Für Kinder von 5 bis 11 Jahren</span>
+              </div>
+
+              <h3 className="font-serif font-bold text-2xl text-[var(--text-main)] leading-tight">
+                Der kleine Hüter der zwölf Sternenlichter
+              </h3>
+
+              <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
+                Am Abend nach dem Weihnachtsfest klopft ein kleiner Schneefunke an Lios Fenster. Die Rauhnächte beginnen, und das erste der zwölf Sternenlichter am Himmel ist ganz schwach geworden. Gemeinsam gehen die beiden in den stillen Winterwald, um es wieder zum Leuchten zu bringen. Eine warme Geschichte zum Zuhören und Einschlafen, gesprochen von Lisa Ragusa.
+              </p>
+
+              <div className="bg-[var(--bg-alt)] rounded-2xl p-4 border border-[var(--border)] text-left space-y-2 text-xs">
+                <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
+                  <Sparkles size={14} className="text-[var(--accent)]" />
+                  <span>Was die Geschichte schenkt</span>
+                </div>
+                <ul className="space-y-1 text-[11px] text-[var(--text-muted)] pl-5 list-disc">
+                  <li>Ein ruhiges Einstiegsritual mit Atmen und Ankommen</li>
+                  <li>Die Rauhnächte kindgerecht und liebevoll erzählt</li>
+                  <li>Das Alte loslassen und einen Wunsch für das neue Jahr pflanzen</li>
+                  <li>Sanfte Musik mit Glockenspiel, ideal vor dem Schlafengehen</li>
+                </ul>
+              </div>
+
+              <div className="pt-3 flex flex-col sm:flex-row items-center gap-3">
+                <div className="text-center sm:text-left">
+                  <div className="text-2xl font-bold text-[var(--text-main)] whitespace-nowrap">0&nbsp;€</div>
+                  <div className="text-[11px] text-[var(--text-muted)]">Kostenlos · Ohne Anmeldung</div>
+                </div>
+
+                <Link
+                  to="/hoerbuch/hoerbuch_sternenlichter?play=true"
+                  className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <Play size={16} className="fill-white" />
+                  <span>Geschichte kostenlos anhören</span>
+                </Link>
+
+                <Link
+                  to="/hoerbuch/hoerbuch_sternenlichter"
+                  className="w-full sm:w-auto py-3.5 px-5 rounded-2xl bg-[var(--bg-alt)] hover:bg-[var(--border)] text-[var(--text-main)] font-semibold text-xs border border-[var(--border)] transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+                >
+                  <BookOpen size={14} />
+                  <span>Details und Kapitel</span>
+                </Link>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

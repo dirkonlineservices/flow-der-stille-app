@@ -274,6 +274,26 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "play_store_id": "fds_rauhnaechte",
     "hoerprobe_url": "https://audio.flow-der-stille.de/hoerprobe/Hoerprobe-Rauhnaechte-Yggdrasils-Atem.mp3",
     "is_active": true
+  },
+  {
+    "id": "hoerbuch_sternenlichter",
+    "titel": "Der kleine Hüter der zwölf Sternenlichter",
+    "beschreibung": "Eine Geschichte aus den Rauhnächten für Kinder von 5 bis 11 Jahren.\nAm Abend nach dem Weihnachtsfest klopft ein kleiner Schneefunke an Lios Fenster. Das erste der zwölf Sternenlichter am Himmel ist ganz schwach geworden, und gemeinsam gehen die beiden in den stillen Winterwald, um es wieder zum Leuchten zu bringen. Eine warme Geschichte zum Zuhören und Einschlafen.",
+    "kategorie": "Hörbuch",
+    "created_at": "2026-12-04T08:00:00+00:00",
+    "preis": 0,
+    "waehrung": "EUR",
+    "dauer": 1182,
+    "highlights": [
+      "Kostenlos für alle",
+      "Für Kinder von 5 bis 11 Jahren",
+      "Ruhiges Einstiegsritual mit Atmen und Ankommen",
+      "Sanfte Musik mit Glockenspiel"
+    ],
+    "audio_hinweis": "Audio-Hinweis: Gesprochen von Lisa Ragusa, Hintergrundmusik mit KI-Unterstützung erstellt.",
+    "play_store_id": null,
+    "hoerprobe_url": null,
+    "is_active": true
   }
 ];
 
@@ -370,6 +390,9 @@ export function getProductCoverImage(prod: any): string {
   const title = (prod.titel || '').toLowerCase();
   const kat = (prod.kategorie || '').toLowerCase();
 
+  if (id.includes('sternenlicht') || title.includes('sternenlicht')) {
+    return '/images/products/cover_sternenlichter.jpg';
+  }
   if (id.includes('rauhnaechte') || id.includes('raunacht') || id.includes('rauhn') || title.includes('rauhn') || title.includes('yggdrasil')) {
     return '/images/products/cover_rauhnaechte.jpg';
   }
