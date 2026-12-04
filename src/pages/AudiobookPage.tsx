@@ -547,10 +547,9 @@ export default function AudiobookPage() {
     "name": title,
     "description": productData?.beschreibung || seoDescription,
     "image": coverImage.startsWith('http') ? coverImage : `https://flow-der-stille.de${coverImage}`,
-    "author": {
-      "@type": "Person",
-      "name": "Jacqueline Schmetzer"
-    },
+    "author": isSternenlichter
+      ? [{ "@type": "Person", "name": "Jacqueline Schmetzer" }, { "@type": "Person", "name": "Lisa Ragusa" }]
+      : { "@type": "Person", "name": "Jacqueline Schmetzer" },
     "readBy": {
       "@type": "Person",
       "name": "Lisa Ragusa"
@@ -710,7 +709,7 @@ export default function AudiobookPage() {
             </h1>
 
             <p className="text-xs text-[var(--text-muted)] font-medium">
-              Autorin: <strong className="text-[var(--text-main)]">Jacqueline Schmetzer</strong> • Sprecherin: <strong className="text-[var(--text-main)]">Lisa Ragusa</strong>
+              {isSternenlichter ? 'Autorinnen' : 'Autorin'}: <strong className="text-[var(--text-main)]">{isSternenlichter ? 'Jacqueline Schmetzer und Lisa Ragusa' : 'Jacqueline Schmetzer'}</strong> • Sprecherin: <strong className="text-[var(--text-main)]">Lisa Ragusa</strong>
             </p>
 
             <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed whitespace-pre-line">
@@ -1096,7 +1095,7 @@ export default function AudiobookPage() {
           }}
           productId={productData?.id || productId}
           title={title}
-          author="Jacqueline Schmetzer"
+          author={isSternenlichter ? "Jacqueline Schmetzer und Lisa Ragusa" : "Jacqueline Schmetzer"}
           reader="Lisa Ragusa"
           streamProdukt={streamProdukt}
           coverImage={coverImage}
