@@ -41,6 +41,8 @@ interface Props {
   durationSeconds?: number; // z. B. 3523 für 58:43 Min
   chapters?: AudiobookChapter[];
   initialStartTime?: number;
+  /** true: no legal notice at the start, free seeking from second 0 */
+  noDisclaimer?: boolean;
 }
 
 const DEFAULT_CHAPTERS: AudiobookChapter[] = [
@@ -92,7 +94,8 @@ export function AudiobookPlayerModal({
   streamProdukt,
   durationSeconds = 3523,
   chapters = DEFAULT_CHAPTERS,
-  initialStartTime
+  initialStartTime,
+  noDisclaimer = false
 }: Props) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const milestonesRef = useRef({ 25: false, 50: false, 75: false, 100: false });
@@ -112,6 +115,7 @@ export function AudiobookPlayerModal({
   const DISCLAIMER_DURATION = (chapters.length > 1 && chapters[1]?.startTime) ? chapters[1].startTime : 79;
   const DISCLAIMER_KEY = `fds_audiobook_disclaimer_listened_${productId}`;
   const [hasListenedDisclaimer, setHasListenedDisclaimer] = useState<boolean>(() => {
+    if (noDisclaimer) return true;
     try {
       return typeof window !== 'undefined' && window.localStorage?.getItem(DISCLAIMER_KEY) === 'true';
     } catch {
@@ -144,7 +148,7 @@ export function AudiobookPlayerModal({
 
     let isMounted = true;
 
-    const isDisclaimerListened = localStorage.getItem(DISCLAIMER_KEY) === 'true';
+    const isDisclaimerListened = noDisclaimer || localStorage.getItem(DISCLAIMER_KEY) === 'true';
 
     // Falls initialStartTime explizit mitgegeben wurde (z.B. Klick auf ein Kapitel) und Disclaimer gehört
     if (typeof initialStartTime === 'number' && initialStartTime > 0 && isDisclaimerListened) {
@@ -321,7 +325,7 @@ export function AudiobookPlayerModal({
       const targetPos = (typeof initialStartTime === 'number' && initialStartTime > 0)
         ? initialStartTime
         : savedPosition;
-      const isDisclaimerListened = localStorage.getItem(DISCLAIMER_KEY) === 'true';
+      const isDisclaimerListened = noDisclaimer || localStorage.getItem(DISCLAIMER_KEY) === 'true';
       if (targetPos && targetPos > 5 && isDisclaimerListened && audio.currentTime < 1) {
         audio.currentTime = targetPos;
         setCurrentTime(targetPos);

@@ -70,30 +70,12 @@ const SCHMETTERLING_CHAPTERS: FormattedAudiobookChapter[] = [
 const STERNENLICHTER_CHAPTERS: FormattedAudiobookChapter[] = [
   {
     id: 'intro',
-    number: 'Einleitung',
-    title: 'Hinweis für Eltern und Begleitpersonen',
-    subtitle: 'Kurze Orientierung vor Beginn der Geschichte',
+    number: 'Geschichte',
+    title: 'Der kleine Hüter der zwölf Sternenlichter',
+    subtitle: 'Die ganze Geschichte am Stück',
     startTime: 0,
     formattedTime: '00:00',
-    duration: '0:30 Min.'
-  },
-  {
-    id: 'ch1',
-    number: 'Teil 1',
-    title: 'Lio und der Schneefunke',
-    subtitle: 'Ankommen, Durchatmen und ein Klopfen am Fenster',
-    startTime: 30,
-    formattedTime: '00:30',
-    duration: '7:15 Min.'
-  },
-  {
-    id: 'ch2',
-    number: 'Teil 2',
-    title: 'Das Licht der Stille',
-    subtitle: 'Im stillen Winterwald und zurück ins warme Bett',
-    startTime: 465,
-    formattedTime: '07:45',
-    duration: '11:57 Min.'
+    duration: '19:42 Min.'
   },
 ];
 
@@ -500,8 +482,10 @@ export default function AudiobookPage() {
   const isFreeAudiobook = isSternenlichter || (productData?.preis != null && Number(productData.preis) === 0);
   const durationLong = isSternenlichter ? '19:42 Minuten' : (isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Minuten' : '58:43 Minuten'));
   const durationShort = isSternenlichter ? '19:42 Min.' : (isRauhnaechte ? '2 Std. 59 Min.' : (isMenschSein ? '58:39 Min.' : '58:43 Min.'));
-  const disclaimerShort = isSternenlichter ? '0:30' : (isRauhnaechte ? '1:02' : (isMenschSein ? '1:08' : '1:19'));
-  const disclaimerSeconds = isSternenlichter ? 30 : (isRauhnaechte ? 62 : (isMenschSein ? 69 : 79));
+  const disclaimerShort = isSternenlichter ? '0:00' : (isRauhnaechte ? '1:02' : (isMenschSein ? '1:08' : '1:19'));
+  const disclaimerSeconds = isSternenlichter ? 0 : (isRauhnaechte ? 62 : (isMenschSein ? 69 : 79));
+  // Kindergeschichte ohne rechtlichen Hinweis: direkt abspielen und frei spulen
+  const disclaimerDone = hasListenedDisclaimer || isSternenlichter;
   const fallbackDuration = isSternenlichter ? 1182 : (isRauhnaechte ? 10740 : (isMenschSein ? 3519 : 3523));
   const seoDescription = isSternenlichter
     ? 'Eine Geschichte aus den Rauhnächten für Kinder von 5 bis 11 Jahren. Kostenlos anhören bei Flow der Stille.'
@@ -754,7 +738,7 @@ export default function AudiobookPage() {
                 <>
                   <button
                     onClick={() => {
-                      setInitialChapterTime(hasListenedDisclaimer && savedProgressTime ? savedProgressTime : 0);
+                      setInitialChapterTime(disclaimerDone && savedProgressTime ? savedProgressTime : 0);
                       setIsPlayerOpen(true);
                     }}
                     className="flex-1 py-3.5 px-6 rounded-2xl font-semibold transition-all shadow-md active:scale-95 flex flex-col items-center justify-center text-center min-h-[64px] bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white cursor-pointer hover:shadow-lg"
@@ -762,7 +746,7 @@ export default function AudiobookPage() {
                     <div className="flex items-center gap-2 text-sm font-bold">
                       <Play size={16} className="fill-white" />
                       <span>
-                        {!hasListenedDisclaimer 
+                        {!disclaimerDone 
                           ? 'Hörbuch starten (mit rechtlichem Hinweis)' 
                           : savedProgressTime
                           ? `Hörbuch fortsetzen (bei ${formatTime(savedProgressTime)})`
@@ -770,7 +754,7 @@ export default function AudiobookPage() {
                       </span>
                     </div>
                     <span className="text-[11px] opacity-90 font-normal mt-0.5">
-                      {!hasListenedDisclaimer
+                      {!disclaimerDone
                         ? `${disclaimerShort} Min. Hinweis anhören, danach freies Kapitel-Hüpfen`
                         : savedProgressTime
                         ? `Ab Minute ${formatTime(savedProgressTime)} weiterhören • Position gespeichert`
@@ -884,12 +868,12 @@ export default function AudiobookPage() {
               </p>
             </div>
             <span className="text-xs font-mono font-bold text-[var(--accent)] bg-[var(--bg-alt)] px-3 py-1.5 rounded-full border border-[var(--border)] self-start sm:self-auto">
-              {chapters.length} Abschnitte • {durationShort}
+              {chapters.length === 1 ? '1 Abschnitt' : `${chapters.length} Abschnitte`} • {durationShort}
             </span>
           </div>
 
           {/* Hinweis wenn Disclaimer noch nicht angehört wurde – Hoher Kontrast für optimale Lesbarkeit */}
-          {isOwned && !hasListenedDisclaimer && (
+          {isOwned && !disclaimerDone && (
             <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border-2 border-amber-300 dark:border-amber-700/60 shadow-xs flex items-start gap-3.5">
               <div className="w-8 h-8 rounded-xl bg-amber-200/80 dark:bg-amber-900/60 flex items-center justify-center shrink-0 text-amber-950 dark:text-amber-200 mt-0.5 shadow-xs">
                 <Lock size={16} />
@@ -909,8 +893,8 @@ export default function AudiobookPage() {
           <div className="space-y-3">
             {chapters.map((ch) => {
               const disclaimerThreshold = disclaimerSeconds;
-              const isLockedByDisclaimer = isOwned && !hasListenedDisclaimer && ch.id !== 'intro' && ch.startTime >= disclaimerThreshold;
-              const isAvailable = isOwned && (hasListenedDisclaimer || ch.id === 'intro');
+              const isLockedByDisclaimer = isOwned && !disclaimerDone && ch.id !== 'intro' && ch.startTime >= disclaimerThreshold;
+              const isAvailable = isOwned && (disclaimerDone || ch.id === 'intro');
 
               return (
                 <div
@@ -1118,7 +1102,8 @@ export default function AudiobookPage() {
           coverImage={coverImage}
           durationSeconds={productData?.dauer || fallbackDuration}
           chapters={chapters}
-          initialStartTime={hasListenedDisclaimer ? initialChapterTime : 0}
+          initialStartTime={disclaimerDone ? initialChapterTime : 0}
+          noDisclaimer={isSternenlichter}
         />
       )}
     </div>
