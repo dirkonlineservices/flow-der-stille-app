@@ -674,14 +674,24 @@ export default function AudiobookPage() {
         {/* Hero Card */}
         <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-xl flex flex-col md:flex-row gap-8 items-center">
           {/* Cover Image */}
-          <div className="w-56 h-56 sm:w-64 sm:h-64 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
-            <img
-              src={coverImage}
-              alt={title}
-              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-            />
-            <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
-          </div>
+          {isSternenlichter ? (
+            <div className="w-64 sm:w-72 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0">
+              <img
+                src="/images/products/sternenlichter_plakat.jpg"
+                alt="Der kleine Hüter der zwölf Sternenlichter: Kinderhörbuch für 5 bis 11 Jahre, kostenlos anhören"
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ) : (
+            <div className="w-56 h-56 sm:w-64 sm:h-64 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
+              <img
+                src={coverImage}
+                alt={title}
+                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
+            </div>
+          )}
 
           {/* Details & Primary Play / Buy Button */}
           <div className="space-y-4 text-center md:text-left flex-1">
@@ -757,7 +767,7 @@ export default function AudiobookPage() {
                         ? `${disclaimerShort} Min. Hinweis anhören, danach freies Kapitel-Hüpfen`
                         : savedProgressTime
                         ? `Ab Minute ${formatTime(savedProgressTime)} weiterhören • Position gespeichert`
-                        : `${durationShort} • Alle Kapitel & freies Spulen aktiv`}
+                        : `${durationShort} • Alle Kapitel und freies Spulen`}
                     </span>
                   </button>
 

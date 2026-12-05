@@ -719,13 +719,13 @@ export default function AudiobooksHub() {
               <span>Kostenlos · Für Kinder</span>
             </div>
 
-            <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
+            <div className="w-64 sm:w-72 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0">
               <img
-                src="/images/products/cover_sternenlichter.jpg"
-                alt="Hörbuch Cover: Der kleine Hüter der zwölf Sternenlichter"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                src="/images/products/sternenlichter_plakat.jpg"
+                alt="Der kleine Hüter der zwölf Sternenlichter: Kinderhörbuch für 5 bis 11 Jahre, kostenlos anhören"
+                className="w-full h-full object-cover"
+                loading="lazy"
               />
-              <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
             </div>
 
             <div className="space-y-4 flex-1 text-center md:text-left">
