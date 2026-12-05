@@ -716,7 +716,7 @@ export default function AudiobooksHub() {
           <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-10 border border-[var(--border)] shadow-xl flex flex-col md:flex-row gap-8 items-center relative">
             <div className="absolute top-4 right-4 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 border border-[var(--accent)]/30 text-[var(--accent)] text-xs font-semibold">
               <Gift size={12} />
-              <span>Kostenlos · Für Kinder</span>
+              <span>Kinderhörbuch · Kostenlos</span>
             </div>
 
             <div className="w-64 sm:w-72 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0">
@@ -731,7 +731,7 @@ export default function AudiobooksHub() {
             <div className="space-y-4 flex-1 text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs font-mono text-[var(--text-muted)]">
                 <Clock size={13} className="text-[var(--accent)]" />
-                <span>19:42 Minuten | Für Kinder von 5 bis 11 Jahren</span>
+                <span>Kinderhörbuch | 19:42 Minuten | 5 bis 11 Jahre</span>
               </div>
 
               <h3 className="font-serif font-bold text-2xl text-[var(--text-main)] leading-tight">

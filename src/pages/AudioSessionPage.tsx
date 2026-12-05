@@ -270,7 +270,7 @@ export default function AudioSessionPage() {
             </h1>
 
             <p className="text-xs text-[var(--text-muted)] font-medium">
-              Text erstellt von: <strong className="text-[var(--text-main)]">Jacqueline</strong> • Stimme: <strong className="text-[var(--text-main)]">Lisa</strong> • <Link to="/ueber-uns" className="text-[var(--accent)] hover:underline">Über uns & Vision →</Link>
+              Text: <strong className="text-[var(--text-main)]">Jacqueline Schmetzer</strong> • Stimme: <strong className="text-[var(--text-main)]">Lisa Ragusa</strong> • <Link to="/ueber-uns" className="text-[var(--accent)] hover:underline">Über uns und Vision →</Link>
             </p>
 
             <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed whitespace-pre-line">

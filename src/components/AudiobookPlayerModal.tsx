@@ -35,6 +35,8 @@ interface Props {
   title: string;
   author?: string;
   reader?: string;
+  /** Bezeichnung im Player, z. B. „Kinderhörbuch“ (Standard: „Hörbuch“) */
+  typeLabel?: string;
   coverImage?: string;
   /** Produkt für das geschützte Streaming (produkte.id, Titel, Preis) */
   streamProdukt: { id: string; titel?: string; preis?: number | string | null };
@@ -90,6 +92,7 @@ export function AudiobookPlayerModal({
   title,
   author = 'Jacqueline Schmetzer',
   reader = 'Lisa Ragusa',
+  typeLabel = 'Hörbuch',
   coverImage = '/images/products/cover_schmetterling.jpg',
   streamProdukt,
   durationSeconds = 3523,
@@ -560,7 +563,7 @@ export function AudiobookPlayerModal({
           <div className="p-4 sm:p-5 border-b border-[var(--border)] flex items-center justify-between gap-3 bg-[var(--bg-alt)]/60">
             <div className="flex items-center gap-2 text-xs font-semibold text-[var(--accent)]">
               <Sparkles size={16} />
-              <span className="uppercase tracking-wider">Hörbuch Player</span>
+              <span className="uppercase tracking-wider">{typeLabel} Player</span>
             </div>
 
             <button
@@ -628,7 +631,7 @@ export function AudiobookPlayerModal({
 
               <div className="text-center sm:text-left space-y-2 flex-1">
                 <span className="px-2.5 py-1 rounded-full bg-[var(--accent)]/10 text-[var(--accent)] text-[11px] font-semibold uppercase tracking-wider inline-block">
-                  Hörbuch • {formatTime(duration)}
+                  {typeLabel} • {formatTime(duration)}
                 </span>
                 <h2 className="font-serif font-semibold text-xl sm:text-2xl text-[var(--text-main)] leading-snug">
                   {title}

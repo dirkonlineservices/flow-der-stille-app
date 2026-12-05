@@ -858,7 +858,7 @@ export const AdventskalenderPage: React.FC = () => {
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 text-[#4A563E] text-xs font-bold uppercase tracking-wider">
                         <Gift className="w-4 h-4 text-[#8A9A8A]" />
-                        Geschenk für die Kleinen
+                        Kinderhörbuch · Geschenk für die Kleinen
                       </div>
                       <h4 className="font-serif text-lg font-bold text-[#3D3B35] mt-1 leading-snug">
                         Der kleine Hüter der zwölf Sternenlichter

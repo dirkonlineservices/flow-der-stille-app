@@ -547,9 +547,11 @@ export default function AudiobookPage() {
     "name": title,
     "description": productData?.beschreibung || seoDescription,
     "image": coverImage.startsWith('http') ? coverImage : `https://flow-der-stille.de${coverImage}`,
-    "author": isSternenlichter
-      ? [{ "@type": "Person", "name": "Jacqueline Schmetzer" }, { "@type": "Person", "name": "Lisa Ragusa" }]
-      : { "@type": "Person", "name": "Jacqueline Schmetzer" },
+    "author": { "@type": "Person", "name": "Jacqueline Schmetzer" },
+    ...(isSternenlichter ? {
+      "genre": "Kinderhörbuch",
+      "audience": { "@type": "PeopleAudience", "suggestedMinAge": 5, "suggestedMaxAge": 11 }
+    } : {}),
     "readBy": {
       "@type": "Person",
       "name": "Lisa Ragusa"
@@ -606,7 +608,7 @@ export default function AudiobookPage() {
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans py-6 px-4 sm:py-10 selection:bg-[var(--accent)] selection:text-white">
       <SEO
-        title={`${title} | Flow der Stille`}
+        title={isSternenlichter ? `${title} | Kinderhörbuch kostenlos | Flow der Stille` : `${title} | Flow der Stille`}
         description={seoDescription}
         image={coverImage}
         schemaJson={audiobookSchema}
@@ -698,7 +700,7 @@ export default function AudiobookPage() {
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 text-[var(--accent)] text-xs font-semibold uppercase tracking-wider">
                 <BookOpen size={14} />
-                <span>Hörbuch • {durationLong}</span>
+                <span>{isSternenlichter ? 'Kinderhörbuch' : 'Hörbuch'} • {durationLong}</span>
               </span>
 
               {isOwned ? (
@@ -719,7 +721,7 @@ export default function AudiobookPage() {
             </h1>
 
             <p className="text-xs text-[var(--text-muted)] font-medium">
-              {isSternenlichter ? 'Autorinnen' : 'Autorin'}: <strong className="text-[var(--text-main)]">{isSternenlichter ? 'Jacqueline Schmetzer und Lisa Ragusa' : 'Jacqueline Schmetzer'}</strong> • Sprecherin: <strong className="text-[var(--text-main)]">Lisa Ragusa</strong>
+              Autorin: <strong className="text-[var(--text-main)]">Jacqueline Schmetzer</strong> • Sprecherin: <strong className="text-[var(--text-main)]">Lisa Ragusa</strong>
             </p>
 
             <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed whitespace-pre-line">
@@ -759,7 +761,7 @@ export default function AudiobookPage() {
                           ? 'Hörbuch starten (mit rechtlichem Hinweis)' 
                           : savedProgressTime
                           ? `Hörbuch fortsetzen (bei ${formatTime(savedProgressTime)})`
-                          : 'Vollständiges Hörbuch abspielen'}
+                          : (isSternenlichter ? 'Kinderhörbuch abspielen' : 'Vollständiges Hörbuch abspielen')}
                       </span>
                     </div>
                     <span className="text-[11px] opacity-90 font-normal mt-0.5">
@@ -1105,7 +1107,8 @@ export default function AudiobookPage() {
           }}
           productId={productData?.id || productId}
           title={title}
-          author={isSternenlichter ? "Jacqueline Schmetzer und Lisa Ragusa" : "Jacqueline Schmetzer"}
+          author="Jacqueline Schmetzer"
+          typeLabel={isSternenlichter ? 'Kinderhörbuch' : 'Hörbuch'}
           reader="Lisa Ragusa"
           streamProdukt={streamProdukt}
           coverImage={coverImage}

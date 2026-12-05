@@ -422,6 +422,9 @@ export default function PremiumShopDashboard() {
     if (id.includes('mensch_sein') || id.includes('echtsein') || title.includes('echtsein') || title.includes('echten menschen')) {
       return '/images/products/cover_mensch_sein.jpg?v=2';
     }
+    if (id.includes('sternenlicht') || title.includes('sternenlicht')) {
+      return '/images/products/cover_sternenlichter.jpg';
+    }
     if (id.includes('schmetterling') || title.includes('schmetterling') || id.includes('hoerbuch') || title.includes('hörbuch') || title.includes('hoerbuch')) {
       return '/images/products/cover_schmetterling.jpg';
     }
@@ -465,6 +468,7 @@ export default function PremiumShopDashboard() {
       return '/images/products/cover_herz.jpg';
     }
 
+    if (kat.includes('kinder')) return '/images/products/cover_sternenlichter.jpg';
     if (kat.includes('hörbuch') || kat.includes('hoerbuch')) return '/images/products/cover_schmetterling.jpg';
     if (kat.includes('meditation')) return '/images/products/cover_innere_ruhe.jpg';
     if (kat.includes('hypnose')) return '/images/products/cover_fokus.jpg';
@@ -1057,7 +1061,7 @@ export default function PremiumShopDashboard() {
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                         <div className="flex items-center gap-1.5 font-bold text-[var(--text-main)]">
                           <Sparkles className="w-4 h-4 text-emerald-700 shrink-0" />
-                          <span>Text erstellt von Jacqueline • Stimme: Lisa</span>
+                          <span>Text: Jacqueline Schmetzer • Stimme: Lisa Ragusa</span>
                         </div>
                         <Link 
                           to="/ueber-uns" 
@@ -1068,7 +1072,9 @@ export default function PremiumShopDashboard() {
                         </Link>
                       </div>
                       <p className="text-[11px] leading-relaxed text-[var(--text-muted)]">
-                        {istKostenlos
+                        {(produkt.kategorie?.toLowerCase().includes('kinder') || produkt.id?.includes('sternenlicht'))
+                          ? 'Kinderhörbuch für Kinder von 5 bis 11 Jahren: selbst geschriebene Geschichte, von Lisa Ragusa mit warmer Stimme eingesprochen. Kostenlos und ohne Anmeldung anhören.'
+                          : istKostenlos
                           ? 'Vollständig selbst verfasster Entspannungstext, von Lisa mit echter menschlicher Herzenswärme eingesprochen. Nach 1-Klick-Registrierung dauerhaft freigeschaltet.'
                           : (produkt.audio_hinweis
                               ? ((produkt.id?.includes('seele') || produkt.id?.includes('wind'))

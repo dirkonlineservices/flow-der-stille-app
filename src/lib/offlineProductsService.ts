@@ -279,7 +279,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "id": "hoerbuch_sternenlichter",
     "titel": "Der kleine Hüter der zwölf Sternenlichter",
     "beschreibung": "Eine Geschichte aus den Rauhnächten für Kinder von 5 bis 11 Jahren.\nAm Abend nach dem Weihnachtsfest klopft ein kleiner Schneefunke an Lios Fenster. Das erste der zwölf Sternenlichter am Himmel ist ganz schwach geworden, und gemeinsam gehen die beiden in den stillen Winterwald, um es wieder zum Leuchten zu bringen. Eine warme Geschichte zum Zuhören und Einschlafen.",
-    "kategorie": "Hörbuch",
+    "kategorie": "Kinderhörbuch",
     "created_at": "2026-12-04T08:00:00+00:00",
     "preis": 0,
     "waehrung": "EUR",

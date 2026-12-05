@@ -95,6 +95,7 @@ export function NewContentNotification() {
     const k = kat.toLowerCase();
     if (k.includes('hypnose')) return 'Neue Selbsthypnose';
     if (k.includes('meditation')) return 'Neue Meditation';
+    if (k.includes('kinder')) return 'Neues Kinderhörbuch';
     if (k.includes('buch') || k.includes('hörbuch')) return 'Neues Hörbuch';
     if (k.includes('entspannung')) return 'Neue Entspannungsübung';
     return 'Neuer Inhalt';
