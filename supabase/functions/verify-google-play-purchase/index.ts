@@ -1,4 +1,4 @@
-// Version: 1.2.0 - Nur von Google bestätigte Käufe, Käufer aus dem Login-Token
+// Version: 1.2.1 - Nur von Google bestätigte Käufe, Käufer aus dem Login-Token
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2"
 import { google } from "https://esm.sh/googleapis@126.0.1"
@@ -17,6 +17,7 @@ const PLAY_TO_DB_MAP: Record<string, string> = {
   'fds_mensch_sein': 'mensch_sein',
   'fds_schmetterling': 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte',
   'fds_seele_wind': 'wo_die_seele_den_wind_beruehrt',
+  'fds_rauhnaechte': 'rauhnaechte',
 
   // Selbsthypnosen & Meditationen
   'fds_selbsthypnose_selbstbewusstsein': 'selbshypnose_mehr_selbsbewusstsein_&_inneres_vertrauen',
@@ -41,6 +42,7 @@ const DB_TO_PLAY_MAP: Record<string, string> = {
   'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte': 'fds_schmetterling',
   'wo_die_seele_den_wind_beruehrt': 'fds_seele_wind',
   'hoerbuch_wo_die_seele_den_wind_beruehrt': 'fds_seele_wind',
+  'rauhnaechte': 'fds_rauhnaechte',
 
   // Selbsthypnosen & Meditationen
   'selbshypnose_mehr_selbsbewusstsein_&_inneres_vertrauen': 'fds_selbsthypnose_selbstbewusstsein',
