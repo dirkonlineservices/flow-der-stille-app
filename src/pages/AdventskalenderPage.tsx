@@ -18,7 +18,7 @@ import {
 } from '../data/adventskalender';
 import { AdventAudioPlayer } from '../components/AdventAudioPlayer';
 import { teilnehmenAmGewinnspiel } from '../lib/gewinnspielService';
-import { getAdventAudioUrl } from '../config/audio';
+import { getAdventAudioUrl, KINDERHOERBUCH_AUSSCHNITT_URL } from '../config/audio';
 import { AdventskalenderPopupModal } from '../components/AdventskalenderPromo';
 import { AdventEmailReminder } from '../components/AdventEmailReminder';
 import { useAudioConsentGate } from '../components/AudioConsentModal';
@@ -844,6 +844,46 @@ export const AdventskalenderPage: React.FC = () => {
                   {activeDay.practiceOrQuestion}
                 </p>
               </div>
+
+              {/* Kinderhörbuch-Geschenk an den Gewinnspiel-Tagen (6, 13, 21) */}
+              {activeDay.category === 'gewinnspiel' && (
+                <div className="rounded-2xl bg-white border border-[#E3E1D9] p-5 sm:p-6 shadow-xs space-y-4">
+                  <div className="flex items-start gap-4">
+                    <img
+                      src="/images/products/cover_sternenlichter.jpg"
+                      alt="Cover: Der kleine Hüter der zwölf Sternenlichter"
+                      className="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover shrink-0 shadow-xs"
+                      loading="lazy"
+                    />
+                    <div className="min-w-0">
+                      <div className="flex items-center gap-2 text-[#4A563E] text-xs font-bold uppercase tracking-wider">
+                        <Gift className="w-4 h-4 text-[#8A9A8A]" />
+                        Geschenk für die Kleinen
+                      </div>
+                      <h4 className="font-serif text-lg font-bold text-[#3D3B35] mt-1 leading-snug">
+                        Der kleine Hüter der zwölf Sternenlichter
+                      </h4>
+                      <p className="text-xs sm:text-sm text-[#695C4D] mt-1 leading-relaxed">
+                        Unser Kinderhörbuch für Kinder von 5 bis 11 Jahren, gesprochen von Lisa Ragusa.
+                        Die ganze Geschichte (19:42 Min.) ist dauerhaft kostenlos, ohne Anmeldung.
+                      </p>
+                    </div>
+                  </div>
+                  <AdventAudioPlayer
+                    src={KINDERHOERBUCH_AUSSCHNITT_URL}
+                    label="Ausschnitt aus dem Kinderhörbuch"
+                    title="Der kleine Hüter der zwölf Sternenlichter (Ausschnitt)"
+                  />
+                  <Link
+                    to="/hoerbuch/hoerbuch_sternenlichter"
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#8A9A8A] hover:bg-[#728372] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer shadow-xs"
+                  >
+                    <BookOpen className="w-4 h-4" />
+                    Ganze Geschichte kostenlos anhören
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                </div>
+              )}
 
               {/* Gewinnspiel-Interaktion & Fristen */}
               {activeDay.category === 'gewinnspiel' && (

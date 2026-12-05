@@ -37,6 +37,9 @@ export const ADVENT_AUDIO_BASE_URL: string = (
 export const getAdventAudioUrl = (day: number): string =>
   `${ADVENT_AUDIO_BASE_URL}/tag-${String(day).padStart(2, '0')}.mp3`;
 
+/** Ausschnitt (2:30) aus dem kostenlosen Kinderhörbuch, abgespielt an den Gewinnspiel-Tagen 6, 13 und 21. */
+export const KINDERHOERBUCH_AUSSCHNITT_URL = `${ADVENT_AUDIO_BASE_URL}/kinderhoerbuch-ausschnitt.mp3`;
+
 /** Bekannte öffentliche Hörproben je produkte.id (Fallback, falls die DB nicht erreichbar ist). */
 export const PUBLIC_HOERPROBEN: Record<string, string> = {
   meditation_zur_herzoeffnung: `${HOERPROBEN_BASE_URL}/Werbung(Hoerprobe)%20Herzoeffnung%20-%20%20Schutzpanzer.mp3`,
