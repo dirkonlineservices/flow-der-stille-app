@@ -8,7 +8,7 @@ Answer Dirk in German. Repo files stay in English.
 ## Status
 
 - **Part A (Android 5.3.9 / 108): done on 2026-12-05.** 5.3.8 (107) had been live since 03.12. Built via Android Studio on the Windows PC (web build and `cap sync` beforehand; sanity checks passed: same `index-*.js` in app and dist, "sternenlicht" found in the bundle). The bundle was accepted by Play, so the upload key matches. It was added to the production release from the library, release notes (de-DE) as below, then submitted for review. Pre-checks had shown no problem, only the harmless "no deobfuscation file" warning. Status: "Änderungen, die überprüft werden". Managed publishing is off, so it goes live automatically after approval. Next free versionCode: 109.
-- **Part B (iOS 1.0.3): open**, waiting for Dirk's go on the Mac.
+- **Part B (iOS 1.0.3): done on 2026-12-05.** Build 45 (424fd95) submitted to App Review at 09:56, status "Warten auf Prüfung".
 
 ## What changed since the last store releases
 
@@ -53,7 +53,9 @@ Latest relevant commit on `main`: `cf6de72` (or newer).
 
 Details and troubleshooting: `ANDROID_RELEASE_WORKFLOW.md`.
 
-## Part B: iOS 1.0.3 (Mac, App Store Connect), waiting for Dirk's go
+## Part B: iOS 1.0.3 (Mac, App Store Connect)
+
+**Status 2026-12-05 09:56: done.** MARKETING_VERSION 1.0.3 pushed (424fd95), Xcode Cloud build 45 succeeded, version 1.0.3 submitted to App Review ("Warten auf Prüfung"). Nothing to do on the Windows PC for iOS.
 
 Findings from the check on 2026-12-05:
 
