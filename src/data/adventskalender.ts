@@ -162,14 +162,14 @@ export const ADVENT_DAYS: AdventDay[] = [
     category: 'meditation',
     categoryLabel: 'Meditation 2',
     emoji: '🧘',
-    title: '2. Advent: Flamme der Geborgenheit',
+    title: 'Flamme der Geborgenheit',
     coreImpulse: 'Das innere goldene Licht fächeln; tiefe Sicherheit im Körper.',
     deepText:
-      'Am zweiten Adventswochenende wenden wir uns dem Gefühl tiefer innerer Geborgenheit zu. Egal wie stürmisch oder dunkel die Tage im Dezember sein mögen: In deiner Körpermitte brennt ein ruhiges, warmes Licht, das von äußeren Umständen unberührt bleibt.',
+      'In der zweiten Adventswoche wenden wir uns dem Gefühl tiefer innerer Geborgenheit zu. Egal wie stürmisch oder dunkel die Tage im Dezember sein mögen: In deiner Körpermitte brennt ein ruhiges, warmes Licht, das von äußeren Umständen unberührt bleibt.',
     practiceTitle: 'Geführte Licht-Meditation (ca. 10 Min.)',
     practiceOrQuestion:
       'Schließe die Augen und stelle dir im Bereich deines Solarplexus eine sanfte, goldene Kerzenflamme vor. Mit jedem ruhigen Atemzug wird dieses Leuchten wärmer und hüllt deinen gesamten Brust- und Bauchraum in einen schützenden goldenen Mantel.',
-    durationOrInfo: 'Ca. 10 Min. • Geführte Meditation zum 2. Advent'
+    durationOrInfo: 'Ca. 10 Min. • Geführte Meditation zur 2. Adventswoche'
   },
   {
     day: 8,
@@ -276,14 +276,14 @@ export const ADVENT_DAYS: AdventDay[] = [
     category: 'meditation',
     categoryLabel: 'Meditation 3',
     emoji: '🧘',
-    title: '3. Advent: Frieden mit dem Gewordenen',
+    title: 'Frieden mit dem Gewordenen',
     coreImpulse: 'Alte Schwere in den Schnee ablegen; Selbstresilienz ehren.',
     deepText:
-      'Am dritten Advent blicken wir mit mildem Herzen auf das zu Ende gehende Jahr. Nicht alles ist so verlaufen, wie wir es geplant hatten, und doch hast du jede Herausforderung bis heute gemeistert. Frieden entsteht, wenn wir aufhören, gegen das Vergangene zu kämpfen.',
+      'In der dritten Adventswoche blicken wir mit mildem Herzen auf das zu Ende gehende Jahr. Nicht alles ist so verlaufen, wie wir es geplant hatten, und doch hast du jede Herausforderung bis heute gemeistert. Frieden entsteht, wenn wir aufhören, gegen das Vergangene zu kämpfen.',
     practiceTitle: 'Geführte Meditation zur Versöhnung (ca. 10 Min.)',
     practiceOrQuestion:
       'Stelle dir vor, du legst einen schweren Rucksack sanft in den weichen, unberührten Neuschnee. Verneige dich innerlich vor deiner eigenen Kraft und Resilienz, die dich durch dieses Jahr getragen hat.',
-    durationOrInfo: 'Ca. 10 Min. • Geführte Meditation zum 3. Advent'
+    durationOrInfo: 'Ca. 10 Min. • Geführte Meditation zur 3. Adventswoche'
   },
   {
     day: 15,
