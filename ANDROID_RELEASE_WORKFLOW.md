@@ -29,8 +29,10 @@ Einmalig nötig: Node.js 22+, Git, Android Studio und die Datei `android/key.pro
 > **NIEMALS einen neuen Keystore erzeugen!**  
 > Google Play akzeptiert Updates für eine bestehende App **ausschließlich mit demselben Signaturschlüssel**, mit dem Version 1.0 signiert wurde. Wird ein neuer Key erstellt, schlägt der Upload in der Play Console fehl.
 
-- **Bisheriger Speicherort:** Dein Release-Keystore liegt auf deinem **Windows-PC** (Dateiendung `.jks` oder `.keystore`, z. B. `flow-der-stille.jks`, `upload-key.jks` o. ä.).
-- **Übertragung auf den Mac:**
+- **Speicherort:** Der Release-Keystore liegt auf dem **Windows-PC** unter `C:\Users\dirks\Documents\Flow der Stille App\DEV Flow_der_Stille\AppKeys\flow-der-stille.jks`. Er liegt nicht auf GitHub und soll dort auch nie liegen.
+- **Passwörter und Alias** stehen nicht in der `.jks`-Datei. Auf dem Windows-PC hat Android Studio sie gespeichert (im Dialog „Generate Signed App Bundle“ vorausgefüllt).
+- **Offen (Stand 05.12.2026):** Sicherungskopie der `.jks` anlegen (z. B. USB-Stick) und Passwörter + Alias in einem Passwort-Manager ablegen. Bisher existiert der Schlüssel nur auf dem Windows-PC.
+- **Übertragung auf den Mac (nur falls dort gebaut werden soll):**
   1. Kopiere deine `.jks`-Datei vom Windows-PC auf den Mac (z. B. nach `~/android-keystore/flow-der-stille.jks`).
   2. **Wichtig:** Diese Datei darf **niemals in Git committed werden** (liegt außerhalb des Repos oder ist durch `.gitignore` geschützt).
 
@@ -58,9 +60,11 @@ defaultConfig {
     minSdkVersion rootProject.ext.minSdkVersion
     targetSdkVersion rootProject.ext.targetSdkVersion
     
-    versionCode 106        // <-- HIER: Jedes Release +1 (z.B. von 105 auf 106)
-    versionName "5.3.7"    // <-- Optionale sichtbare Version
+    versionCode 108        // <-- HIER: Jedes Release +1 (nächstes Release: 109)
+    versionName "5.3.9"    // <-- Sichtbare Version
 ```
+
+Die Erhöhung immer im Repo committen. Welche Nummern schon vergeben sind, zeigt die Play Console unter **App-Bundle-Explorer → Alle App-Bundles**.
 
 *Antigravity-Befehl zum Prüfen / Setzen:*
 Du kannst Antigravity einfach sagen: *„Erhöhe den versionCode in build.gradle für das nächste Release.“*
@@ -71,53 +75,63 @@ Du kannst Antigravity einfach sagen: *„Erhöhe den versionCode in build.gradle
 
 Es gibt zwei Wege:
 
-#### Weg A: Über Android Studio (GUI – empfohlen für den Anfang)
-1. Android Studio öffnen (`/Applications/Android Studio.app`).
-2. Projekt öffnen: Ordner `flow-der-stille-app/android`.
-3. Menüleiste: **Build $\rightarrow$ Generate Signed Bundle / APK...**
-4. **Android App Bundle (.aab)** auswählen $\rightarrow$ *Next*.
-5. Bei **Key store path**: Auf **Choose existing...** klicken und deine vom Windows-PC übertragene `.jks`-Datei auswählen.
-6. Keystore-Passwort, Key-Alias und Key-Passwort eingeben $\rightarrow$ *Next*.
-7. Destination Folder wählen, Build-Variante **release** anhaken $\rightarrow$ *Create*.
-8. Fertig! Android Studio meldet: *„App bundle(s) generated successfully“*.
+#### Weg A: Über Android Studio auf dem Windows-PC (so gemacht bei 5.3.9)
+Vorher Schritt 1 ausführen (`npm install --legacy-peer-deps --ignore-scripts`, `npm run build`, `npx cap sync android`).
+1. Android Studio öffnen (installiert unter `C:\Program Files\Android\Android Studio1`).
+2. **File → Open** → Ordner `C:\Users\dirks\Documents\flow-der-stille-app\android`, Gradle-Sync abwarten.
+3. Menü über das **☰-Symbol oben links** → **Build → Generate Signed App Bundle or APK…**
+4. **Android App Bundle** auswählen → *Next*.
+5. Keystore (`…\AppKeys\flow-der-stille.jks`) und Passwörter sind vorausgefüllt. Falls nicht: **Choose existing…** → *Next*.
+6. Destination Folder: **Desktop**, Build-Variante **release** → *Create*.
+7. Ergebnis: `C:\Users\dirks\OneDrive\Desktop\release\app-release.aab`.
 
-#### Weg B: Vollautomatisch über Antigravity CLI (ohne GUI)
-Sobald du einmalig eine Datei `android/key.properties` angelegt hast:
+Hinweise:
+- Angebote, Gradle oder das Android-Plugin zu aktualisieren, während eines Releases **ablehnen**.
+- Die Datei `build.gradle (:capacitor-app)` zeigt `versionCode 1`. Das ist ein Plugin, nicht die App. Die App-Version steht in `android/app/build.gradle`.
+
+#### Weg B: Per Skript / Gradle (ohne GUI)
+Benötigt die Datei `android/key.properties` (ist per `.gitignore` ausgeschlossen):
 ```properties
+storeFile=C:/Users/dirks/Documents/Flow der Stille App/DEV Flow_der_Stille/AppKeys/flow-der-stille.jks
 storePassword=DEIN_KEYSTORE_PASSWORT
-keyPassword=DEIN_KEY_PASSWORT
 keyAlias=DEIN_KEY_ALIAS
-storeFile=/Users/dirkrianthis/android-keystore/flow-der-stille.jks
+keyPassword=DEIN_KEY_PASSWORT
 ```
-Kann Antigravity den Build künftig mit einem einzigen Befehl bauen:
-```bash
-cd android && ./gradlew bundleRelease
-```
-Das fertige Bundle liegt dann automatisch unter:  
-`android/app/build/outputs/bundle/release/app-release.aab`
+**Achtung:** Fehlt `key.properties`, baut Gradle (`gradlew bundleRelease`) ohne Fehlermeldung ein **unsigniertes** Bundle, das Google ablehnt. Das Skript `scripts\android-release.ps1` prüft deshalb, ob die Datei existiert und keine Platzhalter enthält. Es bricht ab, sobald ein Schritt fehlschlägt, und löscht vorher das alte Bundle, damit nie ein früherer Build unter neuem Namen ausgegeben wird. Ergebnis des Skripts: `android\app\build\outputs\bundle\release\flow-der-stille-<versionName>-<versionCode>.aab`.
+---
+
+### Schritt 4: In der Google Play Console hochladen **und einreichen**
+1. [Google Play Console](https://play.google.com/console/u/1/) öffnen (Entwicklerkonto Flow der Stille), App **Flow der Stille** auswählen.
+2. **Produktion → Neuen Release erstellen** (oder einen vorhandenen Entwurf über **Release bearbeiten** öffnen).
+3. Die `.aab` hochladen. Ist sie schon hochgeladen, aber nicht im Release: **Aus der Bibliothek hinzufügen** → Version auswählen. Danach muss dort z. B. **108 (5.3.9)** stehen.
+4. Versionshinweise innerhalb der Sprach-Tags eintragen:
+   ```
+   <de-DE>
+   Text der Versionshinweise
+   </de-DE>
+   ```
+5. **Weiter** → Prüfseite. Die Warnung „keine Offenlegungsdatei verknüpft“ ist harmlos (R8/ProGuard ist aus). Fehler müssen behoben werden.
+6. **Speichern** → **Zur Übersicht** (Veröffentlichungen – Übersicht).
+7. Prüfen, dass dort **kein „Problem ansehen“** steht. Dann **„Änderung(en) zur Überprüfung einreichen“** klicken.
+8. Kontrolle: Die Übersicht zeigt **„Änderungen, die überprüft werden“**. Erst dann ist eingereicht. Da „Verwaltete Veröffentlichung“ aus ist, geht das Update nach der Freigabe automatisch live.
 
 ---
 
-### Schritt 4: In der Google Play Console hochladen
-1. Browser öffnen: [Google Play Console](https://play.google.com/console)
-2. App **Flow der Stille** auswählen.
-3. Links im Menü auf **Produktion** (oder *Geschlossener Test* / *Interner Test*) $\rightarrow$ **Neuen Release erstellen**.
-4. Die erzeugte `.aab`-Datei (`app-release.aab`) per Drag & Drop hochladen.
-5. Versionshinweise eingeben (z. B. *„Optimierung der Hörbuch-Vorschau und Laufzeitanzeige für die Rauhnächte“*).
-6. Auf **Release prüfen und veröffentlichen** klicken.
+## ⚠️ Lesson learned (03.12.2026): Hochladen ist nicht Einreichen
 
----
+Version 5.3.8 (107) wurde am 22.11.2026 hochgeladen, lag dann aber bis 03.12. als **Entwurf** herum. Android-Nutzer hatten so lange noch 5.3.7 vom 15.11. Es fehlten zwei Dinge:
 
-## ⚠️ Lesson learned (2026-12-03): uploading is not submitting
+1. **Zur Überprüfung einreichen.** Nach dem Speichern **Veröffentlichungen – Übersicht** öffnen, **„Änderungen zur Überprüfung einreichen“** klicken und bestätigen. Danach muss dort „Änderungen, die überprüft werden“ stehen.
+2. **Vorabprüfungen bestehen.** Steht dort „1 Problem ansehen“, zuerst diesen Punkt beheben. Damals fehlte die **Erklärung zum Händlerstatus auf App-Ebene** (EU-DSA). Einstellung: „Ja, mein Händlerstatus gilt für diese App“, AGB-URL `https://www.flow-der-stille.de/agb`. Sie ist jetzt für die App gespeichert.
 
-Version 5.3.8 (107) was uploaded on 2026-11-22. It then sat as a **draft** until 2026-12-03, and Android kept running 5.3.7 from 15.11. Two things were missing:
+Außerdem die versionCode-Erhöhung jedes Mal im Repo committen. 107 war hochgeladen, im Repo stand aber noch 106.
 
-1. **Send it for review.** After you save the release, open **Veröffentlichungen – Übersicht**. Click **"Änderungen zur Überprüfung einreichen"** and confirm. Then check that the page shows "Änderungen, die überprüft werden".
-2. **Pass the pre-checks.** If the page shows "1 Problem ansehen", fix that item first. In this case the **trader status declaration at app level** (EU DSA) was missing. Its settings: "Ja, mein Händlerstatus gilt für diese App"; terms URL `https://www.flow-der-stille.de/agb`. It is now saved for this app.
+Die Play Console läuft im Chrome-Profil des Flow-der-Stille-Entwicklerkontos (`/console/u/1/`). Das private Googlemail-Konto hat kein Entwicklerkonto.
 
-Also commit the versionCode bump in the repo every time. 107 had been uploaded but the repo still said 106. Next free number after 5.3.9: **109**.
+## Verlauf
 
-Play Console runs in the Chrome account of the Flow der Stille developer account (`/console/u/1/`). The private googlemail account has no developer account.
+- **05.12.2026 – 5.3.9 (108):** Kinderhörbuch „Der kleine Hüter der zwölf Sternenlichter“ und Hörprobe an den Adventskalender-Tagen 6, 13 und 21. Gebaut über Android Studio (Weg A) auf dem Windows-PC, am 05.12. vormittags zur Überprüfung eingereicht. Die Vorabprüfungen hatten kein Problem gemeldet. Das Bundle war zunächst hochgeladen, hing aber nicht am Release (Entwurf ohne Bundle) und wurde über „Aus der Bibliothek hinzufügen“ ergänzt. Nächste freie Nummer: **109**.
+- **03.12.2026 – 5.3.8 (107):** nach fast zwei Wochen als Entwurf eingereicht und veröffentlicht (siehe Lesson learned).
 
 ---
 
