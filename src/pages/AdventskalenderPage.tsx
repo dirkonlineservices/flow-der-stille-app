@@ -309,7 +309,7 @@ export const AdventskalenderPage: React.FC = () => {
 
       {/* Admin-Hinweis-Banner nur für Admins (mit Zeittest-Schalter) */}
       {isAdminUser && (
-        <div className="bg-[#8A9A8A]/25 text-[#3D3B35] border-b border-[#8A9A8A]/40 px-4 py-2.5 text-xs font-semibold flex flex-wrap items-center justify-between gap-3">
+        <div className="md:mt-14 bg-[#8A9A8A]/25 text-[#3D3B35] border-b border-[#8A9A8A]/40 px-4 py-2.5 text-xs font-semibold flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <span className="font-bold text-[#344034]">🔒 ADMIN-TESTLEISTE:</span>
             <span className="font-normal text-[#514639]">
