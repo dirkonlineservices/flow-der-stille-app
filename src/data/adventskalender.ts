@@ -149,7 +149,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     title: 'Nikolaus-Gabe: Hörbuch-Verlosung',
     coreImpulse: 'Community-Frage: Welche Qualität wünschst du dir?',
     deepText:
-      'Zum Nikolaustag öffnen wir die erste große Verlosung unseres Adventskalenders! Wir verlosen das ganzheitliche Hörbuch und den Meditationszyklus „Yggdrasils Atem | 12 Rauhnächte auf der Schwelle“ (13 geführte schamanische Seelenreisen, gesprochen von Lisa Ragusa), damit du es rechtzeitig vor dem 21./24. Dezember in deiner Mediathek genießen kannst. Die Auslosung findet am Tag danach (07. Dezember) statt. Jede(r) bis dahin Angemeldete nimmt teil!',
+      'Zum Nikolaustag öffnen wir die erste große Verlosung unseres Adventskalenders! Wir verlosen das ganzheitliche Hörbuch und den Meditationszyklus „Yggdrasils Atem | 12 Rauhnächte auf der Schwelle“ (13 geführte schamanische Seelenreisen, gesprochen von Lisa Ragusa), damit du es rechtzeitig vor dem 21./24. Dezember in deiner Mediathek genießen kannst. Mitmachen kannst du nur heute bis 23:59 Uhr. Die Auslosung findet am Tag danach (07. Dezember) statt.',
     practiceTitle: 'Deine Gewinnspiel-Frage zum 06. Dezember',
     practiceOrQuestion:
       'Welche innere Qualität (z. B. Urvertrauen, Sanftmut, Klarheit, Mut oder Stille) wünschst du dir für die kommenden Wochen am allermeisten?',
@@ -263,7 +263,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     title: 'Halbzeit: 2. Hörbuch-Verlosung',
     coreImpulse: 'Austausch: Welcher Kraftort schenkt dir Zuflucht?',
     deepText:
-      'Zur Halbzeit auf dem Weg zu den heiligen Nächten öffnen wir unsere zweite Verlosung! Gewinne das große Rauhnacht-Hörbuch „Yggdrasils Atem | 12 Rauhnächte auf der Schwelle“ (2 Std. 59 Min. Spielzeit) als treuen Begleiter für deine Schwellenzeit zwischen den Jahren. Die Auslosung findet am Folgetag (14. Dezember) statt. Alle bis dahin Eingetragenen sind im Lostopf!',
+      'Zur Halbzeit auf dem Weg zu den heiligen Nächten öffnen wir unsere zweite Verlosung! Gewinne das große Rauhnacht-Hörbuch „Yggdrasils Atem | 12 Rauhnächte auf der Schwelle“ (2 Std. 59 Min. Spielzeit) als treuen Begleiter für deine Schwellenzeit zwischen den Jahren. Mitmachen kannst du nur heute bis 23:59 Uhr. Die Auslosung findet am Folgetag (14. Dezember) statt.',
     practiceTitle: 'Deine Gewinnspiel-Frage zum 13. Dezember',
     practiceOrQuestion:
       'Welcher Ort in der Natur (z. B. ein alter Wald, das Meer, ein Bergsee oder eine stille Lichtung) schenkt deiner Seele am schnellsten Zuflucht und tiefen Frieden?',
