@@ -140,6 +140,11 @@ export default function AudioSessionPage() {
 
   const getCoverImage = () => {
     if (resolvedId.includes('schlaf')) return '/images/products/cover_schlaf.jpg';
+    if (resolvedId.includes('loslassen')) return '/images/products/cover_loslassen.jpg';
+    if (resolvedId.includes('innere_ruhe')) return '/images/products/cover_innere_ruhe.jpg';
+    if (resolvedId.includes('inneres_kind')) return '/images/products/cover_inneres_kind.jpg';
+    if (resolvedId.includes('herzkompass')) return '/images/products/cover_herzkompass.jpg';
+    if (resolvedId.includes('herzoeffnung')) return '/images/products/cover_herzoeffnung.jpg';
     if (resolvedId.includes('herz')) return '/images/products/cover_herz.jpg';
     if (resolvedId.includes('vertrauen')) return '/images/products/cover_vertrauen.jpg';
     if (resolvedId.includes('fokus')) return '/images/products/cover_fokus.jpg';
