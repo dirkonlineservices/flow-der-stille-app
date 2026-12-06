@@ -24,6 +24,7 @@ const STORE_TO_DB_MAP: Record<string, string> = {
   // Hörbücher
   'fds_mensch_sein': 'mensch_sein',
   'fds_schmetterling': 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte',
+  'fds_hoerbuch_schmetterling': 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte',
   'fds_seele_wind': 'wo_die_seele_den_wind_beruehrt',
   'fds_rauhnaechte': 'rauhnaechte',
   'rauhnaechte': 'rauhnaechte',
@@ -37,6 +38,7 @@ const STORE_TO_DB_MAP: Record<string, string> = {
   'fds_hypnose_gesunde_ernaehrung': 'selbsthypnose_ernaehrung',
   'fds_selbsthypnose_fokus_absolute_konzentration': 'selbsthypnose_fokus&konzentration',
   'fds_hypnose_fokus': 'selbsthypnose_fokus&konzentration',
+  'fds_selbsthypnose_besserer_tieferer_schlaf': 'selbsthypnose_besser_und_erholsamer_schlaf',
   'fds_herzkompass_meditation': 'meditation_herzkompass',
   'fds_meditation_inneres_kind': 'meditation_inneres_kind',
   'fds_meditation_innere_ruhe': 'meditation_innere_ruhe',
