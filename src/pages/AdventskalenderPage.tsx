@@ -912,14 +912,16 @@ export const AdventskalenderPage: React.FC = () => {
                     <form onSubmit={handleRaffleSubmit} className="space-y-3">
                       <div>
                         <label className="block text-xs font-bold text-[#3D3B35] mb-1">
-                          Deine Antwort / Dein Impuls zur heutigen Frage:
+                          Deine Antwort zur heutigen Frage (freiwillig):
                         </label>
+                        <p className="text-[11px] text-[#695C4D] mb-1.5 leading-relaxed">
+                          Wenn du magst, teile hier deinen Gedanken. Für die Teilnahme reicht deine E-Mail-Adresse.
+                        </p>
                         <textarea
                           rows={2}
                           value={raffleAnswer}
                           onChange={(e) => setRaffleAnswer(e.target.value)}
-                          placeholder="Teile hier kurz deinen Gedanken..."
-                          required
+                          placeholder="Optional: dein Gedanke zur Frage..."
                           className="w-full p-3 rounded-xl bg-white border border-[#E3E1D9] text-sm text-[#3D3B35] focus:outline-none focus:ring-2 focus:ring-[#8A9A8A]"
                         />
                       </div>
@@ -977,7 +979,8 @@ export const AdventskalenderPage: React.FC = () => {
                       </li>
                       <li>
                         Teilnahme kostenlos, ohne Kaufverpflichtung und unabhängig von einer Newsletter-Anmeldung.
-                        Einmal je Verlosung und Person.
+                        Einmal je Verlosung und Person. Die Antwort auf die Frage ist freiwillig und hat keinen
+                        Einfluss auf die Auslosung.
                       </li>
                       <li>
                         {activeDay.day === 21
