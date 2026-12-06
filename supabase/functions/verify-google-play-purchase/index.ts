@@ -1,6 +1,7 @@
 // Version: 1.2.1 - Nur von Google bestätigte Käufe, Käufer aus dem Login-Token
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2"
+import { ermittleDbProdukt, protokolliereUndAlarmiere, type KaufVersuch } from "../_shared/kaufProtokoll.ts"
 import { google } from "https://esm.sh/googleapis@126.0.1"
 
 const corsHeaders = {
@@ -64,18 +65,22 @@ serve(async (req) => {
     return new Response('ok', { headers: corsHeaders });
   }
 
+  const supabase = createClient(supabaseUrl, supabaseServiceKey)
+  // Collected step by step so the catch block can log as much as is known.
+  const log: KaufVersuch = { plattform: 'google', bezahlt: false, status: 'fehler', waehrung: 'EUR' };
+
   try {
     const { productId, purchaseToken, price = 1.99 } = await req.json()
+    log.store_produkt_id = productId ?? null;
+    log.preis = price;
 
     if (!purchaseToken || !productId) {
       throw new Error('Fehlende Parameter: purchaseToken oder productId erforderlich.');
     }
 
-    const supabase = createClient(supabaseUrl, supabaseServiceKey)
-
-    // Ermittle sowohl DB-ID als auch Play Store ID
-    const dbProductId = PLAY_TO_DB_MAP[productId] || productId;
+    // Play Store ID from the request; the DB ID is resolved after Google confirmed the purchase
     const playProductId = DB_TO_PLAY_MAP[productId] || productId;
+    log.store_produkt_id = playProductId;
 
     // Käufer nur aus dem Login-Token bestimmen, nie aus dem Request-Body
     let userId: string | null = null;
@@ -84,6 +89,7 @@ serve(async (req) => {
       const { data: authData } = await supabase.auth.getUser(jwt);
       userId = authData?.user?.id ?? null;
     }
+    log.user_id = userId;
 
     // 1. Google API Authentifizierung
     const rawCredentials = Deno.env.get('GOOGLE_SERVICE_ACCOUNT') || Deno.env.get('GOOGLE_PLAY_SERVICE_ACCOUNT') || '{}';
@@ -115,6 +121,22 @@ serve(async (req) => {
     const googleOrderId = purchase.data.orderId || `GPA.${purchaseToken.substring(0, 16)}`;
     // Testkäufe kennzeichnen, damit die Telegram-Meldung sie als 🧪 ausweist
     const orderId = isTestToken ? `GPA.TEST-${googleOrderId}` : googleOrderId;
+    // Google confirmed the purchase: from here on the customer has paid (test purchases cost nothing).
+    log.bezahlt = !isRefunded && !isTestToken;
+    log.transaktion_id = orderId;
+    log.umgebung = isTestToken ? 'Test' : 'Production';
+
+    const dbProductId = await ermittleDbProdukt(supabase, playProductId, PLAY_TO_DB_MAP);
+    log.db_produkt_id = dbProductId;
+    if (!dbProductId && !isRefunded) {
+      log.status = 'unbekanntes_produkt';
+      log.fehler = `Store-Produkt ${playProductId} ist in produkte nicht bekannt (weder id noch play_store_id).`;
+      await protokolliereUndAlarmiere(supabase, log);
+      return new Response(JSON.stringify({ success: false, error: 'Kauf erhalten, Freischaltung folgt. Bitte kontaktiere uns, falls sie fehlt.' }), {
+        headers: { ...corsHeaders, "Content-Type": "application/json" },
+        status: 200,
+      });
+    }
 
     // Transaktion bei Google Play zwingend bestätigen (acknowledge)
     if (!isRefunded && purchase.data.acknowledgementState === 0) {
@@ -137,8 +159,10 @@ serve(async (req) => {
           .from('kaeufe')
           .delete()
           .eq('user_id', userId)
-          .in('produkt_id', [dbProductId, playProductId, productId]);
+          .in('produkt_id', [dbProductId, playProductId, productId].filter(Boolean));
       }
+      log.status = 'erstattet';
+      await protokolliereUndAlarmiere(supabase, log);
 
       return new Response(JSON.stringify({ 
         success: false, 
@@ -233,6 +257,7 @@ serve(async (req) => {
       .select('id')
       .in('user_id', targetUserIds)
       .in('produkt_id', [dbProductId, playProductId, productId])
+      .limit(1)
       .maybeSingle();
 
     const isAlreadyPurchased = !!existingKauf;
@@ -266,6 +291,11 @@ serve(async (req) => {
         updated_at: new Date().toISOString() 
       })
       .in('id', targetUserIds);
+
+    log.status = 'ok';
+    log.user_id = targetUserIds[0] ?? userId;
+    log.email = userEmail ?? null;
+    await protokolliereUndAlarmiere(supabase, log);
 
     // 📩 Kaufbestätigung per E-Mail versenden via Resend (NUR bei echten NEUKÄUFEN! Keine Test-Token, keine Duplikate!)
     const resendApiKey = Deno.env.get('RESEND_API_KEY');
@@ -318,6 +348,9 @@ serve(async (req) => {
 
   } catch (error: any) {
     console.error('verify-google-play-purchase:', error);
+    log.status = 'fehler';
+    log.fehler = String(error?.message || error);
+    await protokolliereUndAlarmiere(supabase, log);
     return new Response(JSON.stringify({ success: false, error: error.message || 'Verifizierungsfehler' }), {
       headers: { ...corsHeaders, "Content-Type": "application/json" },
       status: 200,

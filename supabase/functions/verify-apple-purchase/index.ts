@@ -1,6 +1,7 @@
 // Version: 1.0.0 - Prüft App-Store-Käufe über die App Store Server API und speichert sie in kaeufe
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2"
+import { ermittleDbProdukt, protokolliereUndAlarmiere, type KaufVersuch } from "../_shared/kaufProtokoll.ts"
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -112,8 +113,14 @@ serve(async (req) => {
     return new Response('ok', { headers: corsHeaders });
   }
 
+  const supabase = createClient(supabaseUrl, supabaseServiceKey)
+  // Collected step by step so the catch block can log as much as is known.
+  const log: KaufVersuch = { plattform: 'apple', bezahlt: false, status: 'fehler' };
+
   try {
     const { transactionId, productId } = await req.json()
+    log.store_produkt_id = productId ?? null;
+    log.transaktion_id = transactionId ? String(transactionId) : null;
 
     if (!transactionId || !productId) {
       throw new Error('Fehlende Parameter: transactionId oder productId erforderlich.');
@@ -121,8 +128,6 @@ serve(async (req) => {
     if (!APPLE_KEY_ID || !APPLE_ISSUER_ID || !APPLE_PRIVATE_KEY) {
       throw new Error('Apple-Schlüssel fehlen (APPLE_IAP_KEY_ID, APPLE_IAP_ISSUER_ID, APPLE_IAP_PRIVATE_KEY).');
     }
-
-    const supabase = createClient(supabaseUrl, supabaseServiceKey)
 
     // 1. Kauf bei Apple prüfen
     const tx = await fetchAppleTransaction(String(transactionId));
@@ -135,11 +140,20 @@ serve(async (req) => {
     }
 
     const storeProductId: string = tx.productId;
-    const dbProductId = STORE_TO_DB_MAP[storeProductId] || storeProductId;
     const isSandbox = tx.environment === 'Sandbox';
     const orderId = `${isSandbox ? 'APPLE.SANDBOX' : 'APPLE'}.${tx.originalTransactionId || tx.transactionId}`;
     const price = typeof tx.price === 'number' ? tx.price / 1000 : 1.99;
     const currency = tx.currency || 'EUR';
+    // Apple confirmed the transaction: from here on the customer has paid.
+    log.bezahlt = !tx.revocationDate;
+    log.store_produkt_id = storeProductId;
+    log.transaktion_id = orderId;
+    log.preis = price;
+    log.waehrung = currency;
+    log.umgebung = tx.environment ?? null;
+
+    const dbProductId = await ermittleDbProdukt(supabase, storeProductId, STORE_TO_DB_MAP);
+    log.db_produkt_id = dbProductId;
 
     // 2. Käufer ermitteln: nur aus dem Login-Token, nie aus dem Request-Body
     let userId: string | null = null;
@@ -152,12 +166,23 @@ serve(async (req) => {
         userEmail = authData.user.email ?? null;
       }
     }
+    log.user_id = userId;
+    log.email = userEmail;
+
+    if (!dbProductId) {
+      log.status = 'unbekanntes_produkt';
+      log.fehler = `Store-Produkt ${storeProductId} ist in produkte nicht bekannt (weder id noch play_store_id).`;
+      await protokolliereUndAlarmiere(supabase, log);
+      return jsonResponse({ success: false, error: 'Kauf erhalten, Freischaltung folgt. Bitte kontaktiere uns, falls sie fehlt.' });
+    }
 
     // Erstattet/widerrufen: Freischaltung entfernen
     if (tx.revocationDate) {
       if (userId) {
         await supabase.from('kaeufe').delete().eq('user_id', userId).eq('produkt_id', dbProductId);
       }
+      log.status = 'erstattet';
+      await protokolliereUndAlarmiere(supabase, log);
       return jsonResponse({ success: false, refunded: true, error: 'Dieser Kauf wurde von Apple erstattet.' });
     }
 
@@ -180,6 +205,8 @@ serve(async (req) => {
         await supabase.from('profiles').upsert({ id: userId, email: gastEmail, is_premium: true });
       }
       userEmail = `App Store Gast (${orderId})`;
+      log.user_id = userId;
+      log.email = userEmail;
     }
 
     // 3. In public.kaeufe speichern (gleiches Schema wie Google Play)
@@ -205,6 +232,9 @@ serve(async (req) => {
       .update({ is_premium: true, updated_at: new Date().toISOString() })
       .eq('id', userId);
 
+    log.status = 'ok';
+    await protokolliereUndAlarmiere(supabase, log);
+
     return jsonResponse({
       success: true,
       orderId,
@@ -216,6 +246,9 @@ serve(async (req) => {
 
   } catch (error: any) {
     console.error('verify-apple-purchase:', error);
+    log.status = 'fehler';
+    log.fehler = String(error?.message || error);
+    await protokolliereUndAlarmiere(supabase, log);
     return jsonResponse({ success: false, error: error.message || 'Verifizierungsfehler' });
   }
 })

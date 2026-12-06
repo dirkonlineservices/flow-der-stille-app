@@ -1,6 +1,7 @@
 // @ts-nocheck
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2"
+import { protokolliereUndAlarmiere, type KaufVersuch } from "../_shared/kaufProtokoll.ts"
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -42,6 +43,10 @@ serve(async (req) => {
     return new Response('ok', { headers: corsHeaders })
   }
 
+  const logClient = createClient(Deno.env.get('SUPABASE_URL') ?? '', Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '');
+  // Collected step by step so the catch block can log as much as is known.
+  const log: KaufVersuch = { plattform: 'paypal', bezahlt: false, status: 'fehler', waehrung: 'EUR' };
+
   try {
     const authHeader = req.headers.get('Authorization');
     if (!authHeader) throw new Error("Missing Authorization header");
@@ -51,6 +56,9 @@ serve(async (req) => {
     
     const payload = JSON.parse(bodyText);
     const { transaction_id, product_id, product_name, price, guest_email, guest_name } = payload;
+    log.store_produkt_id = product_id ?? null;
+    log.transaktion_id = transaction_id ?? null;
+    log.email = guest_email ?? null;
 
     const supabaseUrl = Deno.env.get('SUPABASE_URL') ?? '';
     const supabaseServiceKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '';
@@ -76,14 +84,21 @@ serve(async (req) => {
 
     const paidAmount = orderDetails.purchase_units?.[0]?.amount;
     const paidValue = parseFloat(paidAmount?.value || '0');
+    // PayPal confirmed the order: from here on the customer has paid.
+    log.bezahlt = true;
+    log.preis = paidValue;
+    log.waehrung = paidAmount?.currency_code ?? 'EUR';
+    log.email = orderDetails.payer?.email_address || guest_email || null;
     const { data: produktRow } = await supabaseClient
       .from('produkte')
       .select('preis')
       .eq('id', product_id)
       .maybeSingle();
     if (!produktRow) {
+      log.status = 'unbekanntes_produkt';
       throw new Error(`Unbekanntes Produkt: ${product_id}`);
     }
+    log.db_produkt_id = product_id;
     // Optional web promotion (app_config promo_*): accept the discounted price while it runs.
     // 2 hours grace after promo_ende so orders started just before midnight still unlock.
     let mindestPreis = Number(produktRow.preis);
@@ -187,9 +202,16 @@ serve(async (req) => {
       dbError = error;
     }
 
+    log.user_id = activeUserId ?? null;
+    log.email = userEmail;
     if (dbError) {
       console.error(`Kauf ${paypalOrderId} konnte NICHT in kaeufe gespeichert werden:`, dbError.message);
+      log.status = 'fehler';
+      log.fehler = `Kauf nicht gespeichert: ${dbError.message}`;
+    } else {
+      log.status = 'ok';
     }
+    await protokolliereUndAlarmiere(logClient, log);
 
     // 2. Rollen Update (falls registrierter User)
     if (activeUserId) {
@@ -290,6 +312,9 @@ serve(async (req) => {
 
   } catch (error: any) {
     console.error("Backend Fehler:", error.message);
+    if (log.status !== 'unbekanntes_produkt') log.status = 'fehler';
+    log.fehler = String(error?.message || error);
+    await protokolliereUndAlarmiere(logClient, log);
     return new Response(
       JSON.stringify({ error: error.message }),
       { headers: { ...corsHeaders, 'Content-Type': 'application/json' }, status: 400 } 
