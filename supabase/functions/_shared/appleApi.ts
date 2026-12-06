@@ -4,6 +4,11 @@ const APPLE_ISSUER_ID = Deno.env.get('APPLE_IAP_ISSUER_ID') ?? '';
 const APPLE_PRIVATE_KEY = Deno.env.get('APPLE_IAP_PRIVATE_KEY') ?? '';
 export const BUNDLE_ID = 'app.flowderstille.de';
 
+// App Store product IDs that differ from produkte.play_store_id (checked in App Store Connect 06.12.2026).
+export const APPLE_PRODUKT_ALIAS: Record<string, string> = {
+  'fds_selbsthypnose_fokus': 'selbsthypnose_fokus&konzentration',
+};
+
 const APPLE_API_PRODUCTION = 'https://api.storekit.itunes.apple.com';
 const APPLE_API_SANDBOX = 'https://api.storekit-sandbox.itunes.apple.com';
 

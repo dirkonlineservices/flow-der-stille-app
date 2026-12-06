@@ -9,7 +9,7 @@
 // - Refund / revoke: removes the unlock from kaeufe and sends a Telegram info.
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts"
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2"
-import { BUNDLE_ID, decodeJwsPayload, fetchAppleTransaction } from "../_shared/appleApi.ts"
+import { APPLE_PRODUKT_ALIAS, BUNDLE_ID, decodeJwsPayload, fetchAppleTransaction } from "../_shared/appleApi.ts"
 import {
   ermittleDbProdukt, meldeErstattung, protokolliereKauf, protokolliereUndAlarmiere, warte, type KaufVersuch,
 } from "../_shared/kaufProtokoll.ts"
@@ -70,7 +70,7 @@ serve(async (req) => {
     log.preis = typeof tx.price === 'number' ? tx.price / 1000 : null
     log.waehrung = tx.currency ?? null
     log.umgebung = tx.environment ?? null
-    log.db_produkt_id = await ermittleDbProdukt(supabase, tx.productId)
+    log.db_produkt_id = await ermittleDbProdukt(supabase, tx.productId, APPLE_PRODUKT_ALIAS)
 
     // Refund or revoke: remove the unlock.
     if (tx.revocationDate || typ === 'REFUND' || typ === 'REVOKE') {

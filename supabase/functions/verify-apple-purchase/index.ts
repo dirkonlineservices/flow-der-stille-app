@@ -39,6 +39,8 @@ const STORE_TO_DB_MAP: Record<string, string> = {
   'fds_hypnose_gesunde_ernaehrung': 'selbsthypnose_ernaehrung',
   'fds_selbsthypnose_fokus_absolute_konzentration': 'selbsthypnose_fokus&konzentration',
   'fds_hypnose_fokus': 'selbsthypnose_fokus&konzentration',
+  // App Store uses the short ID for this product (Google Play: fds_selbsthypnose_fokus_absolute_konzentration)
+  'fds_selbsthypnose_fokus': 'selbsthypnose_fokus&konzentration',
   'fds_selbsthypnose_besserer_tieferer_schlaf': 'selbsthypnose_besser_und_erholsamer_schlaf',
   'fds_herzkompass_meditation': 'meditation_herzkompass',
   'fds_meditation_inneres_kind': 'meditation_inneres_kind',
