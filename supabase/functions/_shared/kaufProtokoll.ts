@@ -11,9 +11,11 @@ export type KaufVersuch = {
   preis?: number | null;
   waehrung?: string | null;
   bezahlt: boolean;
-  status: 'ok' | 'fehler' | 'unbekanntes_produkt' | 'erstattet';
+  status: 'ok' | 'fehler' | 'unbekanntes_produkt' | 'erstattet' | 'nicht_freigeschaltet' | 'info';
   fehler?: string | null;
   umgebung?: string | null;
+  quelle?: 'app' | 'store_meldung';
+  meldung?: string | null;
 };
 
 const PLATTFORM_NAME: Record<string, string> = { apple: 'App Store', google: 'Google Play', paypal: 'PayPal' };
@@ -49,7 +51,7 @@ export async function sendeTelegramAlarm(text: string): Promise<void> {
 // Log the attempt and, if money was taken but nothing was unlocked, alert on Telegram.
 export async function protokolliereUndAlarmiere(supabase: any, v: KaufVersuch): Promise<void> {
   await protokolliereKauf(supabase, v);
-  if (v.bezahlt && v.status !== 'ok' && v.status !== 'erstattet') {
+  if (v.bezahlt && v.status !== 'ok' && v.status !== 'erstattet' && v.status !== 'info') {
     const zeit = new Date().toLocaleString('de-DE', { timeZone: 'Europe/Berlin' });
     const betrag = v.preis != null ? `${v.preis} ${v.waehrung || ''}`.trim() : 'unbekannt';
     const text =
@@ -61,7 +63,8 @@ export async function protokolliereUndAlarmiere(supabase: any, v: KaufVersuch): 
       `Betrag: ${betrag}\n` +
       `Kunde: ${v.email || v.user_id || 'Gast'}\n` +
       `Transaktion: ${v.transaktion_id || '?'}\n` +
-      `Fehler: ${v.fehler || v.status}\n\n` +
+      `Fehler: ${v.fehler || v.status}\n` +
+      `Quelle: ${v.quelle === 'store_meldung' ? 'Meldung vom Store' : 'App/Webseite'}\n\n` +
       `Details: Tabelle kauf_versuche`;
     await sendeTelegramAlarm(text);
   }
@@ -88,3 +91,18 @@ export async function ermittleDbProdukt(
   }
   return null;
 }
+
+// Info message for refunds reported by a store (no alarm emoji, but worth knowing).
+export async function meldeErstattung(v: KaufVersuch, geloescht: number): Promise<void> {
+  const zeit = new Date().toLocaleString('de-DE', { timeZone: 'Europe/Berlin' });
+  await sendeTelegramAlarm(
+    `↩️ Erstattung gemeldet\n\n` +
+    `Weg: ${PLATTFORM_NAME[v.plattform] || v.plattform}\n` +
+    `Zeit: ${zeit}\n` +
+    `Produkt: ${v.db_produkt_id || v.store_produkt_id || '?'}\n` +
+    `Transaktion: ${v.transaktion_id || '?'}\n` +
+    `Freischaltung entfernt: ${geloescht > 0 ? `ja (${geloescht})` : 'kein Eintrag gefunden'}`
+  );
+}
+
+export const warte = (ms: number) => new Promise((r) => setTimeout(r, ms));
