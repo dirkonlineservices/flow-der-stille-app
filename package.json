@@ -17,7 +17,7 @@
     "@awesome-cordova-plugins/in-app-purchase-2": "^9.2.0",
     "@capacitor/app": "^8.1.1",
     "@capacitor/browser": "^8.0.4",
-    "@capacitor/ios": "^8.5.2",
+    "@capacitor/ios": "^8.6.3",
     "@capawesome/capacitor-app-update": "^8.0.3",
     "@google/genai": "latest",
     "@google/generative-ai": "^0.24.1",
@@ -44,9 +44,9 @@
     "vite": "^6.2.0"
   },
   "devDependencies": {
-    "@capacitor/android": "^8.4.0",
-    "@capacitor/cli": "^8.4.0",
-    "@capacitor/core": "^8.4.0",
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^8.6.3",
     "@rollup/wasm-node": "^4.63.5",
     "@types/bcryptjs": "^2.4.6",
     "@types/cookie-parser": "^1.4.10",
