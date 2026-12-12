@@ -109,3 +109,9 @@ Alle Store-IDs sind 1:1 identisch zwischen iOS App Store, Google Play und Supaba
   - Auf hellen Karten (z. B. gelblich/beige Bernstein-Boxen wie der Express-Gastkauf) dürfen keine weißen oder hellgelben Texte liegen. Überschriften und Anleitungen dort immer in `text-stone-950 font-bold`.
   - Helle Salbeitöne (z. B. `#8A9A8A`) dürfen nur als dezente Schmuckelemente oder Hintergründe dienen, niemals für kleine Textzahlen oder Untertitel auf hellem Grund (dafür immer dunkle Grüntöne wie `#344034` / `text-emerald-900` oder `text-stone-800` nutzen).
 
+
+## 10. AGENTEN-ZUGANG (STAND 12.12.2026, Details in `docs/AGENT_MCP.md`)
+- **Statische Startseite für Agenten**: `index.html` enthält `HOME-ONLY`-Blöcke (H1, Links, Kontakt, Canonical). `scripts/agent-ready.mjs` (läuft in `npm run build`) baut daraus `dist/app.html` für alle Unterseiten und schreibt die Routenliste in `dist/.htaccess`.
+- **Neue Top-Level-Route** in `src/index.tsx` wird beim Build automatisch freigeschaltet. Ohne Build liefert sie live **404**.
+- **MCP-Server** `https://flow-der-stille.de/mcp` läuft als Cloudflare Worker (`workers/mcp/`), nicht bei Hostinger. Er wird **nicht** mit dem Git-Push aktualisiert: nach Änderungen an Produkten, Preisen oder Blogartikeln `npm run mcp:build` und `cd workers/mcp && npx wrangler deploy`.
+- **Produktliste an drei Stellen** pflegen: `workers/mcp/offer.ts`, WebMCP-Script am Ende von `index.html`, `public/index.md`.
