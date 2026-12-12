@@ -13,6 +13,7 @@ import { isKnownAdminEmail } from '../lib/adminSecurity';
 import { offlineManager } from '../lib/offlineAudioService';
 import { getSupabase } from '../lib/supabaseClient';
 import { subscribeToNewsletter } from '../lib/newsletterService';
+import { formatPlayerTime } from '../lib/formatTime';
 
 interface MeditationStation {
   number: string;
@@ -311,11 +312,7 @@ export default function RauhnaechtePreviewPage() {
     setIsMuted(audio.muted);
   };
 
-  const formatTime = (secs: number) => {
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${s < 10 ? '0' : ''}${s}`;
-  };
+  const formatTime = formatPlayerTime;
 
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] transition-colors duration-200 pb-20">

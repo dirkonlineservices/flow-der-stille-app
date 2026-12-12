@@ -12,6 +12,7 @@ import { Play, Pause, Loader2 } from 'lucide-react';
 import DisclaimerModal from './DisclaimerModal';
 import { useProtectedStream } from '../hooks/useProtectedStream';
 import { OfflineDownloadButton } from './OfflineDownloadButton';
+import { formatPlayerTime } from '../lib/formatTime';
 
 export function AudioPlayerButton({ produkt }: { produkt: any }) {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -23,12 +24,7 @@ export function AudioPlayerButton({ produkt }: { produkt: any }) {
   const audioRef = useRef<HTMLAudioElement>(null);
   const stream = useProtectedStream(produkt);
 
-  const formatTime = (secs: number) => {
-    if (isNaN(secs)) return "0:00";
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${s.toString().padStart(2, '0')}`;
-  };
+  const formatTime = formatPlayerTime;
 
   useEffect(() => {
     const audio = audioRef.current;

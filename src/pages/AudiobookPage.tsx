@@ -13,6 +13,7 @@ import { offlineManager } from '../lib/offlineAudioService';
 import { getOfflineProductById, PRODUKT_COLUMNS } from '../lib/offlineProductsService';
 import { OfflineDownloadButton } from '../components/OfflineDownloadButton';
 import { isKnownAdminEmail } from '../lib/adminSecurity';
+import { formatPlayerTime } from '../lib/formatTime';
 
 export interface FormattedAudiobookChapter extends AudiobookChapter {
   number: string;
@@ -551,12 +552,7 @@ export default function AudiobookPage() {
     }
   };
 
-  const formatTime = (secs: number) => {
-    if (isNaN(secs)) return '0:00';
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${s < 10 ? '0' : ''}${s}`;
-  };
+  const formatTime = formatPlayerTime;
 
   const audiobookSchema = {
     "@context": "https://schema.org",

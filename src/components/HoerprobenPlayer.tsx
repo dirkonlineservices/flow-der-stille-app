@@ -16,6 +16,7 @@ import { useProtectedStream } from '../hooks/useProtectedStream';
 import { getPlayableAudioUrl } from '../lib/offlineAudioService';
 import { OfflineDownloadButton } from './OfflineDownloadButton';
 import { isFreeProduct } from '../lib/audioStream';
+import { formatPlayerTime } from '../lib/formatTime';
 
 interface Props {
   /** Das komplette Produkt-Objekt aus Supabase */
@@ -88,12 +89,7 @@ export function HoerprobenPlayer({ produkt, variant = 'compact', showProductLink
     Math.max(15, (duration || Number(produkt?.dauer) || 120) - startTime)
   );
 
-  const formatTime = (secs: number) => {
-    if (!secs || isNaN(secs) || !isFinite(secs)) return '0:00';
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${s.toString().padStart(2, '0')}`;
-  };
+  const formatTime = formatPlayerTime;
 
   const togglePlay = () => {
     const audio = audioRef.current;

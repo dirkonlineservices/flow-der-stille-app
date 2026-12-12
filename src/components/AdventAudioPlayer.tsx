@@ -8,6 +8,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { Play, Pause, Headphones, Loader2 } from 'lucide-react';
+import { formatPlayerTime } from '../lib/formatTime';
 
 interface Props {
   src: string;
@@ -17,12 +18,7 @@ interface Props {
   title: string;
 }
 
-const formatTime = (secs: number) => {
-  if (!Number.isFinite(secs) || secs < 0) return '0:00';
-  const m = Math.floor(secs / 60);
-  const s = Math.floor(secs % 60);
-  return `${m}:${s.toString().padStart(2, '0')}`;
-};
+const formatTime = formatPlayerTime;
 
 export function AdventAudioPlayer({ src, label, title }: Props) {
   const audioRef = useRef<HTMLAudioElement>(null);

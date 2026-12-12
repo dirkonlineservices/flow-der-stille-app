@@ -14,6 +14,7 @@ import DisclaimerModal from './DisclaimerModal';
 import { useProtectedStream } from '../hooks/useProtectedStream';
 import { OfflineDownloadButton } from './OfflineDownloadButton';
 import { PRODUKT_COLUMNS } from '../lib/offlineProductsService';
+import { formatPlayerTime } from '../lib/formatTime';
 
 export default function SingleAudioPlayer({ produktId }: { produktId: string }) {
   const [produkt, setProdukt] = useState<any>(null);
@@ -27,12 +28,7 @@ export default function SingleAudioPlayer({ produktId }: { produktId: string }) 
   const audioRef = useRef<HTMLAudioElement>(null);
   const stream = useProtectedStream(produkt);
 
-  const formatTime = (secs: number) => {
-    if (isNaN(secs)) return "0:00";
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${s.toString().padStart(2, '0')}`;
-  };
+  const formatTime = formatPlayerTime;
 
   const handleTimeUpdate = () => {
     if (audioRef.current) setCurrentTime(audioRef.current.currentTime);

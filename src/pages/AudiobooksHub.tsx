@@ -15,6 +15,7 @@ import AudioDisclaimerNotice from '../components/AudioDisclaimerNotice';
 import FullAudioRegistrationModal from '../components/FullAudioRegistrationModal';
 import { HoerprobenPlayer } from '../components/HoerprobenPlayer';
 import { isKnownAdminEmail } from '../lib/adminSecurity';
+import { formatPlayerTime } from '../lib/formatTime';
 
 export default function AudiobooksHub() {
   const { user } = useAuth();
@@ -114,12 +115,7 @@ export default function AudiobooksHub() {
     }
   };
 
-  const formatTime = (secs: number) => {
-    if (isNaN(secs)) return '0:00';
-    const m = Math.floor(secs / 60);
-    const s = Math.floor(secs % 60);
-    return `${m}:${s < 10 ? '0' : ''}${s}`;
-  };
+  const formatTime = formatPlayerTime;
 
   // =========================================================================
   // Hauptansicht für alle Besucher
