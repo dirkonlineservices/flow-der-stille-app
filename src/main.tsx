@@ -10,6 +10,9 @@ import { initConsentState } from './lib/tracking';
 logSupabaseEnvStatus();
 initConsentState();
 
+// Statische Startseiten-Tags (für Agenten ohne JavaScript) räumen, Helmet setzt sie pro Seite neu
+document.querySelectorAll('[data-static-home]').forEach((el) => el.remove());
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <HelmetProvider> {/* NEU: Hier wird das SEO-Fundament gespannt */}

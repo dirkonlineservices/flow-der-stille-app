@@ -1,0 +1,56 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "de.flow-der-stille/site",
+    "title": "Flow der Stille",
+    "version": "1.0.0"
+  },
+  "description": "Tools for flow-der-stille.de, a German platform and app for guided meditation, self-hypnosis (Selbsthypnose), audiobooks and breathing exercises. The tools run in the browser via WebMCP (navigator.modelContext) on every page of the site; there is no separate remote MCP endpoint.",
+  "websiteUrl": "https://flow-der-stille.de/",
+  "transport": {
+    "type": "webmcp",
+    "endpoint": "https://flow-der-stille.de/"
+  },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "authentication": { "required": false },
+  "tools": [
+    {
+      "name": "get_business_info",
+      "description": "Returns who runs Flow der Stille, contact details (email, phone, address), app store links and legal pages.",
+      "inputSchema": { "type": "object", "properties": {} },
+      "annotations": { "readOnlyHint": true }
+    },
+    {
+      "name": "list_offers",
+      "description": "Lists the paid audio products in the Ruhe-Shop (one-time purchases in EUR, streaming only, no subscription). The app itself is free.",
+      "inputSchema": { "type": "object", "properties": {} },
+      "annotations": { "readOnlyHint": true }
+    },
+    {
+      "name": "open_page",
+      "description": "Opens a section of flow-der-stille.de in the current tab.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "string",
+            "enum": ["start", "meditation", "selbsthypnose", "hoerbuecher", "uebungen", "hoerproben", "ruhe_shop", "app", "faq", "ueber_uns", "kontakt", "impressum", "datenschutz", "agb"]
+          }
+        },
+        "required": ["page"]
+      }
+    }
+  ],
+  "resources": [
+    { "uri": "https://flow-der-stille.de/llms.txt", "name": "llms.txt", "mimeType": "text/plain" },
+    { "uri": "https://flow-der-stille.de/index.md", "name": "Startseite als Markdown", "mimeType": "text/markdown" }
+  ],
+  "contact": {
+    "email": "info@flow-der-stille.de",
+    "url": "https://flow-der-stille.de/kontakt"
+  }
+}

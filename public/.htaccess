@@ -1,3 +1,10 @@
+<IfModule mod_mime.c>
+  AddType "text/markdown; charset=utf-8" .md
+</IfModule>
+
+# Unbekannte URLs: echter 404-Status, Inhalt ist die React-App (zeigt NotFound)
+ErrorDocument 404 /app.html
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
@@ -7,10 +14,21 @@
   RewriteRule ^premium-dashboard/?$ /ruhe-shop [R=301,L,NE]
   RewriteRule ^weihnachtskalender/?$ /adventskalender [R=301,L,NE]
   RewriteRule ^advent/?$ /adventskalender [R=301,L,NE]
+
+  # Agenten, die Markdown verlangen (Accept: text/markdown), bekommen die Startseite als Markdown
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^(index\.html)?$ /index.md [L]
+
   RewriteRule ^index\.html$ - [L]
+  RewriteRule ^app\.html$ - [L]
+
+  # SPA: nur bekannte Routen aus src/index.tsx liefern die App mit Status 200.
+  # Die Liste schreibt scripts/agent-ready.mjs beim Build (nur in dist/.htaccess).
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+  # >>> SPA-ROUTES
+  RewriteRule ^(__SPA_ROUTES__)(/.*)?$ /app.html [L]
+  # <<< SPA-ROUTES
 </IfModule>
 
 <IfModule mod_headers.c>
@@ -18,5 +36,15 @@
     Header set Content-Type "application/json"
     Header set Access-Control-Allow-Origin "*"
   </Files>
-</IfModule>
 
+  <Files "server-card.json">
+    Header set Content-Type "application/json"
+    Header set Access-Control-Allow-Origin "*"
+  </Files>
+
+  # Startseite: auf llms.txt, Markdown-Fassung und Agenten-Manifeste verweisen (RFC 8288)
+  <FilesMatch "^index\.(html|md)$">
+    Header set Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/ai-catalog.json>; rel=\"service-desc\"; type=\"application/json\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+    Header append Vary "Accept"
+  </FilesMatch>
+</IfModule>

@@ -8,7 +8,12 @@
     <!-- Safari Smart App Banner for the iOS app -->
     <meta name="apple-itunes-app" content="app-id=6821544372" />
     <!-- description, keywords, author, robots & canonical setzt SEO.tsx pro Seite (keine Duplikate im <head>) -->
-    <title>Flow der Stille – Meditation, Selbsthypnose &amp; Vagusnerv-Entspannung</title>
+    <title>Flow der Stille | Meditation, Selbsthypnose und Vagusnerv-Entspannung</title>
+    <!-- HOME-ONLY:START (scripts/agent-ready.mjs entfernt diesen Block in dist/app.html für alle Unterseiten) -->
+    <meta name="description" content="Geführte Meditationen, Selbsthypnosen, Hörbücher und Atemübungen für innere Ruhe und Stressreduktion. Kostenlose App für iPhone und Android, Einmalkäufe ab 1,99 € ohne Abo." data-static-home />
+    <link rel="canonical" href="https://flow-der-stille.de/" data-static-home />
+    <link rel="alternate" type="text/markdown" href="/index.md" />
+    <!-- HOME-ONLY:END -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/favicon.svg" />
 
@@ -102,21 +107,54 @@
             "@type": "Organization",
             "@id": "https://flow-der-stille.de/#organization",
             "name": "Flow der Stille",
+            "legalName": "DS Online Services",
             "url": "https://flow-der-stille.de",
             "logo": "https://flow-der-stille.de/logo-transparent.png",
-            "description": "Plattform & App für geführte Meditationen, Achtsamkeit, Selbsthypnose, Vagusnerv-Entspannung und nachhaltige Stressreduktion.",
+            "description": "Plattform und App für geführte Meditationen, Achtsamkeit, Selbsthypnose, Vagusnerv-Entspannung und nachhaltige Stressreduktion.",
+            "email": "info@flow-der-stille.de",
+            "telephone": "+49 1590 6122744",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Riedgrasweg 30",
+              "postalCode": "70599",
+              "addressLocality": "Stuttgart",
+              "addressCountry": "DE"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "customer support",
+              "email": "info@flow-der-stille.de",
+              "telephone": "+49 1590 6122744",
+              "availableLanguage": ["de"],
+              "url": "https://flow-der-stille.de/kontakt"
+            },
+            "sameAs": [
+              "https://www.instagram.com/flowderstille",
+              "https://www.facebook.com/flowderstille",
+              "https://apps.apple.com/de/app/flow-der-stille-entspannung/id6821544372",
+              "https://play.google.com/store/apps/details?id=app.flowderstille.de"
+            ],
             "founder": [
               {
                 "@type": "Person",
                 "name": "Jacqueline Schmetzer",
-                "jobTitle": "Autorin & Mentaltrainerin"
+                "jobTitle": "Autorin und Mentaltrainerin"
               },
               {
                 "@type": "Person",
                 "name": "Dirk Schmetzer",
-                "jobTitle": "Betreiber & Entwickler"
+                "jobTitle": "Betreiber und Entwickler"
               }
-            ]
+            ],
+            "hasOfferCatalog": { "@id": "https://flow-der-stille.de/#ruhe-shop" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://flow-der-stille.de/#website",
+            "name": "Flow der Stille",
+            "url": "https://flow-der-stille.de/",
+            "inLanguage": "de-DE",
+            "publisher": { "@id": "https://flow-der-stille.de/#organization" }
           },
           {
             "@type": "WebApplication",
@@ -130,18 +168,164 @@
               "price": "0",
               "priceCurrency": "EUR"
             }
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://flow-der-stille.de/#ios-app",
+            "name": "Flow der Stille: Selbsthypnose",
+            "operatingSystem": "iOS",
+            "applicationCategory": "HealthApplication",
+            "downloadUrl": "https://apps.apple.com/de/app/flow-der-stille-entspannung/id6821544372",
+            "publisher": { "@id": "https://flow-der-stille.de/#organization" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://flow-der-stille.de/#android-app",
+            "name": "Flow der Stille",
+            "operatingSystem": "Android",
+            "applicationCategory": "HealthApplication",
+            "downloadUrl": "https://play.google.com/store/apps/details?id=app.flowderstille.de",
+            "publisher": { "@id": "https://flow-der-stille.de/#organization" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+          },
+          {
+            "@type": "OfferCatalog",
+            "@id": "https://flow-der-stille.de/#ruhe-shop",
+            "name": "Ruhe-Shop",
+            "url": "https://flow-der-stille.de/ruhe-shop",
+            "description": "Einmalkäufe zum Streaming im Web-Player und in den Apps. Kein Abo.",
+            "itemListElement": [
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Selbsthypnose: Mehr Selbstbewusstsein und Inneres Vertrauen", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Selbsthypnose: Fokus und Absolute Konzentration", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Selbsthypnose: Gesunde Ernährung und Aktiver Lebensstil", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Meditation Innere Ruhe", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Meditation Inneres Kind", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Meditation Herzkompass", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "1.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Meditation Loslassen", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "4.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Hörbuch: Der Tag, an dem der Schmetterling erwachte (Teil 1)", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "4.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Hörbuch: Wo die Seele den Wind berührt (Teil 2)", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "4.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Hörbuch: Mut zum Echtsein", "brand": { "@type": "Brand", "name": "Flow der Stille" } } },
+              { "@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "url": "https://flow-der-stille.de/ruhe-shop", "itemOffered": { "@type": "Product", "name": "Meditationszyklus: Yggdrasils Atem | 12 Rauhnächte auf der Schwelle", "brand": { "@type": "Brand", "name": "Flow der Stille" } } }
+            ]
           }
         ]
       }
     </script>
 
     <script type="module" src="/src/main.tsx"></script>
+    <!-- HOME-ONLY:START -->
+    <style>
+      .fds-shell{max-width:44rem;margin:0 auto;padding:3rem 1.25rem;font-family:Inter,system-ui,sans-serif;color:#1C1917;background:#F5F5F0;line-height:1.6}
+      .fds-shell h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:2rem;line-height:1.2;color:#0C0A09;margin:0 0 1rem}
+      .fds-shell a{color:#344034}
+      .fds-shell nav{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin:1.25rem 0;font-size:.95rem}
+    </style>
+    <!-- HOME-ONLY:END -->
   </head>
   <body>
     <!-- Google Tag Manager (noscript) -->
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WPRLW9H9"
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
-    <div id="root"></div>
+    <div id="root"><!-- HOME-ONLY:START --><main class="fds-shell">
+      <h1>Flow der Stille: Meditation, Selbsthypnose und Atemübungen für innere Ruhe</h1>
+      <p>Geführte Meditationen, Selbsthypnosen, Hörbücher und Atemübungen von Jacqueline Schmetzer. Die App für iPhone und Android ist kostenlos. Einzelne Audios gibt es im Ruhe-Shop als Einmalkauf ab 1,99&nbsp;€, ohne Abo.</p>
+      <nav aria-label="Bereiche">
+        <a href="/meditation">Meditationen</a>
+        <a href="/selbsthypnose">Selbsthypnosen</a>
+        <a href="/hoerbuecher">Hörbücher</a>
+        <a href="/uebungen">Atemübungen</a>
+        <a href="/ruhe-shop">Ruhe-Shop</a>
+        <a href="/app">App für iPhone und Android</a>
+        <a href="/faq">FAQ</a>
+      </nav>
+      <p>Kontakt: <a href="mailto:info@flow-der-stille.de">info@flow-der-stille.de</a> · <a href="tel:+4915906122744">0159 06122744</a></p>
+      <nav aria-label="Über uns und Rechtliches">
+        <a href="/ueber-uns">Über uns</a>
+        <a href="/kontakt">Kontakt</a>
+        <a href="/impressum">Impressum</a>
+        <a href="/datenschutz">Datenschutz</a>
+        <a href="/agb">AGB</a>
+      </nav>
+    </main><!-- HOME-ONLY:END --></div>
+    <!-- WebMCP: Werkzeuge für Browser-Agenten (navigator.modelContext). Ohne Unterstützung im Browser passiert nichts. -->
+    <script>
+      (function () {
+        var mc = navigator.modelContext;
+        if (!mc || typeof mc.registerTool !== 'function') return;
+        var SITE = 'https://flow-der-stille.de';
+        var text = function (data) {
+          return { content: [{ type: 'text', text: typeof data === 'string' ? data : JSON.stringify(data, null, 2) }] };
+        };
+        var PAGES = {
+          start: '/', meditation: '/meditation', selbsthypnose: '/selbsthypnose', hoerbuecher: '/hoerbuecher',
+          uebungen: '/uebungen', hoerproben: '/hoerproben', ruhe_shop: '/ruhe-shop', app: '/app', faq: '/faq',
+          ueber_uns: '/ueber-uns', kontakt: '/kontakt', impressum: '/impressum', datenschutz: '/datenschutz', agb: '/agb'
+        };
+        var OFFERS = [
+          ['Selbsthypnose: Mehr Selbstbewusstsein und Inneres Vertrauen', 1.99],
+          ['Selbsthypnose: Fokus und Absolute Konzentration', 1.99],
+          ['Selbsthypnose: Gesunde Ernährung und Aktiver Lebensstil', 1.99],
+          ['Meditation Innere Ruhe', 1.99],
+          ['Meditation Inneres Kind', 1.99],
+          ['Meditation Herzkompass', 1.99],
+          ['Meditation Loslassen', 1.99],
+          ['Hörbuch: Der Tag, an dem der Schmetterling erwachte (Teil 1)', 4.99],
+          ['Hörbuch: Wo die Seele den Wind berührt (Teil 2)', 4.99],
+          ['Hörbuch: Mut zum Echtsein', 4.99],
+          ['Meditationszyklus: Yggdrasils Atem | 12 Rauhnächte auf der Schwelle', 9.99]
+        ];
+        var tools = [
+          {
+            name: 'get_business_info',
+            description: 'Returns who runs Flow der Stille, contact details (email, phone, address), app store links and legal pages.',
+            inputSchema: { type: 'object', properties: {} },
+            annotations: { readOnlyHint: true },
+            execute: async function () {
+              return text({
+                name: 'Flow der Stille', operator: 'DS Online Services',
+                address: 'Riedgrasweg 30, 70599 Stuttgart, Deutschland',
+                email: 'info@flow-der-stille.de', telephone: '+49 1590 6122744',
+                about: SITE + '/ueber-uns', contact: SITE + '/kontakt', imprint: SITE + '/impressum',
+                privacy: SITE + '/datenschutz', terms: SITE + '/agb',
+                ios_app: 'https://apps.apple.com/de/app/flow-der-stille-entspannung/id6821544372',
+                android_app: 'https://play.google.com/store/apps/details?id=app.flowderstille.de'
+              });
+            }
+          },
+          {
+            name: 'list_offers',
+            description: 'Lists the paid audio products in the Ruhe-Shop (one-time purchases in EUR, streaming only, no subscription). The app itself is free.',
+            inputSchema: { type: 'object', properties: {} },
+            annotations: { readOnlyHint: true },
+            execute: async function () {
+              return text({
+                currency: 'EUR', subscription: false, shop: SITE + '/ruhe-shop',
+                offers: OFFERS.map(function (o) { return { name: o[0], price: o[1] }; })
+              });
+            }
+          },
+          {
+            name: 'open_page',
+            description: 'Opens a section of flow-der-stille.de in the current tab, for example meditations, self-hypnosis sessions, audiobooks, breathing exercises, the shop, contact or legal pages.',
+            inputSchema: {
+              type: 'object',
+              properties: { page: { type: 'string', enum: Object.keys(PAGES), description: 'Section to open' } },
+              required: ['page']
+            },
+            execute: async function (input) {
+              var path = PAGES[input && input.page];
+              if (!path) return text('Unknown page. Allowed: ' + Object.keys(PAGES).join(', '));
+              window.location.assign(path);
+              return text('Opening ' + SITE + path);
+            }
+          }
+        ];
+        tools.forEach(function (t) {
+          try { mc.registerTool(t); } catch (e) { /* Werkzeug schon registriert oder API geändert */ }
+        });
+      })();
+    </script>
   </body>
 </html>

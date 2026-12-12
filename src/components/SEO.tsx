@@ -10,7 +10,8 @@ interface SEOProps {
 
 export default function SEO({ title, description, image = '/logo-transparent.png', keywords, schemaJson }: SEOProps) {
   const fullTitle = title.includes('Flow der Stille') ? title : `${title} | Flow der Stille`;
-  const url = typeof window !== 'undefined' ? window.location.href : 'https://flow-der-stille.de';
+  // Canonical ohne Query-String und Hash, damit utm-Parameter keine Duplikate erzeugen
+  const url = typeof window !== 'undefined' ? `https://flow-der-stille.de${window.location.pathname}` : 'https://flow-der-stille.de/';
   const defaultKeywords = "Meditation, Achtsamkeit, innere Ruhe, Vagusnerv, Stressreduktion, Selbsthypnose, Atempause, Darm-Hirn-Achse, Jacqueline Schmetzer, Flow der Stille";
 
   return (
