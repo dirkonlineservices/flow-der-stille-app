@@ -380,8 +380,9 @@ async function startServer() {
   }
 
   // 301 SEO-Weiterleitungen für konsistente Indexierung (verhindert Duplicate Content & Redirect-Fehler in GSC)
-  app.get(['/premium', '/shop'], (_req, res) => {
-    res.redirect(301, '/ruhe-shop');
+  app.get(['/premium', '/shop'], (req, res) => {
+    const query = req.originalUrl.includes('?') ? req.originalUrl.slice(req.originalUrl.indexOf('?')) : '';
+    res.redirect(301, '/ruhe-shop' + query);
   });
   app.get('/start', (_req, res) => {
     res.redirect(301, '/');

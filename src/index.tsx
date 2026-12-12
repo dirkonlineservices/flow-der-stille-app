@@ -5,6 +5,13 @@
 
 import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+
+// Leitet alte Shop-Adressen (/premium, /shop, /premium-dashboard) auf /ruhe-shop um
+// und behält dabei ?filter=… und #product-… bei, damit Kauf-Buttons beim richtigen Produkt landen.
+function ShopRedirect() {
+  const { search, hash } = useLocation();
+  return <Navigate to={{ pathname: '/ruhe-shop', search, hash }} replace />;
+}
 import Layout from './components/Layout';
 import PremiumDashboard from './components/PremiumDashboard';
 import NotFound from './components/NotFound';
@@ -160,10 +167,10 @@ export default function App() {
                   <Route path="impressum" element={<Impressum />} />
                   <Route path="agb" element={<AGB />} />
                   <Route path="rechtliches" element={<Rechtliches />} />
-                  <Route path="premium" element={<Navigate to="/ruhe-shop" replace />} />
+                  <Route path="premium" element={<ShopRedirect />} />
                   <Route path="ruhe-shop" element={<Premium />} />
-                  <Route path="shop" element={<Navigate to="/ruhe-shop" replace />} />
-                  <Route path="premium-dashboard" element={<Navigate to="/ruhe-shop" replace />} />
+                  <Route path="shop" element={<ShopRedirect />} />
+                  <Route path="premium-dashboard" element={<ShopRedirect />} />
                   
                   {/* Über uns & Vision */}
                   <Route path="ueber-uns" element={<AboutUs />} />

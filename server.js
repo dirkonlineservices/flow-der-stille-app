@@ -891,8 +891,9 @@ async function startServer() {
     const distPath = import_path.default.join(__dirname, "dist");
     app.use(import_express.default.static(distPath));
   }
-  app.get(["/premium", "/shop"], (_req, res) => {
-    res.redirect(301, "/ruhe-shop");
+  app.get(["/premium", "/shop"], (req, res) => {
+    const query = req.originalUrl.includes("?") ? req.originalUrl.slice(req.originalUrl.indexOf("?")) : "";
+    res.redirect(301, "/ruhe-shop" + query);
   });
   app.get("/start", (_req, res) => {
     res.redirect(301, "/");
