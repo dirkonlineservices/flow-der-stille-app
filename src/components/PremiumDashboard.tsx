@@ -1296,6 +1296,7 @@ export default function PremiumShopDashboard() {
                       <ProductRating
                         produktId={produkt.id}
                         produktTitel={produkt.titel}
+                        kategorie={produkt.kategorie}
                         average={productRatings[produkt.id]?.average}
                         count={productRatings[produkt.id]?.count}
                         variant="interactive"

@@ -6,6 +6,7 @@ import { getUserProductReview, submitProductReview } from '../lib/reviewsService
 interface ProductRatingProps {
   produktId: string;
   produktTitel?: string;
+  kategorie?: string;
   average?: number;
   count?: number;
   variant?: 'summary' | 'interactive' | 'inline';
@@ -13,9 +14,21 @@ interface ProductRatingProps {
   className?: string;
 }
 
+/** Returns the German phrase for the rated product type, e.g. "dieses Hörbuch". */
+export function getRatingSubject(kategorie?: string, produktId?: string): string {
+  const kat = (kategorie || '').trim().toLowerCase();
+  const id = (produktId || '').toLowerCase();
+  if (kat.includes('hörbuch') || id.includes('hoerbuch')) return 'dieses Hörbuch';
+  if (kat.includes('meditation') || id.startsWith('meditation')) return 'diese Meditation';
+  if (kat.includes('hypnose') || id.includes('hypnose')) return 'diese Selbsthypnose';
+  if (id.includes('pmr') || id.includes('atem') || kat.includes('anwendung')) return 'diese Übung';
+  return 'dieses Angebot';
+}
+
 export function ProductRating({
   produktId,
   produktTitel,
+  kategorie,
   average = 5.0,
   count = 0,
   variant = 'summary',
@@ -134,7 +147,7 @@ export function ProductRating({
             ) : (
               <Sparkles size={15} className="text-amber-400" />
             )}
-            <span>Wie gefällt dir diese Meditation?</span>
+            <span>Wie gefällt dir {getRatingSubject(kategorie, produktId)}?</span>
           </div>
           <p className="text-xs text-[var(--text-muted)] mt-0.5">
             {userRating 
