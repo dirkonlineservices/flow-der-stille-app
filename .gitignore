@@ -9,3 +9,6 @@ database.db
 
 # Claude Code: lokale Einstellungen nie committen
 .claude/settings.local.json
+
+# Cloudflare Worker build output
+workers/mcp/dist/

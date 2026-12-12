@@ -20,6 +20,11 @@ ErrorDocument 404 /app.html
   RewriteRule ^privacy/?$ /datenschutz [R=301,L,NE]
   RewriteRule ^terms/?$ /agb [R=301,L,NE]
 
+  # WebMCP-Formular "open_section" (/oeffnen?bereich=...) leitet ohne JavaScript weiter
+  RewriteCond %{QUERY_STRING} (?:^|&)bereich=(meditation|selbsthypnose|hoerbuecher|uebungen|hoerproben|ruhe-shop|app|blog|faq|kontakt)(?:&|$)
+  RewriteRule ^oeffnen/?$ /%1? [R=302,L]
+  RewriteRule ^oeffnen/?$ /? [R=302,L]
+
   # Agenten, die Markdown verlangen (Accept: text/markdown), bekommen die Startseite als Markdown
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteRule ^(index\.html)?$ /index.md [L]

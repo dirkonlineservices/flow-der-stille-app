@@ -14,3 +14,12 @@
 
 ## Philosophie & Werte
 Kein teures Abo-Modell. Keine Knebelverträge. Unser oberstes Ziel ist es, Menschen in herausfordernden Lebensphasen mit echten, heilsamen Impulsen und professionellen Sprecher-Aufnahmen zu begleiten.
+
+## Für KI-Agenten
+
+- MCP-Server (Streamable HTTP, nur lesend, ohne Anmeldung): https://flow-der-stille.de/mcp
+  Werkzeuge: get_offer (Angebot und Preise), get_business_info (Kontakt und Rechtliches), list_articles (Blogartikel), get_page_link (Link zu einem Bereich)
+- MCP Server Card: https://flow-der-stille.de/.well-known/mcp/server-card.json
+- Startseite als Markdown: https://flow-der-stille.de/index.md (oder Accept: text/markdown)
+- WebMCP: Die Seiten registrieren Werkzeuge über navigator.modelContext. Die Startseite hat zusätzlich das Formular-Werkzeug open_section.
+- Käufe schließt immer die Nutzerin oder der Nutzer selbst auf der Webseite oder in der App ab.

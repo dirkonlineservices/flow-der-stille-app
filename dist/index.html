@@ -248,6 +248,22 @@
         <a href="/app">App für iPhone und Android</a>
         <a href="/faq">FAQ</a>
       </nav>
+      <form action="/oeffnen" method="get" toolname="open_section" tooldescription="Opens a section of flow-der-stille.de: meditations, self-hypnosis sessions, audiobooks, breathing exercises, free audio samples, the shop (one-time purchases, no subscription), the free app, articles, FAQ or contact.">
+        <label for="fds-bereich">Bereich öffnen:</label>
+        <select id="fds-bereich" name="bereich" toolparamdescription="Section to open">
+          <option value="meditation">Meditationen</option>
+          <option value="selbsthypnose">Selbsthypnosen</option>
+          <option value="hoerbuecher">Hörbücher</option>
+          <option value="uebungen">Atemübungen</option>
+          <option value="hoerproben">Hörproben</option>
+          <option value="ruhe-shop">Ruhe-Shop</option>
+          <option value="app">App für iPhone und Android</option>
+          <option value="blog">Artikel</option>
+          <option value="faq">Häufige Fragen</option>
+          <option value="kontakt">Kontakt</option>
+        </select>
+        <button type="submit">Öffnen</button>
+      </form>
       <p>Kontakt: <!--email_off--><a href="mailto:info@flow-der-stille.de">info@flow-der-stille.de</a><!--/email_off--> · <a href="tel:+4915906122744">0159 06122744</a></p>
     </main>
     <footer class="fds-shell">
@@ -262,8 +278,11 @@
     <!-- WebMCP: Werkzeuge für Browser-Agenten (navigator.modelContext). Ohne Unterstützung im Browser passiert nichts. -->
     <script>
       (function () {
+        var done = false;
+        function setup() {
         var mc = navigator.modelContext;
-        if (!mc || typeof mc.registerTool !== 'function') return;
+        if (done || !mc || typeof mc.registerTool !== 'function') return;
+        done = true;
         var SITE = 'https://flow-der-stille.de';
         var text = function (data) {
           return { content: [{ type: 'text', text: typeof data === 'string' ? data : JSON.stringify(data, null, 2) }] };
@@ -335,6 +354,10 @@
         tools.forEach(function (t) {
           try { mc.registerTool(t); } catch (e) { /* Werkzeug schon registriert oder API geändert */ }
         });
+        }
+        setup();
+        // Manche Agenten stellen navigator.modelContext erst nach dem Laden bereit
+        if (!done) window.addEventListener('load', setup);
       })();
     </script>
   </body>

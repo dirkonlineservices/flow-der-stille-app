@@ -1,0 +1,12 @@
+# Cloudflare Worker for the MCP endpoint https://flow-der-stille.de/mcp
+# Deploy: npm run mcp:build && npx wrangler deploy -c workers/mcp/wrangler.toml
+name = "flow-der-stille-mcp"
+main = "dist/worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+no_bundle = true
+
+routes = [
+  { pattern = "flow-der-stille.de/mcp", zone_name = "flow-der-stille.de" },
+  { pattern = "flow-der-stille.de/mcp/*", zone_name = "flow-der-stille.de" }
+]

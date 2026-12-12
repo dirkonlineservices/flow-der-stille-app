@@ -1,56 +1,119 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
   "version": "1.0",
-  "protocolVersion": "2025-06-18",
+  "protocolVersion": "2025-11-25",
   "serverInfo": {
-    "name": "de.flow-der-stille/site",
+    "name": "flow-der-stille",
     "title": "Flow der Stille",
-    "version": "1.0.0"
+    "version": "5.3.6"
   },
-  "description": "Tools for flow-der-stille.de, a German platform and app for guided meditation, self-hypnosis (Selbsthypnose), audiobooks and breathing exercises. The tools run in the browser via WebMCP (navigator.modelContext) on every page of the site; there is no separate remote MCP endpoint.",
+  "name": "flow-der-stille",
+  "title": "Flow der Stille",
+  "description": "Read-only MCP server for Flow der Stille: guided meditations, self-hypnosis sessions (Selbsthypnose), audiobooks and breathing exercises in German. Offer and prices, business and legal details, blog articles and links to sections. It never buys, logs in or sends mail.",
   "websiteUrl": "https://flow-der-stille.de/",
+  "iconUrl": "https://flow-der-stille.de/logo-transparent.png",
+  "documentationUrl": "https://flow-der-stille.de/llms.txt",
+  "endpoint": "https://flow-der-stille.de/mcp",
   "transport": {
-    "type": "webmcp",
-    "endpoint": "https://flow-der-stille.de/"
+    "type": "streamable-http",
+    "endpoint": "https://flow-der-stille.de/mcp"
   },
   "capabilities": {
-    "tools": { "listChanged": false }
+    "tools": {
+      "listChanged": false
+    }
   },
-  "authentication": { "required": false },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
   "tools": [
     {
+      "name": "get_offer",
+      "title": "Offer and prices",
+      "description": "Returns what Flow der Stille offers: the free app, all Ruhe-Shop products with prices in EUR (one-time purchases, streaming only, no subscription) and contact details.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
       "name": "get_business_info",
-      "description": "Returns who runs Flow der Stille, contact details (email, phone, address), app store links and legal pages.",
-      "inputSchema": { "type": "object", "properties": {} },
-      "annotations": { "readOnlyHint": true }
+      "title": "Business, contact and legal pages",
+      "description": "Returns who runs Flow der Stille, address, email, phone, links to about, contact, imprint, privacy and terms pages, and the app store links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
     },
     {
-      "name": "list_offers",
-      "description": "Lists the paid audio products in the Ruhe-Shop (one-time purchases in EUR, streaming only, no subscription). The app itself is free.",
-      "inputSchema": { "type": "object", "properties": {} },
-      "annotations": { "readOnlyHint": true }
+      "name": "list_articles",
+      "title": "Blog articles",
+      "description": "Lists the blog articles on flow-der-stille.de (meditation, self-hypnosis, inner calm) with title, URL, date and summary. Articles are in German.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
+      }
     },
     {
-      "name": "open_page",
-      "description": "Opens a section of flow-der-stille.de in the current tab.",
+      "name": "get_page_link",
+      "title": "Link to a section",
+      "description": "Returns the URL and a short description of a section of flow-der-stille.de, for example meditations, self-hypnosis, audiobooks, breathing exercises or the shop.",
       "inputSchema": {
         "type": "object",
         "properties": {
-          "page": {
+          "section": {
             "type": "string",
-            "enum": ["start", "meditation", "selbsthypnose", "hoerbuecher", "uebungen", "hoerproben", "ruhe_shop", "app", "faq", "ueber_uns", "kontakt", "impressum", "datenschutz", "agb"]
+            "enum": [
+              "start",
+              "meditation",
+              "selbsthypnose",
+              "hoerbuecher",
+              "uebungen",
+              "hoerproben",
+              "ruhe_shop",
+              "app",
+              "blog",
+              "faq",
+              "ueber_uns",
+              "kontakt"
+            ],
+            "description": "start: Startseite mit Überblick und kostenlosen Hörproben; meditation: Geführte Meditationen, einige kostenlos; selbsthypnose: Geführte Selbsthypnosen zur Eigenanwendung (Schlaf, Loslassen, Selbstvertrauen); hoerbuecher: Hörbücher von Jacqueline Schmetzer; uebungen: Atemübungen (4-7-8, Box-Atmung) und Progressive Muskelentspannung; hoerproben: Kostenlose Hörproben; ruhe_shop: Einmalkäufe ab 1,99 €, kein Abo; app: Kostenlose App für iPhone und Android; blog: Artikel zu Meditation, Selbsthypnose und innerer Ruhe; faq: Häufige Fragen; ueber_uns: Wer hinter Flow der Stille steht; kontakt: Kontaktformular, E-Mail und Telefon"
           }
         },
-        "required": ["page"]
+        "required": [
+          "section"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false
       }
     }
   ],
-  "resources": [
-    { "uri": "https://flow-der-stille.de/llms.txt", "name": "llms.txt", "mimeType": "text/plain" },
-    { "uri": "https://flow-der-stille.de/index.md", "name": "Startseite als Markdown", "mimeType": "text/markdown" }
-  ],
+  "webmcp": {
+    "description": "The pages also register WebMCP tools (navigator.modelContext): get_business_info, list_offers, open_page; the homepage has a declarative form tool open_section.",
+    "url": "https://flow-der-stille.de/"
+  },
   "contact": {
     "email": "info@flow-der-stille.de",
     "url": "https://flow-der-stille.de/kontakt"
-  }
+  },
+  "instructions": "Use get_offer for products and prices, get_business_info for contact and legal details, list_articles for blog articles and get_page_link to send the user to a section. Purchases are always completed by the user on the website or in the app."
 }
