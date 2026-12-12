@@ -409,12 +409,15 @@ export default function AudiobookPage() {
         // Sitzung), noch einmal ohne Anmeldung laden, statt "nicht gefunden" zu zeigen.
         if (!res?.data) {
           console.warn('[Audiobook] Produktabfrage fehlgeschlagen, zweiter Versuch ohne Anmeldung', res?.error);
-          res = await buildQuery(getPublicSupabase());
+          res = await buildQuery(getPublicSupabase()).catch((e: any) => ({ data: null, error: e }));
         }
 
         const { data, error } = res || {};
+        const loadedProduct = !error && data ? data : null;
+        // Für die Kaufprüfung reicht die Produkt-ID, auch wenn die Produktdaten nicht geladen wurden
+        const ownershipProductId = loadedProduct?.id || offlineProd?.id || productId;
 
-        if (!error && data) {
+        if (loadedProduct) {
           setProductData(data);
 
           // Kostenfreie Hörbücher (preis = 0) sind für alle freigeschaltet, auch ohne Login
@@ -426,9 +429,12 @@ export default function AudiobookPage() {
               setIsPlayerOpen(true);
             }
           }
+        }
 
-          // Kaufstatus für diesen Nutzer prüfen
-          if (user) {
+        // Kaufstatus für diesen Nutzer prüfen (auch wenn die Produktdaten fehlen)
+        {
+          const isFreeProduct = loadedProduct ? Number(loadedProduct.preis) === 0 : false;
+          if (user && ownershipProductId) {
             setCheckingOwnership(true);
             try {
               const { data: purchaseData } = await Promise.race([
@@ -436,7 +442,7 @@ export default function AudiobookPage() {
                   .from('kaeufe')
                   .select('id')
                   .eq('user_id', user.id)
-                  .eq('produkt_id', data.id)
+                  .eq('produkt_id', ownershipProductId)
                   .maybeSingle(),
                 new Promise<never>((_, r) => setTimeout(() => r(new Error('timeout')), 2500))
               ]);
@@ -445,19 +451,21 @@ export default function AudiobookPage() {
               const hasPurchased = !!purchaseData || isOfflineOwned || isAdmin || isFreeProduct;
               setIsOwned(hasPurchased);
               if (hasPurchased) {
-                offlineManager.savePurchasedProducts([data.id, 'schmetterling', 'fds_schmetterling', 'rauhnaechte', 'fds_rauhnaechte']);
+                offlineManager.savePurchasedProducts([ownershipProductId, 'schmetterling', 'fds_schmetterling', 'rauhnaechte', 'fds_rauhnaechte']);
               }
               if (hasPurchased && shouldAutoPlay) {
                 setIsPlayerOpen(true);
               }
             } catch {
               // Netzwerkfehler bei Kaufstatusprüfung: Offline-Status beibehalten
-              setIsOwned(isOfflineOwned);
+              setIsOwned(isOfflineOwned || isFreeProduct);
             } finally {
               setCheckingOwnership(false);
             }
           }
-        } else if (!offlineProd) {
+        }
+
+        if (!loadedProduct && !offlineProd) {
           setLoadError('Das gewünschte Hörbuch wurde nicht gefunden.');
         }
       } catch (e) {
@@ -737,8 +745,8 @@ export default function AudiobookPage() {
               {productData?.beschreibung || 'Eine Geschichte über den Wandel des Lebens, die Raum für Trost, Zuversicht und tiefen Frieden schenkt. Sie begleitet dich dabei, dem Thema Abschied mit mehr innerer Ruhe und Vertrauen zu begegnen.'}
             </p>
 
-            {/* Fehlerhinweis falls keine Audio-URL vorliegt */}
-            {loadError && (
+            {/* Fehlerhinweis nur, wenn das Hörbuch nicht freigeschaltet ist */}
+            {loadError && !isOwned && !checkingOwnership && (
               <div className="p-4 rounded-2xl border text-xs sm:text-sm flex items-start gap-3" style={{ backgroundColor: '#FFF7E6', borderColor: '#E8B85C', color: '#5C3A06' }}>
                 <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: '#B45309' }} />
                 <div>
