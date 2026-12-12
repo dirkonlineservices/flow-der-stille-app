@@ -8,7 +8,7 @@ import {
 import SEO from '../components/SEO';
 import { AudiobookPlayerModal, AudiobookChapter } from '../components/AudiobookPlayerModal';
 import { useAuth } from '../context/AuthContext';
-import { getSupabase } from '../lib/supabaseClient';
+import { getSupabase, getPublicSupabase } from '../lib/supabaseClient';
 import { offlineManager } from '../lib/offlineAudioService';
 import { getOfflineProductById, PRODUKT_COLUMNS } from '../lib/offlineProductsService';
 import { OfflineDownloadButton } from '../components/OfflineDownloadButton';
@@ -391,17 +391,26 @@ export default function AudiobookPage() {
       try {
         const supabase = getSupabase();
         const isDefaultSchmetterling = !productId || productId === 'fds_hoerbuch_schmetterling' || productId === 'schmetterling' || productId === 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte';
-        let query = supabase.from('produkte').select(PRODUKT_COLUMNS);
-        if (!isDefaultSchmetterling) {
-          query = query.eq('id', productId);
-        } else {
-          query = query.or(`id.eq.${productId},titel.ilike.%schmetterling%`);
-        }
+        const buildQuery = (client: any) => {
+          let query = client.from('produkte').select(PRODUKT_COLUMNS);
+          if (!isDefaultSchmetterling) {
+            query = query.eq('id', productId);
+          } else {
+            query = query.or(`id.eq.${productId || 'hoerbuch_der_tag_an_dem_der_schmetterling_erwachte'},titel.ilike.%schmetterling%`);
+          }
+          return Promise.race([
+            query.limit(1).maybeSingle(),
+            new Promise<never>((_, reject) => setTimeout(() => reject(new Error('Audiobook Timeout')), 3000))
+          ]);
+        };
 
-        const res: any = await Promise.race([
-          query.limit(1).maybeSingle(),
-          new Promise<never>((_, reject) => setTimeout(() => reject(new Error('Audiobook Timeout')), 3000))
-        ]);
+        let res: any = await buildQuery(supabase).catch((e: any) => ({ data: null, error: e }));
+        // Produktdaten sind öffentlich. Scheitert die Abfrage mit der Anmeldung (z. B. abgelaufene
+        // Sitzung), noch einmal ohne Anmeldung laden, statt "nicht gefunden" zu zeigen.
+        if (!res?.data) {
+          console.warn('[Audiobook] Produktabfrage fehlgeschlagen, zweiter Versuch ohne Anmeldung', res?.error);
+          res = await buildQuery(getPublicSupabase());
+        }
 
         const { data, error } = res || {};
 
@@ -730,13 +739,13 @@ export default function AudiobookPage() {
 
             {/* Fehlerhinweis falls keine Audio-URL vorliegt */}
             {loadError && (
-              <div className="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-900 dark:text-amber-200 text-xs sm:text-sm flex items-start gap-3">
-                <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
+              <div className="p-4 rounded-2xl border text-xs sm:text-sm flex items-start gap-3" style={{ backgroundColor: '#FFF7E6', borderColor: '#E8B85C', color: '#5C3A06' }}>
+                <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: '#B45309' }} />
                 <div>
-                  <p className="font-semibold">Audio-Inhalt momentan nicht verfügbar</p>
-                  <p className="mt-0.5 text-xs opacity-90">
+                  <p className="font-semibold" style={{ color: '#5C3A06' }}>Audio-Inhalt momentan nicht verfügbar</p>
+                  <p className="mt-0.5 text-xs" style={{ color: '#5C3A06' }}>
                     {loadError} Wende dich gerne an unseren Support unter{' '}
-                    <a href="mailto:support@flow-der-stille.de" className="underline font-medium hover:opacity-80">support@flow-der-stille.de</a>.
+                    <a href="mailto:support@flow-der-stille.de" className="underline font-medium hover:opacity-80" style={{ color: '#5C3A06' }}>support@flow-der-stille.de</a>.
                   </p>
                 </div>
               </div>

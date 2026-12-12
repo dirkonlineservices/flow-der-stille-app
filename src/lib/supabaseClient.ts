@@ -73,3 +73,17 @@ export const clearSupabaseSession = (): void => {
   });
   supabaseClient = null;
 };
+
+// Client ohne Anmeldung: für öffentliche Daten (z. B. Produktkatalog), falls die Abfrage
+// mit einer abgelaufenen oder kaputten Anmeldung scheitert.
+let publicSupabaseClient: SupabaseClient | null = null;
+export const getPublicSupabase = (): SupabaseClient => {
+  if (!publicSupabaseClient) {
+    const url = import.meta.env.VITE_SUPABASE_URL || "https://fsfoxgezrcqkjhfyqcwa.supabase.co";
+    const key = import.meta.env.VITE_SUPABASE_ANON_KEY || (getSupabase() as any).supabaseKey;
+    publicSupabaseClient = createClient(url, key, {
+      auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false, storageKey: 'flow-der-stille-public' }
+    });
+  }
+  return publicSupabaseClient;
+};

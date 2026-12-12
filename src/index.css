@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+/* dark:-Klassen nur im Dunkelmodus der Seite (Klasse .dark am <html>, gesetzt vom ThemeContext),
+   nicht nach der Systemeinstellung. Sonst bekommen Besucher mit dunklem System helle
+   Schrift auf hellem Hintergrund (z. B. gelber Preis-Hinweis, Fehlermeldungen). */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Cormorant Garamond (Serif - Überschriften) */
 @font-face {
   font-family: 'Cormorant Garamond';
