@@ -14,6 +14,11 @@ ErrorDocument 404 /app.html
   RewriteRule ^premium-dashboard/?$ /ruhe-shop [R=301,L,NE]
   RewriteRule ^weihnachtskalender/?$ /adventskalender [R=301,L,NE]
   RewriteRule ^advent/?$ /adventskalender [R=301,L,NE]
+  # Englische Kurzpfade (für Agenten) auf die deutschen Seiten
+  RewriteRule ^about/?$ /ueber-uns [R=301,L,NE]
+  RewriteRule ^(legal|imprint)/?$ /impressum [R=301,L,NE]
+  RewriteRule ^privacy/?$ /datenschutz [R=301,L,NE]
+  RewriteRule ^terms/?$ /agb [R=301,L,NE]
 
   # Agenten, die Markdown verlangen (Accept: text/markdown), bekommen die Startseite als Markdown
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
