@@ -9,7 +9,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Sparkles, X, ArrowRight, Download, Headphones, ShoppingBag } from 'lucide-react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import { getSupabase } from '../lib/supabaseClient';
 import { BillingService } from '../lib/billing';
 import { hasResolvedCookieConsent } from '../lib/tracking';
@@ -19,6 +19,7 @@ const LOCAL_STORAGE_UPDATE_DISMISSED_KEY = 'flow_app_update_dismissed_v4.9.3';
 
 export function NewContentNotification() {
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const [latestProduct, setLatestProduct] = useState<any>(null);
   const [isVisible, setIsVisible] = useState(false);
   const [showAppUpdateNotice, setShowAppUpdateNotice] = useState(false);
@@ -100,6 +101,11 @@ export function NewContentNotification() {
     if (k.includes('entspannung')) return 'Neue Entspannungsübung';
     return 'Neuer Inhalt';
   };
+
+  // Nicht im Ruhe-Shop und auf Hörbuchseiten zeigen: Dort sind Käufer gerade beim Bezahlen,
+  // und der Hinweis würde (mobil) den PayPal-Button verdecken. Er erscheint später auf anderen Seiten.
+  const isPurchasePage = /^\/(ruhe-shop|premium|shop|hoerbuch|hoerbuecher)(\/|$)/.test(pathname);
+  if (isPurchasePage) return null;
 
   if (!isVisible || !latestProduct) return null;
 
