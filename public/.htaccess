@@ -44,7 +44,7 @@ ErrorDocument 404 /app.html
 
   # Startseite: auf llms.txt, Markdown-Fassung und Agenten-Manifeste verweisen (RFC 8288)
   <FilesMatch "^index\.(html|md)$">
-    Header set Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\", </llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/ai-catalog.json>; rel=\"service-desc\"; type=\"application/json\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
-    Header append Vary "Accept"
+    Header set Link '</index.md>; rel="alternate"; type="text/markdown", </llms.txt>; rel="describedby"; type="text/plain", </.well-known/ai-catalog.json>; rel="service-desc"; type="application/json", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"'
+    Header merge Vary "Accept"
   </FilesMatch>
 </IfModule>
