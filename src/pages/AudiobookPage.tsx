@@ -503,7 +503,7 @@ export default function AudiobookPage() {
   const coverImage = isSternenlichter
     ? '/images/products/cover_sternenlichter.jpg'
     : isRauhnaechte 
-    ? '/images/products/cover_rauhnaechte.jpg' 
+    ? '/images/products/cover_rauhnaechte.jpg?v=2' 
     : isMenschSein 
       ? '/images/products/cover_mensch_sein.jpg?v=2' 
       : '/images/products/cover_schmetterling.jpg';

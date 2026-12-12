@@ -52,7 +52,7 @@ export function RauhnaechtePreviewModal() {
         <div className="flex flex-col sm:flex-row gap-5 items-center mb-5">
           <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden shadow-lg border border-[var(--border)] shrink-0">
             <img
-              src="/images/products/cover_rauhnaechte.jpg"
+              src="/images/products/cover_rauhnaechte.jpg?v=2"
               alt="Yggdrasils Atem Cover"
               className="w-full h-full object-cover"
               onError={(e: any) => {

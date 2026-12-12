@@ -581,7 +581,7 @@ export default function AudiobooksHub() {
             {/* Cover Image */}
             <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
               <img
-                src="/images/products/cover_rauhnaechte.jpg"
+                src="/images/products/cover_rauhnaechte.jpg?v=2"
                 alt="Hörbuch Cover: Yggdrasils Atem | 12 Rauhnächte auf der Schwelle"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />

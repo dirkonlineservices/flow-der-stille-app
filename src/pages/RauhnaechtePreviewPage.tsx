@@ -463,7 +463,7 @@ export default function RauhnaechtePreviewPage() {
             <div className="lg:col-span-5 flex justify-center">
               <div className="relative w-64 sm:w-80 aspect-square rounded-3xl overflow-hidden shadow-2xl border border-[var(--border)] group">
                 <img
-                  src="/images/products/cover_rauhnaechte.jpg"
+                  src="/images/products/cover_rauhnaechte.jpg?v=2"
                   alt="Yggdrasils Atem | 12 Rauhnächte auf der Schwelle"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   onError={(e: any) => {

@@ -394,7 +394,7 @@ export function getProductCoverImage(prod: any): string {
     return '/images/products/cover_sternenlichter.jpg';
   }
   if (id.includes('rauhnaechte') || id.includes('raunacht') || id.includes('rauhn') || title.includes('rauhn') || title.includes('yggdrasil')) {
-    return '/images/products/cover_rauhnaechte.jpg';
+    return '/images/products/cover_rauhnaechte.jpg?v=2';
   }
   if (prod.image_url && !prod.image_url.includes('schmetterling')) return prod.image_url;
   if (id.includes('mensch_sein') || id.includes('echtsein') || title.includes('echtsein') || title.includes('echten menschen')) {

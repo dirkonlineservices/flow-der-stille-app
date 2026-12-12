@@ -142,7 +142,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
         <div className="p-3 rounded-2xl bg-amber-50 border border-amber-300 mb-3.5 flex items-center gap-3">
           <div className="w-12 h-12 rounded-lg overflow-hidden border border-amber-300 shrink-0 shadow-xs bg-stone-900">
             <img
-              src="/images/products/cover_rauhnaechte.jpg"
+              src="/images/products/cover_rauhnaechte.jpg?v=2"
               alt="Yggdrasils Atem | 12 Rauhnächte"
               draggable={false}
               className="w-full h-full object-cover select-none pointer-events-none"
