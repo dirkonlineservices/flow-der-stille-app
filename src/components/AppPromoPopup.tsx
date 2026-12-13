@@ -61,7 +61,7 @@ export const AppPromoPopup: React.FC = () => {
           <X size={18} />
         </button>
 
-        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-300 text-stone-950 font-bold text-xs">
+        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C9D1C6] text-stone-950 font-bold text-xs">
           <Tag size={13} />
           <span className="whitespace-nowrap">{promo.percent}&nbsp;% Rabatt</span>
         </span>
@@ -77,7 +77,7 @@ export const AppPromoPopup: React.FC = () => {
         <button
           type="button"
           onClick={openShop}
-          className="mt-5 w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm"
+          className="mt-5 w-full inline-flex items-center justify-center gap-2 py-3 rounded-full bg-[#344034] hover:bg-[#2A3429] text-white font-bold text-sm"
         >
           Zum Ruhe-Shop
           <ArrowRight size={16} />

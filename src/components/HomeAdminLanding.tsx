@@ -145,14 +145,14 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             className="h-16 sm:h-20 md:h-24 w-auto object-contain mx-auto mb-3 drop-shadow-sm transition-transform hover:scale-105" 
           />
           <div className="flex flex-wrap items-center justify-center gap-2">
-            <span className="px-3.5 py-1 rounded-full bg-[var(--accent)]/15 text-[var(--accent)] text-xs font-bold tracking-wider uppercase inline-block">
+            <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-[var(--calm-line)] text-[var(--calm-ink)] text-[13px] font-medium">
               Von Herzen für dich gemacht
             </span>
             <a
               href="#lisa-video"
-              className="px-3.5 py-1 rounded-full bg-emerald-100 hover:bg-emerald-200 text-emerald-900 text-xs font-bold tracking-wider uppercase inline-flex items-center gap-1.5 transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-[var(--calm-line)] text-[var(--calm-ink)] text-[13px] font-medium hover:bg-[var(--calm-tile)] transition-colors"
             >
-              <Sparkles size={12} /> Lisas echte Stimme im Video
+              Lisas echte Stimme im Video
             </a>
           </div>
         </div>
@@ -182,10 +182,6 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         <div className="mt-5 p-4 sm:p-5 rounded-2xl bg-[var(--bg-main)] border border-[var(--accent)]/40 shadow-2xs max-w-4xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
             <div className="flex-1 min-w-0">
-              <div className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-bold uppercase tracking-wider text-[var(--accent)] mb-1">
-                <Sparkles size={13} />
-                <span>Kostenlos mitmachen und unser Herzensprojekt unterstützen</span>
-              </div>
               <h3 className="text-lg sm:text-xl font-serif font-bold text-[var(--text-main)] leading-snug">
                 Jetzt registrieren oder einloggen
               </h3>
@@ -198,7 +194,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             <div className="flex flex-col sm:flex-row items-center gap-2.5 shrink-0 w-full md:w-auto">
               <Link
                 to="/register"
-                className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-bold shadow-sm active:scale-95 transition flex items-center justify-center gap-1.5 cursor-pointer"
+                className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-bold shadow-sm active:scale-95 transition flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <span>Kostenlos registrieren</span>
                 <ArrowRight size={16} />
@@ -215,7 +211,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
           {/* Vertrauens-Signale dezent in einer flachen Zeile */}
           <div className="flex flex-wrap items-center justify-center md:justify-start gap-x-5 gap-y-1 text-[11px] sm:text-xs text-[var(--text-muted)] pt-2.5 mt-2.5 border-t border-[var(--border)]/60">
-            <span className="flex items-center gap-1 text-emerald-600 dark:text-emerald-400 font-medium">
+            <span className="flex items-center gap-1 text-[var(--calm-ink)] font-medium">
               <Check size={14} strokeWidth={2.5} /> Gratis Meditation sofort aktiv
             </span>
             <span className="flex items-center gap-1">
@@ -232,26 +228,23 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
       <AdventskalenderHomeSection />
 
       {/* ─── 2. CUSTOMER JOURNEY: BEDÜRFNIS-FINDER (FÜR GESTRESSTE NUTZER) ── */}
-      <section className="space-y-4">
-        <div className="text-center">
-          <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[var(--accent)]">
-            Schnell-Einstieg
-          </span>
-          <h2 className="text-2xl sm:text-3xl font-serif text-[var(--text-main)] font-normal mt-1">
+      <section className="bg-[var(--bg-card)] rounded-2xl border border-[var(--border)] p-5 sm:p-7 shadow-2xs">
+        <div className="pb-4 border-b border-[var(--border)] mb-5">
+          <h2 className="font-serif font-semibold text-xl sm:text-2xl text-[var(--text-main)]">
             Was brauchst du in diesem Moment?
           </h2>
-          <p className="text-sm sm:text-base text-[var(--text-muted)] max-w-lg mx-auto mt-1 leading-relaxed">
+          <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-0.5">
             Wähle dein aktuelles Bedürfnis, wir führen dich direkt zur passenden Unterstützung.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {/* Bedürfnis 1: Schlaf & Gedankenkreisen */}
           <Link
             to="/premium?filter=Selbsthypnose"
-            className="p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
+            className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
-            <div className="w-11 h-11 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
+            <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
               <Moon size={22} />
             </div>
             <div className="flex-1 min-w-0">
@@ -261,7 +254,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Selbsthypnosen für neuronale Tiefenentspannung und ruhigen, erholsamen Schlaf.
               </p>
-              <span className="text-xs sm:text-sm font-semibold text-[var(--accent)] mt-2.5 inline-flex items-center gap-1">
+              <span className="text-xs sm:text-sm font-semibold text-[var(--calm-ink)] mt-2.5 inline-flex items-center gap-1">
                 Zu den Selbsthypnosen <ArrowRight size={14} />
               </span>
             </div>
@@ -270,9 +263,9 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           {/* Bedürfnis 2: Akuter Stress & Nervensystem */}
           <Link
             to="/premium?filter=Kostenfreie%20Anwendungen"
-            className="p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
+            className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
-            <div className="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-600 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
+            <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
               <Wind size={22} />
             </div>
             <div className="flex-1 min-w-0">
@@ -282,7 +275,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Gezielte Atemübungen und PMR zur schnellen Beruhigung des Vagusnervs.
               </p>
-              <span className="text-xs sm:text-sm font-semibold text-emerald-600 dark:text-emerald-400 mt-2.5 inline-flex items-center gap-1">
+              <span className="text-xs sm:text-sm font-semibold text-[var(--calm-ink)] mt-2.5 inline-flex items-center gap-1">
                 Kostenlos starten <ArrowRight size={14} />
               </span>
             </div>
@@ -291,9 +284,9 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           {/* Bedürfnis 3: Herzöffnung & Loslassen */}
           <Link
             to="/premium?filter=Meditation"
-            className="p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
+            className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
-            <div className="w-11 h-11 rounded-xl bg-rose-500/10 text-rose-500 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
+            <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
               <Heart size={22} />
             </div>
             <div className="flex-1 min-w-0">
@@ -303,7 +296,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Geführte Herz- und Seelenmeditationen, persönlich von Lisa gesprochen.
               </p>
-              <span className="text-xs sm:text-sm font-semibold text-[var(--accent)] mt-2.5 inline-flex items-center gap-1">
+              <span className="text-xs sm:text-sm font-semibold text-[var(--calm-ink)] mt-2.5 inline-flex items-center gap-1">
                 Meditationen entdecken <ArrowRight size={14} />
               </span>
             </div>
@@ -312,9 +305,9 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           {/* Bedürfnis 4: Berührende Hör-Reise */}
           <Link
             to="/hoerbuecher"
-            className="p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
+            className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
-            <div className="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-800 dark:text-amber-300 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
+            <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
               <BookOpen size={22} />
             </div>
             <div className="flex-1 min-w-0">
@@ -324,7 +317,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Neu: „Yggdrasils Atem | 12 Rauhnächte“ (2h 59m), „Der Schmetterling“ und „Mut zum Echtsein“.
               </p>
-              <span className="text-xs sm:text-sm font-semibold text-[var(--accent)] mt-2.5 inline-flex items-center gap-1">
+              <span className="text-xs sm:text-sm font-semibold text-[var(--calm-ink)] mt-2.5 inline-flex items-center gap-1">
                 Zu den Hörbüchern <ArrowRight size={14} />
               </span>
             </div>
@@ -356,7 +349,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           <div className="p-5 sm:p-6 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between h-full shadow-2xs group">
             <div>
               <h3 className="text-lg sm:text-xl font-serif font-bold text-[var(--text-main)] group-hover:text-[var(--accent)] transition-colors leading-snug">
-                🧘‍♀️ Geführte Meditationen
+                Geführte Meditationen
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Herzkompass, Loslassen und Innere Ruhe (Lisa Ragusa)
@@ -380,7 +373,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                 </Link>
                 <Link
                   to="/premium?filter=Meditation"
-                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
+                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Ansehen
                 </Link>
@@ -392,7 +385,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           <div className="p-5 sm:p-6 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between h-full shadow-2xs group">
             <div>
               <h3 className="text-lg sm:text-xl font-serif font-bold text-[var(--text-main)] group-hover:text-[var(--accent)] transition-colors leading-snug">
-                🌀 Selbsthypnosen
+                Selbsthypnosen
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Tiefer Schlaf, Fokus, Selbstbewusstsein und gesunde Ernährung
@@ -416,7 +409,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                 </Link>
                 <Link
                   to="/premium?filter=Selbsthypnose"
-                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
+                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Ansehen
                 </Link>
@@ -428,7 +421,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           <div className="p-5 sm:p-6 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between h-full shadow-2xs group">
             <div>
               <h3 className="text-lg sm:text-xl font-serif font-bold text-[var(--text-main)] group-hover:text-[var(--accent)] transition-colors leading-snug">
-                🎧 Hörbücher
+                Hörbücher
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Der Schmetterling (58:43 Min. inkl. Kapitel-Navigation)
@@ -452,7 +445,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                 </Link>
                 <Link
                   to="/hoerbuecher"
-                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
+                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Ansehen
                 </Link>
@@ -461,10 +454,10 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           </div>
 
           {/* Kategorie 4: Kostenfreie Schnupper-Übungen */}
-          <div className="p-5 sm:p-6 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-emerald-500/50 transition-all flex flex-col justify-between h-full shadow-2xs group">
+          <div className="p-5 sm:p-6 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all flex flex-col justify-between h-full shadow-2xs group">
             <div>
-              <h3 className="text-lg sm:text-xl font-serif font-bold text-[var(--text-main)] group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors leading-snug">
-                🌿 Schnupper-Übungen
+              <h3 className="text-lg sm:text-xl font-serif font-bold text-[var(--text-main)] group-hover:text-[var(--accent)] transition-colors leading-snug">
+                Schnupper-Übungen
               </h3>
               <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-1.5 leading-relaxed">
                 Geführte Atemübung und Progressive Muskelentspannung
@@ -472,7 +465,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             </div>
             <div className="mt-4 pt-3.5 border-t border-[var(--border)]/60 flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-1.5">
-                <span className="text-xs sm:text-sm text-emerald-600 dark:text-emerald-400 font-semibold bg-emerald-500/10 px-2.5 py-1 rounded-md whitespace-nowrap inline-flex items-center">
+                <span className="text-xs sm:text-sm text-[var(--calm-ink)] font-semibold bg-[var(--calm-tile)] px-2.5 py-1 rounded-md whitespace-nowrap inline-flex items-center">
                   100 % Gratis
                 </span>
                 <span className="text-xs text-[var(--text-muted)]">ohne Kosten</span>
@@ -480,7 +473,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <div className="flex items-center gap-2">
                 <Link
                   to="/klangproben?category=uebung"
-                  className="px-3 py-2 rounded-xl bg-[var(--bg-card)] hover:bg-[var(--bg-main)] text-emerald-600 dark:text-emerald-400 border border-[var(--border)] hover:border-emerald-500 text-xs font-semibold transition shadow-2xs flex items-center gap-1"
+                  className="px-3 py-2 rounded-xl bg-[var(--bg-card)] hover:bg-[var(--bg-main)] text-[var(--accent)] border border-[var(--border)] hover:border-[var(--accent)] text-xs font-semibold transition shadow-2xs flex items-center gap-1"
                   title="Kostenlose Schnupper-Klangprobe anhören"
                 >
                   <Headphones size={13} />
@@ -488,7 +481,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                 </Link>
                 <Link
                   to="/premium?filter=Kostenfreie%20Anwendungen"
-                  className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
+                  className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Starten
                 </Link>
@@ -501,7 +494,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         <div className="mt-6 pt-5 border-t border-[var(--border)] bg-[var(--bg-main)]/60 rounded-2xl p-4 sm:p-5 border border-[var(--border)] shadow-2xs space-y-4">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-10 h-10 rounded-xl bg-[var(--accent)]/15 text-[var(--accent)] flex items-center justify-center shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0">
                 <Headphones size={20} />
               </div>
               <div>
@@ -509,7 +502,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                   <h3 className="font-serif font-bold text-base sm:text-lg text-[var(--text-main)]">
                     Kostenlose Klangproben | Sofort reinhören
                   </h3>
-                  <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-600 text-white shadow-2xs">
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-[var(--calm-line)] text-[var(--calm-ink)] text-xs font-medium">
                     Ohne Anmeldung
                   </span>
                 </div>
@@ -521,7 +514,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
             <Link
               to="/klangproben"
-              className="px-3.5 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs font-semibold transition flex items-center gap-1.5 shrink-0 self-start md:self-auto shadow-xs cursor-pointer"
+              className="px-3.5 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs font-semibold transition flex items-center gap-1.5 shrink-0 self-start md:self-auto shadow-xs cursor-pointer"
             >
               <Headphones size={14} />
               <span>In alle Klangproben reinhören</span>
@@ -532,17 +525,17 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           {/* Schnupper-Tabs */}
           <div className="flex flex-wrap items-center gap-2">
             {[
-              { key: 'rauhnaechte', label: '🌲 Neu: Rauhnächte', sub: 'Hörprobe' },
-              { key: 'meditation', label: '🧘‍♀️ Meditation: Herzöffnung', sub: 'Gratis' },
-              { key: 'selbsthypnose', label: '🌀 Selbsthypnose: Tiefer Schlaf', sub: 'Gratis' },
-              { key: 'hoerbuch', label: '🎧 Hörbuch: Schmetterling', sub: 'Auszug' },
+              { key: 'rauhnaechte', label: 'Neu: Rauhnächte', sub: 'Hörprobe' },
+              { key: 'meditation', label: 'Meditation: Herzöffnung', sub: 'Gratis' },
+              { key: 'selbsthypnose', label: 'Selbsthypnose: Tiefer Schlaf', sub: 'Gratis' },
+              { key: 'hoerbuch', label: 'Hörbuch: Schmetterling', sub: 'Auszug' },
             ].map(tab => (
               <button
                 key={tab.key}
                 onClick={() => setActiveSampleHighlight(tab.key as any)}
                 className={`px-3.5 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
                   activeSampleHighlight === tab.key
-                    ? 'bg-[var(--accent)] text-white shadow-xs scale-102'
+                    ? 'bg-[var(--accent)] text-[var(--on-accent)] shadow-xs scale-102'
                     : 'bg-[var(--bg-card)] text-[var(--text-muted)] hover:text-[var(--text-main)] border border-[var(--border)] hover:bg-[var(--bg-alt)]'
                 }`}
               >
@@ -641,7 +634,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {/* Vorteil 1: 100% Werbefrei */}
           <div className="p-4 sm:p-5 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-start gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-500 flex items-center justify-center shrink-0 mt-0.5">
+            <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 mt-0.5">
               <ShieldCheck size={22} />
             </div>
             <div>
@@ -656,7 +649,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
           {/* Vorteil 2: Echter Flugmodus & Display aus */}
           <div className="p-4 sm:p-5 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-start gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-500 flex items-center justify-center shrink-0 mt-0.5">
+            <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 mt-0.5">
               <WifiOff size={22} />
             </div>
             <div>
@@ -671,7 +664,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
           {/* Vorteil 3: Kein Abo-Zwang */}
           <div className="p-4 sm:p-5 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-start gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+            <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 mt-0.5">
               <Sparkles size={22} />
             </div>
             <div>
@@ -686,7 +679,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
           {/* Vorteil 4: Echte Menschen & KI als Werkzeug */}
           <div className="p-4 sm:p-5 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-start gap-3.5">
-            <div className="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-800 dark:text-amber-300 flex items-center justify-center shrink-0 mt-0.5">
+            <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 mt-0.5">
               <Heart size={22} />
             </div>
             <div>
@@ -727,8 +720,8 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               disabled={loading}
               className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer ${
                 isCompleted 
-                  ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30' 
-                  : 'bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white shadow-xs active:scale-95'
+                  ? 'bg-[var(--calm-tile)] text-[var(--calm-ink)] border border-[var(--calm-line)]' 
+                  : 'bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] shadow-xs active:scale-95'
               }`}
             >
               {isCompleted ? <Check size={15} /> : null}
@@ -750,7 +743,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <X size={20} />
             </button>
 
-            <div className="w-14 h-14 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto mb-4">
+            <div className="w-14 h-14 rounded-full bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center mx-auto mb-4">
               <Check size={28} strokeWidth={2.5} />
             </div>
 
@@ -769,9 +762,9 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               <Link
                 to="/register"
                 onClick={() => setShowWisdomProgressModal(false)}
-                className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-sm font-bold shadow-md hover:shadow-lg active:scale-95 transition flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-sm font-bold shadow-md hover:shadow-lg active:scale-95 transition flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>👉 Jetzt kostenlos registrieren und Fortschritt sichern</span>
+                <span>Jetzt kostenlos registrieren und Fortschritt sichern</span>
                 <ArrowRight size={17} />
               </Link>
               <Link
@@ -798,7 +791,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         <section className="bg-[var(--bg-card)] p-5 sm:p-6 rounded-2xl border border-[var(--border)] shadow-2xs space-y-3">
           <div className="flex items-center justify-between pb-2 border-b border-[var(--border)]">
             <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-[var(--accent)] text-white">
+              <span className="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-[var(--accent)] text-[var(--on-accent)]">
                 Hörproben
               </span>
               <h3 className="font-serif font-semibold text-base sm:text-lg text-[var(--text-main)]">
@@ -837,9 +830,9 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
           <Link
             to="/register"
-            className="w-full sm:w-auto px-6 py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-bold shadow-md active:scale-95 transition flex items-center justify-center gap-2 cursor-pointer"
+            className="w-full sm:w-auto px-6 py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-bold shadow-md active:scale-95 transition flex items-center justify-center gap-2 cursor-pointer"
           >
-            <span>👉 Jetzt kostenlos registrieren (0 €)</span>
+            <span>Jetzt kostenlos registrieren (0 €)</span>
             <ArrowRight size={16} />
           </Link>
           <Link
@@ -855,8 +848,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
       {/* ─── 8. SYMMETRISCHE COMMUNITY & SOCIAL MEDIA BAR ─────────────────── */}
       <section className="bg-[var(--bg-card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
         <div className="flex-1 min-w-0">
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-[11px] font-bold uppercase tracking-wider mb-1.5">
-            <Sparkles size={12} />
+          <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-[var(--calm-line)] text-[var(--calm-ink)] text-xs font-medium mb-1.5">
             <span>Community | WhatsApp-Kanal</span>
           </div>
           <h4 className="text-base sm:text-lg font-semibold text-[var(--text-main)]">
@@ -876,7 +868,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--bg-main)] text-[var(--text-main)] border border-[var(--border)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--accent)]"
             title="Folge uns auf WhatsApp"
           >
-            <MessageCircle size={15} className="text-emerald-500" />
+            <MessageCircle size={15} className="text-[var(--calm-ink)]" />
             <span>WhatsApp</span>
           </a>
 
@@ -888,7 +880,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--bg-main)] text-[var(--text-main)] border border-[var(--border)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--accent)]"
             title="Folge uns auf Instagram"
           >
-            <InstagramIcon className="w-4 h-4 text-pink-500" />
+            <InstagramIcon className="w-4 h-4 text-[var(--calm-ink)]" />
             <span>Instagram</span>
           </a>
 
@@ -900,14 +892,14 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--bg-main)] text-[var(--text-main)] border border-[var(--border)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--accent)]"
             title="Folge uns auf Facebook"
           >
-            <FacebookIcon className="w-4 h-4 text-blue-600" />
+            <FacebookIcon className="w-4 h-4 text-[var(--calm-ink)]" />
             <span>Facebook</span>
           </a>
 
           {/* Kleiner Teilen-Button */}
           <button
             onClick={handleShareApp}
-            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-semibold transition shadow-2xs cursor-pointer active:scale-95"
+            className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shadow-2xs cursor-pointer active:scale-95"
             title="App mit Freunden teilen"
           >
             <Share2 size={14} />

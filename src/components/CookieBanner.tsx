@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Cookie, Shield, CheckCircle2, XCircle, ChevronDown, ChevronUp, Info, Sparkles } from 'lucide-react';
+import { Cookie, Shield, CheckCircle2, ChevronDown, ChevronUp, Info, Sparkles, Wind } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 import { CONSENT_STORAGE_KEY, setAnalyticsConsent } from '../lib/tracking';
 import { BillingService } from '../lib/billing';
@@ -133,7 +133,7 @@ export default function CookieBanner() {
       <div className="fixed inset-0 z-[9999] flex items-center justify-center p-5 bg-black/80 backdrop-blur-lg animate-fade-in overflow-y-auto">
         <div className="rounded-3xl shadow-2xl max-w-md w-full p-7 border relative overflow-hidden transition-all my-auto bg-[var(--bg-card)] border-[var(--border)] text-[var(--text-main)]">
           {/* Top Accent bar */}
-          <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[var(--accent)] to-emerald-400"></div>
+          <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[var(--accent)] to-[#8A9A8A]"></div>
 
           {/* SCHRITT 1: Firebase Analytics & Crashlytics */}
           {step === 1 && (
@@ -194,15 +194,14 @@ export default function CookieBanner() {
               <div className="flex flex-col gap-3 mb-4">
                 <button
                   onClick={() => handleAppChoice('accepted')}
-                  className="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl font-semibold text-sm transition-all shadow-md active:scale-95 text-white bg-[var(--accent)] hover:opacity-90 cursor-pointer"
+                  className="w-full flex items-center justify-center px-5 py-3.5 rounded-2xl font-semibold text-sm transition-colors shadow-sm active:scale-95 text-white bg-[#344034] hover:bg-[#2a3429] cursor-pointer"
                 >
-                  <CheckCircle2 size={18} />
                   <span>Zustimmen und App starten</span>
                 </button>
 
                 <button
                   onClick={() => handleAppChoice('rejected')}
-                  className="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl font-medium text-xs transition-all border border-[var(--border)] bg-[var(--bg-main)] text-[var(--text-muted)] hover:bg-[var(--bg-alt)] active:scale-95 cursor-pointer"
+                  className="w-full flex items-center justify-center px-5 py-3.5 rounded-2xl font-semibold text-sm transition-colors shadow-sm active:scale-95 text-white bg-[#344034] hover:bg-[#2a3429] cursor-pointer"
                 >
                   <span>Ablehnen und App starten</span>
                 </button>
@@ -224,13 +223,13 @@ export default function CookieBanner() {
           {step === 2 && (
             <div>
               <div className="flex items-center justify-between mb-3 pt-1">
-                <span className="text-[10px] uppercase tracking-widest text-emerald-600 dark:text-emerald-400 font-bold bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-full border border-emerald-200 dark:border-emerald-800">
+                <span className="text-[10px] uppercase tracking-widest text-[#4F614F] dark:text-[#8A9A8A] font-bold bg-[#F4F6F2] dark:bg-[#1F2A1F]/60 px-2.5 py-1 rounded-full border border-[#D9E0D5] dark:border-[#344034]">
                   Schritt 2 von 2: Haftungsausschluss
                 </span>
               </div>
 
               <div className="flex items-center gap-3 mb-3">
-                <div className="w-10 h-10 rounded-xl flex items-center justify-center bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 shrink-0 border border-amber-200 dark:border-amber-800">
+                <div className="w-10 h-10 rounded-xl flex items-center justify-center bg-[#EBEFE8] dark:bg-[#1F2A1F]/60 text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 border border-[#D9E0D5] dark:border-[#344034]">
                   <Shield size={22} />
                 </div>
                 <div>
@@ -300,32 +299,22 @@ export default function CookieBanner() {
         {/* SCHRITT 1: WEB COOKIES & DATENSCHUTZ */}
         {step === 1 && (
           <div>
-            <div className="flex items-center justify-between mb-4">
-              <span className="text-[10px] uppercase tracking-widest text-[var(--accent)] font-bold bg-[var(--bg-main)] px-2.5 py-1 rounded-full border border-[var(--border)]">
-                Cookie- und Datenschutz-Einstellungen
-              </span>
-            </div>
-
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-[var(--bg-main)] text-[var(--accent)] shrink-0 border border-[var(--border)]">
-                <Cookie size={24} />
+              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-[var(--bg-main)] text-[#344034] shrink-0 border border-[var(--border)]">
+                <Wind size={22} />
               </div>
               <div>
-                <h2 className="text-2xl font-serif font-bold">
-                  Willkommen bei Flow der Stille
+                <h2 className="text-xl sm:text-2xl font-serif font-bold text-stone-950 leading-tight">
+                  Kurz zu Cookies, bevor es still wird
                 </h2>
-                <p className="text-xs text-[var(--text-muted)]">www.flow-der-stille.de</p>
+                <p className="text-xs text-stone-700">Flow der Stille · Cookie-Einstellungen</p>
               </div>
             </div>
 
-            <p className="text-sm leading-relaxed mb-5 text-[var(--text-muted)]">
-              Wir verwenden Cookies und vergleichbare Technologien, um unsere Plattform zu betreiben, Login und Warenkorb zu sichern und Zugriffe anonymisiert zu analysieren. Weitere Informationen findest du in unserer{' '}
-              <Link to="/datenschutz" className="underline hover:opacity-80 font-medium text-[var(--accent)]">
+            <p className="text-sm leading-relaxed mb-5 text-stone-700">
+              Damit Meditationen und Selbsthypnosen abspielen, dein Konto angemeldet bleibt und Käufe freigeschaltet werden, braucht die Seite ein paar notwendige Cookies. Alles andere entscheidest du in Ruhe. Ändern kannst du deine Wahl jederzeit unten rechts unter „Cookie-Einstellungen“. Mehr dazu in der{' '}
+              <Link to="/datenschutz" className="underline hover:opacity-80 font-medium text-[#344034]">
                 Datenschutzerklärung
-              </Link>{' '}
-              sowie im{' '}
-              <Link to="/impressum" className="underline hover:opacity-80 font-medium text-[var(--accent)]">
-                Impressum
               </Link>.
             </p>
 
@@ -333,68 +322,54 @@ export default function CookieBanner() {
             <div className="mb-6 border rounded-xl overflow-hidden border-[var(--border)] bg-[var(--bg-main)]">
               <button
                 onClick={() => setShowAccordion(!showAccordion)}
-                className="w-full flex items-center justify-between p-4 text-left font-medium text-sm transition-colors hover:opacity-80 text-[var(--text-main)]"
+                className="w-full flex items-center justify-between p-4 text-left font-medium text-sm transition-colors hover:opacity-80 text-stone-950 cursor-pointer"
               >
                 <span className="flex items-center gap-2">
-                  <Info size={16} className="text-[var(--accent)]" />
-                  <span>Transparenz-Details: Welche Daten und wofür?</span>
+                  <Info size={16} className="text-[#344034]" />
+                  <span>Wofür wir Cookies nutzen</span>
                 </span>
                 {showAccordion ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
               </button>
 
               {showAccordion && (
-                <div className="p-4 border-t text-xs space-y-3 border-[var(--border)] text-[var(--text-muted)]">
+                <div className="p-4 border-t text-xs space-y-3 border-[var(--border)] text-stone-700 leading-relaxed">
                   <div>
-                    <strong className="text-[var(--text-main)] block mb-1">1. Notwendige Cookies (Erforderlich)</strong>
-                    Sichern den Login-Status, Benutzereinstellungen, Sitzungssicherheit und den Warenkorb ab.
+                    <strong className="text-stone-950 block mb-1">Notwendig: der ruhige Grundatem (immer an)</strong>
+                    Hält Audio-Player, Anmeldung, Mediathek, Warenkorb und Bezahlung am Laufen und speichert deine Cookie-Wahl.
                   </div>
                   <div>
-                    <strong className="text-[var(--text-main)] block mb-1">2. Analyse und Optimierung (Optional)</strong>
-                    Helfen uns zu verstehen, wie unsere Meditationsinhalte genutzt werden (Google Analytics, Meta Pixel), um die Plattform DSGVO-konform weiterzuentwickeln.
+                    <strong className="text-stone-950 block mb-1">Statistik und Reichweite: das Nachspüren (freiwillig)</strong>
+                    Zeigt uns ohne deinen Namen, welche Meditationen und Übungen gut ankommen (Google Analytics), und misst, ob unsere Werbung die richtigen Menschen erreicht (Meta Pixel).
                   </div>
                 </div>
               )}
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-3 mb-3">
-              <button
-                onClick={() => handleWebChoice('all')}
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium text-sm transition-opacity shadow-sm hover:opacity-90 text-white bg-[var(--accent)] cursor-pointer"
-              >
-                <CheckCircle2 size={16} />
-                <span>Alle akzeptieren</span>
-              </button>
-
-              <button
-                onClick={() => handleWebChoice('necessary')}
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-medium text-sm transition-colors border border-[var(--border)] bg-[var(--bg-main)] text-[var(--text-main)] hover:bg-[var(--bg-alt)] cursor-pointer"
-              >
-                <Shield size={16} />
-                <span>Nur notwendige Cookies</span>
-              </button>
+            {/* Drei gleichwertige Auswahlmöglichkeiten */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              {([
+                ['all', 'Alle akzeptieren'],
+                ['necessary', 'Nur notwendige'],
+                ['rejected', 'Ablehnen']
+              ] as const).map(([choice, label]) => (
+                <button
+                  key={choice}
+                  onClick={() => handleWebChoice(choice)}
+                  className="w-full px-4 py-3 rounded-xl font-semibold text-sm transition-colors bg-[#344034] hover:bg-[#2a3429] text-white shadow-sm active:scale-95 cursor-pointer"
+                >
+                  {label}
+                </button>
+              ))}
             </div>
 
-            <div className="flex justify-center mb-2">
-              <button
-                onClick={() => handleWebChoice('rejected')}
-                className="text-xs font-medium hover:underline px-3 py-1.5 transition-colors flex items-center gap-1.5 text-red-600 cursor-pointer"
-              >
-                <XCircle size={14} />
-                <span>Ablehnen</span>
-              </button>
-            </div>
-
-            <div className="flex items-center justify-between text-xs pt-4 border-t mt-4 flex-wrap gap-2 border-[var(--border)] text-[var(--text-muted)]">
-              <span>Flow der Stille Datenschutz</span>
-              <div className="flex items-center gap-3 font-medium">
-                <Link to="/datenschutz" className="hover:underline text-[var(--accent)]">
-                  Datenschutz
-                </Link>
-                <span>•</span>
-                <Link to="/impressum" className="hover:underline text-[var(--accent)]">
-                  Impressum
-                </Link>
-              </div>
+            <div className="flex items-center justify-center gap-3 text-xs pt-4 border-t mt-5 border-[var(--border)] text-stone-700 font-medium">
+              <Link to="/datenschutz" className="hover:underline text-[#344034]">
+                Datenschutz
+              </Link>
+              <span>·</span>
+              <Link to="/impressum" className="hover:underline text-[#344034]">
+                Impressum
+              </Link>
             </div>
           </div>
         )}
@@ -403,13 +378,13 @@ export default function CookieBanner() {
         {step === 2 && (
           <div>
             <div className="flex items-center justify-between mb-4">
-              <span className="text-[10px] uppercase tracking-widest text-emerald-600 dark:text-emerald-400 font-bold bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-full border border-emerald-200 dark:border-emerald-800">
+              <span className="text-[10px] uppercase tracking-widest text-[#4F614F] dark:text-[#8A9A8A] font-bold bg-[#F4F6F2] dark:bg-[#1F2A1F]/60 px-2.5 py-1 rounded-full border border-[#D9E0D5] dark:border-[#344034]">
                 Schritt 2 von 2: Haftungsausschluss
               </span>
             </div>
 
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 shrink-0 border border-amber-200 dark:border-amber-800">
+              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-[#EBEFE8] dark:bg-[#1F2A1F]/60 text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 border border-[#D9E0D5] dark:border-[#344034]">
                 <Shield size={24} />
               </div>
               <div>

@@ -32,7 +32,7 @@ export function GooglePlayBadgeIcon({ className = "w-6 h-6" }: { className?: str
 export function PlayStoreUpdateModal() {
   const [updateAvailable, setUpdateAvailable] = useState<boolean>(false);
   const [availableVersion, setAvailableVersion] = useState<string>('');
-  const [updateTitle, setUpdateTitle] = useState<string>('App-Aktualisierung verfügbar! 🚀');
+  const [updateTitle, setUpdateTitle] = useState<string>('App-Aktualisierung verfügbar!');
   const [updateMessage, setUpdateMessage] = useState<string>('Eine neue Version von Flow der Stille steht jetzt für dich im Google Play Store bereit.');
   const [isDismissed, setIsDismissed] = useState<boolean>(false);
 
@@ -170,7 +170,7 @@ export function PlayStoreUpdateModal() {
           {/* Icon Badge */}
           <div className="w-16 h-16 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-center justify-center mx-auto mb-4 shadow-sm relative">
             <GooglePlayBadgeIcon className="w-9 h-9" />
-            <span className="absolute -top-1 -right-1 w-4 h-4 bg-[var(--accent)] rounded-full flex items-center justify-center text-[9px] text-white font-bold animate-pulse">
+            <span className="absolute -top-1 -right-1 w-4 h-4 bg-[var(--accent)] rounded-full flex items-center justify-center text-[9px] text-[var(--on-accent)] font-bold animate-pulse">
               !
             </span>
           </div>
@@ -198,7 +198,7 @@ export function PlayStoreUpdateModal() {
           <div className="mt-6 space-y-2.5">
             <button
               onClick={handleOpenPlayStore}
-              className="w-full py-3.5 px-4 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all active:scale-[0.98] shadow-md flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full py-3.5 px-4 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all active:scale-[0.98] shadow-md flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Jetzt im Play Store aktualisieren</span>
               <ArrowRight size={16} />

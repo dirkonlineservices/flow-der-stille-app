@@ -132,7 +132,7 @@ export default function MeditationLanding() {
   };
 
   return (
-    <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans pb-24 selection:bg-[var(--accent)] selection:text-white">
+    <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans pb-24 selection:bg-[var(--accent)] selection:text-[var(--on-accent)]">
       <SEO
         title="Geführte Meditationen für innere Ruhe & Nervensystem | Flow der Stille"
         description="Finde zurück in deine Stille. Geführte Meditationen von Jacqueline Schmetzer, gesprochen von Lisa Ragusa. Jetzt kostenlos reinhören ohne Abo."
@@ -188,7 +188,7 @@ export default function MeditationLanding() {
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
             <button
               onClick={togglePlay}
-              className="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2.5 cursor-pointer"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2.5 cursor-pointer"
             >
               {isPlaying ? (
                 <>
@@ -233,7 +233,7 @@ export default function MeditationLanding() {
                 alt="Meditation zur Herzöffnung"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
               />
-              <div className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[var(--accent)] text-white text-[10px] font-bold">
+              <div className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-[var(--accent)] text-[var(--on-accent)] text-[10px] font-bold">
                 GRATIS
               </div>
             </div>
@@ -258,7 +258,7 @@ export default function MeditationLanding() {
           <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] flex flex-col sm:flex-row items-center gap-4">
             <button
               onClick={togglePlay}
-              className="w-14 h-14 rounded-2xl bg-[var(--accent)] text-white flex items-center justify-center shrink-0 shadow-md hover:scale-105 active:scale-95 transition-all cursor-pointer"
+              className="w-14 h-14 rounded-2xl bg-[var(--accent)] text-[var(--on-accent)] flex items-center justify-center shrink-0 shadow-md hover:scale-105 active:scale-95 transition-all cursor-pointer"
               aria-label={isPlaying ? 'Pausieren' : 'Abspielen'}
             >
               {isPlaying ? <Pause size={22} /> : <Play size={22} className="fill-white ml-0.5" />}
@@ -326,7 +326,7 @@ export default function MeditationLanding() {
                       className="w-full h-full object-cover"
                     />
                     {item.isFree && (
-                      <div className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-[var(--accent)] text-white text-[9px] font-bold">
+                      <div className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-[var(--accent)] text-[var(--on-accent)] text-[9px] font-bold">
                         GRATIS
                       </div>
                     )}
@@ -374,7 +374,7 @@ export default function MeditationLanding() {
                         window.scrollTo({ top: 300, behavior: 'smooth' });
                         togglePlay();
                       }}
-                      className="px-4 py-2 rounded-xl bg-[var(--accent)] text-white text-xs font-semibold flex items-center gap-1.5 hover:bg-[var(--accent-hover)] transition-all cursor-pointer"
+                      className="px-4 py-2 rounded-xl bg-[var(--accent)] text-[var(--on-accent)] text-xs font-semibold flex items-center gap-1.5 hover:bg-[var(--accent-hover)] transition-all cursor-pointer"
                     >
                       <Play size={13} className="fill-white" />
                       <span>Jetzt kostenlos abspielen</span>
@@ -565,7 +565,7 @@ export default function MeditationLanding() {
       {/* 7. FINAL CONVERSION CTA */}
       <section className="py-12 sm:py-16 px-4 sm:px-6">
         <div className="max-w-3xl mx-auto bg-gradient-to-br from-[var(--accent)]/15 via-[var(--bg-card)] to-[var(--bg-card)] p-8 sm:p-12 rounded-3xl border border-[var(--accent)]/30 text-center space-y-6 shadow-xl">
-          <div className="w-14 h-14 rounded-2xl bg-[var(--accent)] text-white mx-auto flex items-center justify-center shadow-lg">
+          <div className="w-14 h-14 rounded-2xl bg-[var(--accent)] text-[var(--on-accent)] mx-auto flex items-center justify-center shadow-lg">
             <Heart size={28} />
           </div>
 
@@ -581,7 +581,7 @@ export default function MeditationLanding() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <Link
               to="/app"
-              className="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2"
             >
               <Smartphone size={16} />
               <span>App herunterladen</span>

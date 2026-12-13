@@ -560,14 +560,9 @@ export default function PremiumShopDashboard() {
     'Hörprobe'
   ];
 
-  const getCategoryBadgeStyle = (katStr: string = '') => {
-    const k = katStr.toLowerCase();
-    if (k.includes('hörbuch') || k.includes('hoerbuch') || k.includes('schmetterling')) return 'bg-rose-600/90 text-white border border-rose-300/30';
-    if (k.includes('meditation')) return 'bg-amber-500/90 text-white border border-amber-300/30';
-    if (k.includes('hypnose')) return 'bg-indigo-600/90 text-white border border-indigo-300/30';
-    if (k.includes('entspannung') || k.includes('pmr') || k.includes('atem')) return 'bg-teal-600/90 text-white border border-teal-300/30';
-    return 'bg-stone-700/90 text-white border border-stone-400/30';
-  };
+  const getCategoryBadgeStyle = (_katStr: string = '') =>
+    // One calm style for every category (design variant B): dark sage, no rainbow.
+    'bg-[#344034]/90 text-white border border-white/20';
 
   const sortedProdukte = [...filteredProdukte].sort((a, b) => {
       if (sortBy === 'Preis: Aufsteigend') {
@@ -631,16 +626,16 @@ export default function PremiumShopDashboard() {
                 className={`px-4 py-2 rounded-full text-sm font-medium transition-all flex items-center gap-1.5 cursor-pointer ${
                   isActive 
                     ? isGekauft
-                      ? 'bg-emerald-600 text-white shadow-sm ring-2 ring-emerald-400/40'
-                      : 'bg-[var(--accent)] text-white shadow-sm' 
+                      ? 'bg-[#4F614F] text-white shadow-sm ring-2 ring-[#8A9A8A]/40'
+                      : 'bg-[var(--accent)] text-[var(--on-accent)] shadow-sm' 
                     : isGekauft
-                      ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-800 hover:bg-emerald-100 dark:hover:bg-emerald-900/50'
+                      ? 'bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#344034] dark:text-[#C9D1C6] border border-[#C9D1C6] dark:border-[#344034] hover:bg-[#EBEFE8] dark:hover:bg-[#2A3429]/50'
                       : 'bg-[var(--bg-card)] text-[var(--text-muted)] border border-[var(--border)] hover:bg-[var(--bg-alt)]'
                 }`}
                 aria-pressed={isActive}
               >
                 {isGekauft && (
-                  <CheckCircle2 size={15} className={isActive ? 'text-white' : 'text-emerald-600 dark:text-emerald-400'} />
+                  <CheckCircle2 size={15} className={isActive ? 'text-white' : 'text-[#4F614F] dark:text-[#8A9A8A]'} />
                 )}
                 <span>{isGekauft ? `Gekaufte Produkte${badgeText}` : cat}</span>
               </button>
@@ -650,9 +645,9 @@ export default function PremiumShopDashboard() {
 
         {/* Status-Banner wenn "Gekaufte Produkte" Filter aktiv ist */}
         {activeFilter === 'Gekaufte Produkte' && (
-          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-3.5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-300 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200 text-xs sm:text-sm shadow-xs">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 border border-[#C9D1C6] dark:border-[#344034] text-[#2A3429] dark:text-[#D9E0D5] text-xs sm:text-sm shadow-xs">
             <div className="flex items-center gap-2">
-              <CheckCircle2 size={18} className="text-emerald-600 shrink-0" />
+              <CheckCircle2 size={18} className="text-[#4F614F] shrink-0" />
               <span>
                 Aktiver Filter: <strong>Gekaufte Produkte ({filteredProdukte.length} freigeschaltet)</strong>
               </span>
@@ -660,19 +655,19 @@ export default function PremiumShopDashboard() {
             <div className="flex items-center gap-2 flex-wrap">
               <button
                 onClick={expandAllPurchased}
-                className="px-3 py-1.5 rounded-xl bg-white dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 text-xs font-semibold hover:bg-emerald-100 border border-emerald-200 dark:border-emerald-700 transition cursor-pointer shadow-xs"
+                className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#2A3429]/70 text-[#344034] dark:text-[#D9E0D5] text-xs font-semibold hover:bg-[#EBEFE8] border border-[#D9E0D5] dark:border-[#3F4F3F] transition cursor-pointer shadow-xs"
               >
                 Alle aufklappen
               </button>
               <button
                 onClick={collapseAllPurchased}
-                className="px-3 py-1.5 rounded-xl bg-white dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 text-xs font-semibold hover:bg-emerald-100 border border-emerald-200 dark:border-emerald-700 transition cursor-pointer shadow-xs"
+                className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#2A3429]/70 text-[#344034] dark:text-[#D9E0D5] text-xs font-semibold hover:bg-[#EBEFE8] border border-[#D9E0D5] dark:border-[#3F4F3F] transition cursor-pointer shadow-xs"
               >
                 Alle zuklappen
               </button>
               <button
                 onClick={() => setActiveFilter('Alle')}
-                className="text-xs font-semibold text-emerald-700 dark:text-emerald-300 hover:underline cursor-pointer ml-1"
+                className="text-xs font-semibold text-[#3F4F3F] dark:text-[#C9D1C6] hover:underline cursor-pointer ml-1"
               >
                 Filter zurücksetzen
               </button>
@@ -683,15 +678,15 @@ export default function PremiumShopDashboard() {
 
 
       {user && (
-        <div className="w-full bg-[var(--bg-card)] border border-emerald-300/80 dark:border-emerald-800/80 rounded-2xl overflow-hidden mb-8 shadow-xs">
+        <div className="w-full bg-[var(--bg-card)] border border-[#C9D1C6]/80 dark:border-[#344034]/80 rounded-2xl overflow-hidden mb-8 shadow-xs">
           <button
             onClick={() => setIsPurchasedMenuOpen(!isPurchasedMenuOpen)}
-            className="w-full flex items-center justify-between p-4 sm:p-5 text-left bg-emerald-50/70 dark:bg-emerald-950/30 hover:bg-emerald-100/70 dark:hover:bg-emerald-900/40 transition-colors cursor-pointer"
+            className="w-full flex items-center justify-between p-4 sm:p-5 text-left bg-[#F4F6F2]/70 dark:bg-[#1F2A1F]/30 hover:bg-[#EBEFE8]/70 dark:hover:bg-[#2A3429]/40 transition-colors cursor-pointer"
             aria-expanded={isPurchasedMenuOpen}
             aria-label="Meine gekauften Produkte Menü aufklappen oder zuklappen"
           >
             <div className="flex items-center gap-3 min-w-0">
-              <div className="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 shadow-xs">
+              <div className="w-10 h-10 rounded-xl bg-[#4F614F] text-white flex items-center justify-center shrink-0 shadow-xs">
                 <CheckCircle2 size={22} />
               </div>
               <div className="min-w-0">
@@ -699,7 +694,7 @@ export default function PremiumShopDashboard() {
                   <h3 className="text-base sm:text-lg font-semibold text-[var(--text-main)] truncate">
                     Meine gekauften Produkte
                   </h3>
-                  <span className="px-3 py-0.5 rounded-full text-xs font-bold bg-emerald-700 dark:bg-emerald-600 text-white shadow-xs">
+                  <span className="px-3 py-0.5 rounded-full text-xs font-bold bg-[#3F4F3F] dark:bg-[#4F614F] text-white shadow-xs">
                     {purchasedProductsCount > 0 ? `${purchasedProductsCount} freigeschaltet` : 'Übersicht'}
                   </span>
                 </div>
@@ -711,14 +706,14 @@ export default function PremiumShopDashboard() {
               </div>
             </div>
 
-            <div className="flex items-center gap-2 text-emerald-800 dark:text-emerald-200 font-bold text-xs sm:text-sm shrink-0 pl-2">
+            <div className="flex items-center gap-2 text-[#344034] dark:text-[#D9E0D5] font-bold text-xs sm:text-sm shrink-0 pl-2">
               <span className="hidden sm:inline">{isPurchasedMenuOpen ? 'Menü zuklappen' : 'Menü aufklappen'}</span>
               {isPurchasedMenuOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
             </div>
           </button>
 
           {isPurchasedMenuOpen && (
-            <div className="p-4 sm:p-6 border-t border-emerald-200/60 dark:border-emerald-800/60 bg-[var(--bg-card)]">
+            <div className="p-4 sm:p-6 border-t border-[#D9E0D5]/60 dark:border-[#344034]/60 bg-[var(--bg-card)]">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-[var(--border)]">
                 <p className="text-xs text-[var(--text-muted)]">
                   Schnellzugriff auf deine freigeschalteten Inhalte:
@@ -729,7 +724,7 @@ export default function PremiumShopDashboard() {
                     const el = document.getElementById('products-catalog-section');
                     if (el) el.scrollIntoView({ behavior: 'smooth' });
                   }}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-300 dark:border-emerald-700 px-3 py-1.5 rounded-xl hover:bg-emerald-100 transition cursor-pointer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#3F4F3F] dark:text-[#C9D1C6] bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 border border-[#C9D1C6] dark:border-[#3F4F3F] px-3 py-1.5 rounded-xl hover:bg-[#EBEFE8] transition cursor-pointer"
                 >
                   <span>Nur gekaufte Produkte in der Liste filtern</span>
                   <ArrowRight size={13} />
@@ -775,7 +770,7 @@ export default function PremiumShopDashboard() {
                           {isAudiobook ? (
                             <Link
                               to={`/hoerbuch/${prod?.id || purchase.produkt_id}`}
-                              className="px-3 py-1.5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs font-semibold rounded-lg transition-all shadow-xs flex items-center gap-1 cursor-pointer"
+                              className="px-3 py-1.5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs font-semibold rounded-lg transition-all shadow-xs flex items-center gap-1 cursor-pointer"
                             >
                               <Sparkles size={12} />
                               <span>Hörbuch öffnen</span>
@@ -821,13 +816,13 @@ export default function PremiumShopDashboard() {
 
         {/* Leerer Zustand wenn der Filter "Gekaufte Produkte" aktiv ist aber keine da sind */}
         {activeFilter === 'Gekaufte Produkte' && sortedProdukte.length === 0 && !loading && (
-          <div className="text-center p-10 border border-dashed border-emerald-300 dark:border-emerald-800 rounded-2xl bg-[var(--bg-card)]">
-            <CheckCircle2 size={32} className="mx-auto text-emerald-600 mb-3 opacity-80" />
+          <div className="text-center p-10 border border-dashed border-[#C9D1C6] dark:border-[#344034] rounded-2xl bg-[var(--bg-card)]">
+            <CheckCircle2 size={32} className="mx-auto text-[#4F614F] mb-3 opacity-80" />
             <h3 className="text-lg font-medium text-[var(--text-main)] mb-1">Keine gekauften Produkte gefunden</h3>
             <p className="text-xs text-[var(--text-muted)] mb-4">Du hast aktuell noch keine bezahlten Inhalte freigeschaltet.</p>
             <button
               onClick={() => setActiveFilter('Alle')}
-              className="px-4 py-2 bg-[var(--accent)] text-white rounded-xl text-xs font-semibold shadow-xs hover:bg-[var(--accent-hover)] transition cursor-pointer"
+              className="px-4 py-2 bg-[var(--accent)] text-[var(--on-accent)] rounded-xl text-xs font-semibold shadow-xs hover:bg-[var(--accent-hover)] transition cursor-pointer"
             >
               Alle Produkte anzeigen
             </button>
@@ -841,9 +836,9 @@ export default function PremiumShopDashboard() {
 
           const getKIBadgeTitle = (p: any) => {
             const dbHinweis = p.audio_hinweis ? p.audio_hinweis.replace(/^Audio-Hinweis:\s*/i, '') : '';
-            const coverNotice = "Bildgestaltung: ✨ KI-Design";
+            const coverNotice = "Bildgestaltung: Digitalart, mit KI erstellt";
             if (dbHinweis) {
-              return `${coverNotice} | Audio: ${dbHinweis} (Klick für KI-Transparenzhinweis)`;
+              return `${coverNotice} | Audio: ${dbHinweis} (Klick für den KI-Transparenzhinweis)`;
             }
             return `${coverNotice} | Klick für KI-Transparenzhinweis`;
           };
@@ -858,7 +853,7 @@ export default function PremiumShopDashboard() {
               <div
                 key={produkt.id}
                 id={`product-${produkt.id}`}
-                className="bg-[var(--bg-card)] border-2 border-emerald-600/35 dark:border-emerald-700/50 rounded-2xl overflow-hidden transition hover:shadow-md hover:border-emerald-600"
+                className="bg-[var(--bg-card)] border-2 border-[#4F614F]/35 dark:border-[#3F4F3F]/50 rounded-2xl overflow-hidden transition hover:shadow-md hover:border-[#4F614F]"
               >
                 <button
                   onClick={() => toggleProductExpand(produkt.id)}
@@ -878,8 +873,8 @@ export default function PremiumShopDashboard() {
                   {/* Titel + Badges mit maximalem Kontrast */}
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center gap-1.5 mb-1">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-white bg-emerald-700 dark:bg-emerald-600 px-2.5 py-0.5 rounded-md shadow-xs">
-                        <CheckCircle2 size={12} className="text-emerald-200" />
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold text-white bg-[#3F4F3F] dark:bg-[#4F614F] px-2.5 py-0.5 rounded-md shadow-xs">
+                        <CheckCircle2 size={12} className="text-[#D9E0D5]" />
                         <span>Freigeschaltet</span>
                       </span>
                       <span className={`px-2 py-0.5 text-[10px] font-bold tracking-wide rounded-md uppercase ${getCategoryBadgeStyle(produkt.kategorie)}`}>
@@ -903,7 +898,7 @@ export default function PremiumShopDashboard() {
                   </div>
 
                   {/* Aufklappen-Button in sattem, gut leserlichem Waldgrün */}
-                  <div className="shrink-0 flex items-center gap-1.5 text-white font-bold text-xs bg-emerald-700 hover:bg-emerald-800 dark:bg-emerald-600 dark:hover:bg-emerald-500 px-3.5 py-2 rounded-xl shadow-xs transition-colors mr-1">
+                  <div className="shrink-0 flex items-center gap-1.5 text-white font-bold text-xs bg-[#3F4F3F] hover:bg-[#344034] dark:bg-[#4F614F] dark:hover:bg-[#5F6F5F] px-3.5 py-2 rounded-xl shadow-xs transition-colors mr-1">
                     <span>Aufklappen</span>
                     <ChevronDown size={16} />
                   </div>
@@ -913,21 +908,21 @@ export default function PremiumShopDashboard() {
           }
 
           return (
-            <div key={produkt.id} id={`product-${produkt.id}`} className={`bg-[var(--bg-card)] border-2 ${hatZugriff && !istKostenlos ? 'border-emerald-700/40 dark:border-emerald-600/50 shadow-emerald-700/5' : 'border-[var(--border)]'} rounded-2xl overflow-hidden transition hover:shadow-lg`}>
+            <div key={produkt.id} id={`product-${produkt.id}`} className={`bg-[var(--bg-card)] border-2 ${hatZugriff && !istKostenlos ? 'border-[#3F4F3F]/40 dark:border-[#4F614F]/50 shadow-emerald-700/5' : 'border-[var(--border)]'} rounded-2xl overflow-hidden transition hover:shadow-lg`}>
               
               {/* Einklapp-Leiste oben für aufgeklappte Produkte mit sattem Kontrast & weißer Schrift */}
               {hatZugriff && !istKostenlos && (
                 <button
                   onClick={() => toggleProductExpand(produkt.id)}
-                  className="w-full flex items-center justify-between gap-3 px-5 py-2.5 bg-emerald-800 hover:bg-emerald-900 dark:bg-emerald-900 dark:hover:bg-emerald-800 text-white transition-colors cursor-pointer group border-b border-emerald-900/40"
+                  className="w-full flex items-center justify-between gap-3 px-5 py-2.5 bg-[#344034] hover:bg-[#2A3429] dark:bg-[#2A3429] dark:hover:bg-[#344034] text-white transition-colors cursor-pointer group border-b border-[#2A3429]/40"
                   aria-expanded={true}
                   aria-label={`${produkt.titel} einklappen`}
                 >
                   <div className="flex items-center gap-2 font-bold text-xs text-white">
-                    <CheckCircle2 size={15} className="text-emerald-200" />
+                    <CheckCircle2 size={15} className="text-[#D9E0D5]" />
                     <span>✓ Freigeschaltet – Klicke zum Einklappen</span>
                   </div>
-                  <div className="flex items-center gap-1.5 text-xs text-emerald-100 font-semibold group-hover:text-white transition-colors">
+                  <div className="flex items-center gap-1.5 text-xs text-[#EBEFE8] font-semibold group-hover:text-white transition-colors">
                     <span>Zuklappen</span>
                     <ChevronUp size={16} />
                   </div>
@@ -949,7 +944,7 @@ export default function PremiumShopDashboard() {
                     {produkt.kategorie || 'Kategorie'}
                   </span>
                   {(produkt.id?.includes('seele') || produkt.id?.includes('wind') || produkt.titel?.toLowerCase().includes('seele')) && (
-                    <span className="px-2.5 py-1 text-[11px] font-bold tracking-wider rounded-lg bg-amber-600 text-white uppercase shadow-md flex items-center gap-1 border border-white/20">
+                    <span className="px-2.5 py-1 text-[11px] font-bold tracking-wider rounded-lg bg-black/60 backdrop-blur-md text-white uppercase shadow-md flex items-center gap-1 border border-white/20">
                       Teil 2 der Reihe
                     </span>
                   )}
@@ -959,12 +954,12 @@ export default function PremiumShopDashboard() {
                     </span>
                   )}
                   {produkt.hoerprobe_url && (
-                    <span className="px-3 py-1 text-[11px] font-bold tracking-wider rounded-lg bg-[var(--accent)] text-white uppercase shadow-md flex items-center gap-1 border border-white/20">
-                      🎧 Hörprobe verfügbar
+                    <span className="px-3 py-1 text-[11px] font-bold tracking-wider rounded-lg bg-[var(--accent)] text-[var(--on-accent)] uppercase shadow-md flex items-center gap-1 border border-white/20">
+                      Hörprobe verfügbar
                     </span>
                   )}
                   {hatZugriff && !istKostenlos && (
-                    <span className="px-3 py-1 text-[11px] font-bold tracking-wider rounded-lg bg-emerald-700 text-white uppercase shadow-md flex items-center gap-1 border border-emerald-500/40">
+                    <span className="px-3 py-1 text-[11px] font-bold tracking-wider rounded-lg bg-[#3F4F3F] text-white uppercase shadow-md flex items-center gap-1 border border-[#5F6F5F]/40">
                       ✓ Freigeschaltet
                     </span>
                   )}
@@ -984,7 +979,7 @@ export default function PremiumShopDashboard() {
                     title={getKIBadgeTitle(produkt)}
                     className="absolute bottom-3 left-3 z-10 text-[10px] font-medium tracking-wide text-white/90 bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-md border border-white/15 shadow-sm hover:bg-black/75 hover:scale-105 transition-all flex items-center gap-1 cursor-pointer"
                   >
-                    🎨 Digital Art
+                    Digitalart
                   </a>
                 )}
                 {produkt.dauer && (
@@ -1013,7 +1008,7 @@ export default function PremiumShopDashboard() {
                           <div className="mb-3 flex flex-wrap items-baseline gap-x-2 gap-y-1">
                             <span className="whitespace-nowrap font-serif text-2xl sm:text-3xl font-bold text-stone-950">{formatEuro(applyPromo(parseFloat(String(produkt.preis)), promo.percent))}&nbsp;€</span>
                             <span className="whitespace-nowrap text-sm font-semibold text-stone-700">statt <span className="line-through">{formatEuro(parseFloat(String(produkt.preis)))}&nbsp;€</span></span>
-                            <span className="whitespace-nowrap text-xs font-bold bg-amber-300 text-stone-950 px-2.5 py-0.5 rounded-full">{promo.title} | {promo.percent}&nbsp;% Rabatt</span>
+                            <span className="whitespace-nowrap text-xs font-bold bg-[#C9D1C6] text-stone-950 px-2.5 py-0.5 rounded-full">{promo.title} | {promo.percent}&nbsp;% Rabatt</span>
                             <span className="w-full text-xs font-medium text-stone-700 font-sans">Einmalig, kein Abo. Niedrigster Preis der letzten 30 Tage: {formatEuro(parseFloat(String(produkt.preis)))}&nbsp;€</span>
                           </div>
                         ) : (
@@ -1025,13 +1020,13 @@ export default function PremiumShopDashboard() {
                     )}
                     {!hatZugriff && istKostenlos && (
                         <div className="flex flex-wrap items-center gap-2 mb-3">
-                          <span className="text-xl sm:text-2xl font-bold font-serif text-emerald-800">
+                          <span className="text-xl sm:text-2xl font-bold font-serif text-[#344034]">
                             100 % Kostenfrei
                           </span>
                           <span className="text-xs font-mono line-through text-[var(--text-muted)]">
                             1,99&nbsp;€
                           </span>
-                          <span className="text-xs font-bold uppercase tracking-wider bg-emerald-100 text-emerald-900 px-2.5 py-0.5 rounded-full border border-emerald-300/70 whitespace-nowrap">
+                          <span className="text-xs font-bold uppercase tracking-wider bg-[#EBEFE8] text-[#2A3429] px-2.5 py-0.5 rounded-full border border-[#C9D1C6]/70 whitespace-nowrap">
                             Gratis mit Hörer-Konto (Wert: 1,99&nbsp;€)
                           </span>
                         </div>
@@ -1060,12 +1055,12 @@ export default function PremiumShopDashboard() {
                     <div className="mt-3.5 p-3.5 bg-[var(--bg-alt)] border border-[var(--border)] rounded-2xl text-xs text-[var(--text-muted)] space-y-1.5 shadow-2xs">
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                         <div className="flex items-center gap-1.5 font-bold text-[var(--text-main)]">
-                          <Sparkles className="w-4 h-4 text-emerald-700 shrink-0" />
+                          <Sparkles className="w-4 h-4 text-[#3F4F3F] shrink-0" />
                           <span>Text: Jacqueline Schmetzer • Stimme: Lisa Ragusa</span>
                         </div>
                         <Link 
                           to="/ueber-uns" 
-                          className="text-emerald-800 dark:text-emerald-300 hover:underline font-semibold inline-flex items-center gap-1"
+                          className="text-[#344034] dark:text-[#C9D1C6] hover:underline font-semibold inline-flex items-center gap-1"
                           title="Lerne Jacqueline, Lisa und Dirk sowie unsere Philosophie kennen"
                         >
                           <span>Über die Ersteller und Vision →</span>
@@ -1102,7 +1097,7 @@ export default function PremiumShopDashboard() {
                                 ? '/hoerbuch/mensch_sein?autoplay=true'
                                 : '/hoerbuch/schmetterling?autoplay=true'
                             }
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs sm:text-sm transition-all shadow-sm active:scale-95 group text-center cursor-pointer"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#344034] hover:bg-[#2A3429] text-white font-bold text-xs sm:text-sm transition-all shadow-sm active:scale-95 group text-center cursor-pointer"
                           >
                             <Play size={16} className="fill-white group-hover:scale-110 transition-transform shrink-0" />
                             <span>Kapitel 1 kostenlos reinhören und Anleitung öffnen →</span>
@@ -1110,7 +1105,7 @@ export default function PremiumShopDashboard() {
                         ) : (
                           <Link
                             to={`/audio/${produkt.id}?autoplay=true`}
-                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs sm:text-sm transition-all shadow-sm active:scale-95 group text-center cursor-pointer"
+                            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#344034] hover:bg-[#2A3429] text-white font-bold text-xs sm:text-sm transition-all shadow-sm active:scale-95 group text-center cursor-pointer"
                           >
                             <Play size={16} className="fill-white group-hover:scale-110 transition-transform shrink-0" />
                             <span>Kostenlose Hörprobe und Anleitung öffnen →</span>
@@ -1125,9 +1120,9 @@ export default function PremiumShopDashboard() {
                     <div className="lg:w-[380px] xl:w-[420px] shrink-0 pt-5 mt-2 lg:pt-0 lg:mt-0 border-t lg:border-t-0 lg:border-l border-[var(--border)] lg:pl-6 xl:lg:pl-8 flex flex-col gap-3">
                         <div className="w-full flex flex-col gap-3">
                             {!user && !isNativeApp && (
-                              <div className="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-xs text-left space-y-2.5 shadow-2xs">
+                              <div className="p-4 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 text-xs text-left space-y-2.5 shadow-2xs">
                                 <div className="flex items-center gap-1.5 font-bold text-stone-950">
-                                  <Key size={15} className="text-amber-800 shrink-0" />
+                                  <Key size={15} className="text-[#344034] shrink-0" />
                                   <span className="text-stone-950 font-bold">Express-Gastkauf mit Magic Link</span>
                                 </div>
                                 <p className="text-xs text-stone-700 leading-relaxed">
@@ -1135,25 +1130,25 @@ export default function PremiumShopDashboard() {
                                 </p>
 
                                 {/* Kaufanleitung in 3 einfachen Schritten */}
-                                <div className="pt-2 border-t border-amber-500/20 space-y-2 text-[11px] text-stone-800">
+                                <div className="pt-2 border-t border-[#5F6F5F]/20 space-y-2 text-[11px] text-stone-800">
                                   <span className="font-bold text-stone-950 block text-xs">Kaufanleitung in 3 Schritten:</span>
                                   <div className="flex items-start gap-2">
-                                    <span className="w-4 h-4 rounded-full bg-amber-200 text-stone-950 font-bold flex items-center justify-center text-[10px] shrink-0 mt-0.5">1</span>
+                                    <span className="w-4 h-4 rounded-full bg-[#D9E0D5] text-stone-950 font-bold flex items-center justify-center text-[10px] shrink-0 mt-0.5">1</span>
                                     <span className="text-stone-800 font-medium">Unten das Häkchen für den sofortigen Beginn setzen.</span>
                                   </div>
                                   <div className="flex items-start gap-2">
-                                    <span className="w-4 h-4 rounded-full bg-amber-200 text-stone-950 font-bold flex items-center justify-center text-[10px] shrink-0 mt-0.5">2</span>
+                                    <span className="w-4 h-4 rounded-full bg-[#D9E0D5] text-stone-950 font-bold flex items-center justify-center text-[10px] shrink-0 mt-0.5">2</span>
                                     <span className="text-stone-800 font-medium">Auf den gelben PayPal-Button (oder Karte / SEPA) tippen und sicher bezahlen.</span>
                                   </div>
                                   <div className="flex items-start gap-2">
-                                    <span className="w-4 h-4 rounded-full bg-amber-200 text-stone-950 font-bold flex items-center justify-center text-[10px] shrink-0 mt-0.5">3</span>
+                                    <span className="w-4 h-4 rounded-full bg-[#D9E0D5] text-stone-950 font-bold flex items-center justify-center text-[10px] shrink-0 mt-0.5">3</span>
                                     <span className="text-stone-800 font-medium">Fertig! Du kannst sofort im Web-Player hören. Dein privater Magic Link wird zusätzlich per E-Mail gesendet.</span>
                                   </div>
 
                                   {/* Direkt vor Ort integrierte Magic-Link Erklärung */}
-                                  <div className="mt-2 p-2.5 rounded-xl bg-amber-500/15 border border-amber-500/30 text-[11px] space-y-1">
+                                  <div className="mt-2 p-2.5 rounded-xl bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 text-[11px] space-y-1">
                                     <div className="flex items-center gap-1.5 font-bold text-stone-950">
-                                      <Sparkles size={12} className="text-amber-800 shrink-0" />
+                                      <Sparkles size={12} className="text-[#344034] shrink-0" />
                                       <span className="text-stone-950 font-bold">Wie funktioniert der Magic Link?</span>
                                     </div>
                                     <p className="text-stone-700 leading-relaxed font-normal">
@@ -1179,13 +1174,13 @@ export default function PremiumShopDashboard() {
 
                             {/* Für eingeloggte Nutzer: Kompakte Notiz "Express-Kauf mit Magic Link" direkt über der Zustimmung */}
                             {user && !isNativeApp && (
-                              <div className="p-3.5 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-xs text-left space-y-2 shadow-2xs">
+                              <div className="p-3.5 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 text-xs text-left space-y-2 shadow-2xs">
                                 <div className="flex items-center justify-between gap-1.5 font-bold text-stone-950">
                                   <div className="flex items-center gap-1.5">
-                                    <Key size={14} className="text-amber-800 shrink-0" />
+                                    <Key size={14} className="text-[#344034] shrink-0" />
                                     <span className="text-stone-950 font-bold">Express-Kauf mit Magic Link</span>
                                   </div>
-                                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-500/20 text-stone-950 border border-amber-600/30">
+                                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#5F6F5F]/20 text-stone-950 border border-[#4F614F]/30">
                                     Eingeloggt
                                   </span>
                                 </div>
@@ -1231,9 +1226,9 @@ export default function PremiumShopDashboard() {
               </div>
 
               {!hatZugriff && !user && istKostenlos && (
-                <div className="mt-6 md:mt-8 p-4 sm:p-5 rounded-2xl bg-emerald-500/10 border border-emerald-500/25">
-                  <div className="flex items-center gap-2 mb-2 font-bold text-emerald-950 dark:text-emerald-200 text-sm">
-                    <Sparkles size={16} className="text-emerald-700 dark:text-emerald-400 shrink-0" />
+                <div className="mt-6 md:mt-8 p-4 sm:p-5 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25">
+                  <div className="flex items-center gap-2 mb-2 font-bold text-[#1F2A1F] dark:text-[#D9E0D5] text-sm">
+                    <Sparkles size={16} className="text-[#3F4F3F] dark:text-[#8A9A8A] shrink-0" />
                     <span>Diese Anwendung ist 100 % kostenfrei nach Registrierung</span>
                   </div>
                   <p className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 mb-3 leading-relaxed">
@@ -1254,12 +1249,12 @@ export default function PremiumShopDashboard() {
                       <div className="space-y-2.5">
                         <div className="flex flex-wrap items-center justify-between gap-2 px-1">
                           <div className="flex items-center gap-2 text-xs font-bold text-[var(--text-main)]">
-                            <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse shrink-0" />
+                            <span className="w-2 h-2 rounded-full bg-[#4F614F] animate-pulse shrink-0" />
                             <span>Hörbuch Web-Player:</span>
                           </div>
                           <Link
                             to={`/hoerbuch/${produkt.id}`}
-                            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs transition shadow-2xs active:scale-95 cursor-pointer"
+                            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#3F4F3F] hover:bg-[#344034] text-white font-bold text-xs transition shadow-2xs active:scale-95 cursor-pointer"
                           >
                             <Sparkles size={13} />
                             <span>Hörbuch-Player mit Kapiteln öffnen ({produkt.dauer ? `${formatDuration(produkt.dauer)}` : 'Vollversion'}) →</span>
@@ -1273,12 +1268,12 @@ export default function PremiumShopDashboard() {
                       <div className="space-y-2.5">
                         <div className="flex flex-wrap items-center justify-between gap-2 px-1">
                           <div className="flex items-center gap-2 text-xs font-bold text-[var(--text-main)]">
-                            <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse shrink-0" />
+                            <span className="w-2 h-2 rounded-full bg-[#4F614F] animate-pulse shrink-0" />
                             <span>Web-Player bereit:</span>
                           </div>
                           <Link
                             to={`/audio/${produkt.id}`}
-                            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs transition shadow-2xs active:scale-95 cursor-pointer"
+                            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#3F4F3F] hover:bg-[#344034] text-white font-bold text-xs transition shadow-2xs active:scale-95 cursor-pointer"
                             title="Eigene Hörseite mit 4-Schritte-Anleitung öffnen"
                           >
                             <Headphones size={13} />
@@ -1320,9 +1315,9 @@ export default function PremiumShopDashboard() {
                   {!user && (
                     <Link
                       to={`/registrieren?redirectTo=${encodeURIComponent(location.pathname + `#product-${produkt.id}`)}`}
-                      className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-900 border border-emerald-300 font-bold transition shadow-2xs active:scale-95 cursor-pointer text-center"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EBEFE8] hover:bg-[#D9E0D5] text-[#2A3429] border border-[#C9D1C6] font-bold transition shadow-2xs active:scale-95 cursor-pointer text-center"
                     >
-                      <Sparkles size={14} className="text-emerald-800 shrink-0" />
+                      <Sparkles size={14} className="text-[#344034] shrink-0" />
                       <span>Lieber erst kostenlos testen? 1-Klick Hörer-Konto (0&nbsp;€) anlegen →</span>
                     </Link>
                   )}
@@ -1568,7 +1563,7 @@ function GooglePlayCheckoutButton({ produkt, user, setShowUnlockBanner, onSucces
         <div className="w-full mb-3">
           <div className={`w-full text-xs rounded-xl p-3 font-medium text-center border leading-relaxed ${
             errorInfo.isInfo 
-              ? 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/70 dark:text-emerald-300 dark:border-emerald-800' 
+              ? 'bg-[#F4F6F2] text-[#344034] border-[#D9E0D5] dark:bg-[#1F2A1F]/70 dark:text-[#C9D1C6] dark:border-[#344034]' 
               : 'bg-amber-50 text-amber-900 border-amber-200 dark:bg-amber-950/70 dark:text-amber-200 dark:border-amber-900'
           }`}>
             {errorInfo.text}
@@ -1589,14 +1584,14 @@ function GooglePlayCheckoutButton({ produkt, user, setShowUnlockBanner, onSucces
       <button
         onClick={handlePurchase}
         disabled={!storeReady || isProcessing || !acceptedTerms}
-        className="w-full py-4 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold rounded-2xl transition-all shadow-sm active:scale-[0.99] flex items-center justify-center gap-2 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
+        className="w-full py-4 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold rounded-2xl transition-all shadow-sm active:scale-[0.99] flex items-center justify-center gap-2 text-sm disabled:opacity-50 disabled:cursor-not-allowed"
       >
         {isProcessing ? <Loader2 size={18} className="animate-spin" /> : <CreditCard size={18} />}
         <span>{storeReady ? <>Über {storeName} kaufen (<span className="whitespace-nowrap">{produkt.preis}&nbsp;€</span>)</> : `Verbinde ${storeName}...`}</span>
       </button>
 
       <div className="text-center mt-3 text-[11px] text-[var(--text-muted)] leading-relaxed">
-        <span className="font-semibold text-emerald-800 dark:text-emerald-400">📱 Sofort-Freischaltung auf diesem Gerät:</span>
+        <span className="font-semibold text-[#344034] dark:text-[#8A9A8A]">Sofort-Freischaltung auf diesem Gerät:</span>
         <span className="block mt-0.5 text-[10px]">
           Du kannst diesen Titel direkt ohne Registrierung über {storeName} kaufen und dauerhaft in dieser App anhören. Möchtest du deine Inhalte später auch im Browser auf dem PC nutzen, kannst du dich jederzeit nachträglich kostenlos mit 1 Klick anmelden.
         </span>
@@ -1615,7 +1610,7 @@ function GooglePlayCheckoutButton({ produkt, user, setShowUnlockBanner, onSucces
       </button>
 
       {restoreFeedback && (
-        <div className="mt-2 w-full text-[11px] text-center text-emerald-800 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-950/50 p-2.5 rounded-xl border border-emerald-200 dark:border-emerald-800 animate-fadeIn">
+        <div className="mt-2 w-full text-[11px] text-center text-[#344034] dark:text-[#C9D1C6] bg-[#F4F6F2] dark:bg-[#1F2A1F]/50 p-2.5 rounded-xl border border-[#D9E0D5] dark:border-[#344034] animate-fadeIn">
           {restoreFeedback}
         </div>
       )}

@@ -619,7 +619,7 @@ export default function AudiobookPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans py-6 px-4 sm:py-10 selection:bg-[var(--accent)] selection:text-white">
+    <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans py-6 px-4 sm:py-10 selection:bg-[var(--accent)] selection:text-[var(--on-accent)]">
       <SEO
         title={isSternenlichter ? `${title} | Kinderhörbuch kostenlos | Flow der Stille` : `${title} | Flow der Stille`}
         description={seoDescription}
@@ -658,9 +658,9 @@ export default function AudiobookPage() {
 
         {/* Erfolgsmeldung nach Kaufabschluss */}
         {showPurchaseCelebration && (
-          <div className="p-4 sm:p-5 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-900 dark:text-emerald-200 flex items-center justify-between gap-3 shadow-md">
+          <div className="p-4 sm:p-5 rounded-2xl bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 text-[#2A3429] dark:text-[#D9E0D5] flex items-center justify-between gap-3 shadow-md">
             <div className="flex items-center gap-3">
-              <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
+              <CheckCircle2 className="w-5 h-5 text-[#4F614F] shrink-0" />
               <div>
                 <span className="font-bold text-xs sm:text-sm block">Herzlichen Glückwunsch zum Kauf!</span>
                 <span className="text-[11px] sm:text-xs opacity-90 block">Dein Hörbuch wurde erfolgreich freigeschaltet. Der Player und alle Kapitel stehen dir ab sofort bereit.</span>
@@ -669,7 +669,7 @@ export default function AudiobookPage() {
             <button
               type="button"
               onClick={() => setShowPurchaseCelebration(false)}
-              className="text-emerald-700 hover:text-emerald-900 p-1.5 rounded-lg hover:bg-emerald-500/10 cursor-pointer transition-colors shrink-0"
+              className="text-[#3F4F3F] hover:text-[#2A3429] p-1.5 rounded-lg hover:bg-[#5F6F5F]/10 cursor-pointer transition-colors shrink-0"
               title="Meldung schließen"
             >
               <X size={16} />
@@ -717,12 +717,12 @@ export default function AudiobookPage() {
               </span>
 
               {isOwned ? (
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#8A9A8A] text-xs font-semibold">
                   <CheckCircle2 size={13} />
                   <span>{isFreeAudiobook ? 'Kostenlos für alle' : 'In deiner Bibliothek freigeschaltet'}</span>
                 </span>
               ) : (
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 text-xs font-semibold">
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#5F6F5F]/15 text-[#3F4F3F] dark:text-[#C9D1C6] text-xs font-semibold">
                   <Lock size={12} />
                   <span>Einmalig {priceDisplay} • Kein Abo</span>
                 </span>
@@ -765,7 +765,7 @@ export default function AudiobookPage() {
                       setInitialChapterTime(disclaimerDone && savedProgressTime ? savedProgressTime : 0);
                       setIsPlayerOpen(true);
                     }}
-                    className="flex-1 py-3.5 px-6 rounded-2xl font-semibold transition-all shadow-md active:scale-95 flex flex-col items-center justify-center text-center min-h-[64px] bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white cursor-pointer hover:shadow-lg"
+                    className="flex-1 py-3.5 px-6 rounded-2xl font-semibold transition-all shadow-md active:scale-95 flex flex-col items-center justify-center text-center min-h-[64px] bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] cursor-pointer hover:shadow-lg"
                   >
                     <div className="flex items-center gap-2 text-sm font-bold">
                       <Play size={16} className="fill-white" />
@@ -799,7 +799,7 @@ export default function AudiobookPage() {
                 <>
                   <Link
                       to={`/premium#product-${productData?.id || productId}`}
-                      className="flex-1 py-3.5 px-6 rounded-2xl font-semibold transition-all shadow-md active:scale-95 flex flex-col items-center justify-center text-center min-h-[64px] bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white cursor-pointer hover:shadow-lg"
+                      className="flex-1 py-3.5 px-6 rounded-2xl font-semibold transition-all shadow-md active:scale-95 flex flex-col items-center justify-center text-center min-h-[64px] bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] cursor-pointer hover:shadow-lg"
                     >
                       <div className="flex items-center gap-2 text-sm font-bold">
                         <Gift size={16} />
@@ -837,7 +837,7 @@ export default function AudiobookPage() {
             <div className="flex items-center gap-3">
               <button
                 onClick={togglePlaySnippet}
-                className="w-10 h-10 rounded-xl bg-[var(--accent)] text-white flex items-center justify-center shrink-0 cursor-pointer"
+                className="w-10 h-10 rounded-xl bg-[var(--accent)] text-[var(--on-accent)] flex items-center justify-center shrink-0 cursor-pointer"
               >
                 <Pause size={18} />
               </button>
@@ -871,7 +871,7 @@ export default function AudiobookPage() {
             </div>
             <Link
               to="/rauhnaechte-vorschau"
-              className="px-3.5 py-1.5 rounded-xl bg-[var(--accent)] text-white font-semibold whitespace-nowrap hover:bg-[var(--accent-hover)] transition-colors shrink-0"
+              className="px-3.5 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--on-accent)] font-semibold whitespace-nowrap hover:bg-[var(--accent-hover)] transition-colors shrink-0"
             >
               Zur Themenseite & News →
             </Link>
@@ -899,14 +899,14 @@ export default function AudiobookPage() {
           {/* Hinweis wenn Disclaimer noch nicht angehört wurde – Hoher Kontrast für optimale Lesbarkeit */}
           {isOwned && !disclaimerDone && (
             <div className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border-2 border-amber-300 dark:border-amber-700/60 shadow-xs flex items-start gap-3.5">
-              <div className="w-8 h-8 rounded-xl bg-amber-200/80 dark:bg-amber-900/60 flex items-center justify-center shrink-0 text-amber-950 dark:text-amber-200 mt-0.5 shadow-xs">
+              <div className="w-8 h-8 rounded-xl bg-[#D9E0D5]/80 dark:bg-[#2A3429]/60 flex items-center justify-center shrink-0 text-[#1F2A1F] dark:text-[#D9E0D5] mt-0.5 shadow-xs">
                 <Lock size={16} />
               </div>
               <div className="space-y-1">
-                <span className="font-bold text-stone-950 dark:text-amber-50 block text-xs sm:text-sm">
+                <span className="font-bold text-stone-950 dark:text-[#F4F6F2] block text-xs sm:text-sm">
                   Einmaliger rechtlicher Hinweis erforderlich (00:00 bis {'0' + disclaimerShort} Min.)
                 </span>
-                <span className="text-xs text-stone-800 dark:text-amber-200/95 font-medium block leading-relaxed">
+                <span className="text-xs text-stone-800 dark:text-[#D9E0D5]/95 font-medium block leading-relaxed">
                   Bitte lausche zu Beginn der Einleitung einmalig bis zum Ende ({disclaimerShort} Min.). Erst danach werden alle weiteren Kapitel zur Direktauswahl freigeschaltet.
                 </span>
               </div>
@@ -939,8 +939,8 @@ export default function AudiobookPage() {
                     isAvailable
                       ? 'bg-[var(--bg-alt)] border-[var(--border)] hover:border-[var(--accent)] hover:shadow-xs'
                       : isLockedByDisclaimer
-                      ? 'bg-[var(--bg-alt)]/60 border-[var(--border)] opacity-85 hover:border-amber-400/60'
-                      : 'bg-[var(--bg-alt)]/60 border-[var(--border)] hover:border-amber-400/50'
+                      ? 'bg-[var(--bg-alt)]/60 border-[var(--border)] opacity-85 hover:border-[#8A9A8A]/60'
+                      : 'bg-[var(--bg-alt)]/60 border-[var(--border)] hover:border-[#8A9A8A]/50'
                   }`}
                 >
                   {/* Titel und Untertitel sauber untereinander */}
@@ -972,7 +972,7 @@ export default function AudiobookPage() {
                     <div className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 transition-colors ${
                       isAvailable
                         ? 'bg-[var(--bg-card)] border border-[var(--border)] text-[var(--accent)]'
-                        : 'bg-amber-100/90 dark:bg-amber-900/40 border border-amber-300 dark:border-amber-700/60 text-amber-950 dark:text-amber-200'
+                        : 'bg-[#EBEFE8]/90 dark:bg-[#2A3429]/40 border border-[#C9D1C6] dark:border-[#3F4F3F]/60 text-[#1F2A1F] dark:text-[#D9E0D5]'
                     }`}>
                       {isAvailable ? <Play size={14} className="fill-current ml-0.5" /> : <Lock size={14} />}
                     </div>
@@ -1000,12 +1000,12 @@ export default function AudiobookPage() {
       {showDisclaimerRequiredModal && (
         <div className="fixed inset-0 z-[200] flex items-center justify-center p-4 bg-black/70 backdrop-blur-xs">
           <div className="bg-[var(--bg-card)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 max-w-md w-full shadow-2xl text-center space-y-5">
-            <div className="w-14 h-14 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 mx-auto flex items-center justify-center">
+            <div className="w-14 h-14 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#8A9A8A] mx-auto flex items-center justify-center">
               <Lock size={28} />
             </div>
 
             <div className="space-y-2">
-              <span className="text-[11px] font-mono uppercase font-bold text-amber-600 dark:text-amber-400">
+              <span className="text-[11px] font-mono uppercase font-bold text-[#4F614F] dark:text-[#8A9A8A]">
                 {selectedLockedChapter?.number || 'Kapitel gesperrt'}
               </span>
               <h3 className="font-serif font-bold text-xl text-[var(--text-main)]">
@@ -1024,7 +1024,7 @@ export default function AudiobookPage() {
                   setInitialChapterTime(0);
                   setIsPlayerOpen(true);
                 }}
-                className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Play size={15} className="fill-white" />
                 <span>Jetzt Einleitung starten (00:00)</span>
@@ -1065,7 +1065,7 @@ export default function AudiobookPage() {
             <div className="pt-2 flex flex-col gap-2.5">
               <Link
                 to={`/premium#product-${productData?.id || productId}`}
-                className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Gift size={15} />
                 <span>Jetzt für {priceDisplay} freischalten</span>

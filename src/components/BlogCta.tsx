@@ -18,7 +18,7 @@ export function BlogCta({ slug }: { slug: string }) {
       <Link
         to="/premium"
         onClick={() => trackCtaClick(`blog_post_${slug}`)}
-        className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-medium transition-colors shadow-sm"
+        className="inline-flex items-center justify-center px-8 py-4 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-medium transition-colors shadow-sm"
       >
         Jetzt Herzkompass entdecken →
       </Link>

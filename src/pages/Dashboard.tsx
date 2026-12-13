@@ -195,9 +195,9 @@ export default function Dashboard() {
       <div className="space-y-8 w-full max-w-4xl lg:max-w-5xl mx-auto">
         {/* Admin-Steuerungsleiste */}
         {isAdmin && (
-          <div className="bg-emerald-950/80 border border-emerald-500/40 rounded-2xl p-3.5 text-emerald-100 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md backdrop-blur-md">
+          <div className="bg-[#1F2A1F]/80 border border-[#5F6F5F]/40 rounded-2xl p-3.5 text-[#EBEFE8] flex flex-col sm:flex-row items-center justify-between gap-3 shadow-md backdrop-blur-md">
             <div className="flex items-center gap-2.5 text-sm font-medium">
-              <Eye size={17} className="text-emerald-300 shrink-0" />
+              <Eye size={17} className="text-[#C9D1C6] shrink-0" />
               <span><strong>Admin-Modus:</strong> Du bist in deinem persönlichen Dashboard</span>
             </div>
             <Link 
@@ -228,8 +228,8 @@ export default function Dashboard() {
             <div className="flex-1">
               <div className="flex items-center justify-between gap-3 mb-2.5">
                 <div className="flex items-center gap-2">
-                  <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-500/10 text-amber-600 dark:text-amber-400 text-xs font-bold uppercase tracking-wider">
-                    <Sparkles size={13} className="text-amber-500" />
+                  <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#8A9A8A] text-xs font-bold uppercase tracking-wider">
+                    <Sparkles size={13} className="text-[#4F614F]" />
                     Dein Start in den Tag
                   </span>
                   <span className="text-xs text-[var(--color-text-muted)] hidden sm:inline">• Tägliche Weisheit</span>
@@ -261,11 +261,11 @@ export default function Dashboard() {
                 disabled={isCompleted || loading}
                 className={`flex items-center gap-2 px-5 py-3 rounded-2xl text-sm font-semibold transition-all ${
                   isCompleted 
-                    ? 'bg-emerald-500/15 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 cursor-default shadow-sm' 
+                    ? 'bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 text-[#4F614F] dark:text-[#8A9A8A] cursor-default shadow-sm' 
                     : 'bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white shadow-sm active:scale-95 cursor-pointer'
                 }`}
               >
-                {isCompleted ? <CheckCircle size={16} className="text-emerald-600 dark:text-emerald-400" /> : <Circle size={16} />}
+                {isCompleted ? <CheckCircle size={16} className="text-[#4F614F] dark:text-[#8A9A8A]" /> : <Circle size={16} />}
                 <span>
                   {isCompleted 
                     ? 'Inmitten der Stille reflektiert' 
@@ -285,21 +285,21 @@ export default function Dashboard() {
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <Link to="/morgenritual" className="p-4 bg-[var(--color-bg-alt)] rounded-2xl border border-[var(--color-border-main)] flex flex-col items-center justify-center text-center gap-2.5 transition-all hover:border-[var(--color-accent-primary)] hover:shadow-sm group">
-                <div className="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-110 transition-transform">
+                <div className="w-10 h-10 rounded-xl bg-[#5F6F5F] text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-110 transition-transform">
                   <Sun size={20} />
                 </div>
                 <span className="text-sm font-medium text-[var(--color-text-main)] group-hover:text-[var(--color-accent-primary)] transition-colors">Für ein kurzes Morgenritual</span>
               </Link>
               
               <Link to="/exercises" className="p-4 bg-[var(--color-bg-alt)] rounded-2xl border border-[var(--color-border-main)] flex flex-col items-center justify-center text-center gap-2.5 transition-all hover:border-[var(--color-accent-primary)] hover:shadow-sm group">
-                <div className="w-10 h-10 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-110 transition-transform">
+                <div className="w-10 h-10 rounded-xl bg-[#3F4F3F] text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-110 transition-transform">
                   <Coffee size={20} />
                 </div>
                 <span className="text-sm font-medium text-[var(--color-text-main)] group-hover:text-[var(--color-accent-primary)] transition-colors">In deiner Mittagspause</span>
               </Link>
 
               <Link to="/evening" className="p-4 bg-[var(--color-bg-alt)] rounded-2xl border border-[var(--color-border-main)] flex flex-col items-center justify-center text-center gap-2.5 transition-all hover:border-[var(--color-accent-primary)] hover:shadow-sm group">
-                <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-110 transition-transform">
+                <div className="w-10 h-10 rounded-xl bg-[#4F614F] text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-110 transition-transform">
                   <Moon size={20} />
                 </div>
                 <span className="text-sm font-medium text-[var(--color-text-main)] group-hover:text-[var(--color-accent-primary)] transition-colors">Abends zum Abschalten</span>
@@ -430,25 +430,25 @@ export default function Dashboard() {
           <QuickActionCard 
             title={t('home.card.morning.title')} 
             description={t('home.card.morning.desc')}
-            icon={<Sun className="text-amber-500" />}
+            icon={<Sun className="text-[#4F614F]" />}
             to="/morgenritual"
           />
           <QuickActionCard 
             title={t('home.card.breathing.title')} 
             description={t('home.card.breathing.desc')}
-            icon={<Wind className="text-blue-400" />}
+            icon={<Wind className="text-[#5F6F5F]" />}
             to="/exercises"
           />
           <QuickActionCard 
             title={t('home.card.meal.title')} 
             description={t('home.card.meal.desc')}
-            icon={<Coffee className="text-emerald-600" />}
+            icon={<Coffee className="text-[#4F614F]" />}
             to="/recipes"
           />
           <QuickActionCard 
             title={t('home.card.evening.title')} 
             description={t('home.card.evening.desc')}
-            icon={<Moon className="text-indigo-400" />}
+            icon={<Moon className="text-[#5F6F5F]" />}
             to="/evening"
           />
         </div>
@@ -477,7 +477,7 @@ export default function Dashboard() {
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-bg-card)] text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--color-accent-primary)]"
               title="Folge uns auf WhatsApp"
             >
-              <MessageCircle size={15} className="text-emerald-500" />
+              <MessageCircle size={15} className="text-[#4F614F]" />
               <span>WhatsApp</span>
             </a>
 
@@ -488,7 +488,7 @@ export default function Dashboard() {
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-bg-card)] text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--color-accent-primary)]"
               title="Folge uns auf Instagram"
             >
-              <svg viewBox="0 0 24 24" className="w-4 h-4 text-pink-500" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#4F614F]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
@@ -503,7 +503,7 @@ export default function Dashboard() {
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-bg-card)] text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--color-accent-primary)]"
               title="Folge uns auf Facebook"
             >
-              <svg viewBox="0 0 24 24" className="w-4 h-4 text-blue-600" fill="currentColor">
+              <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#4F614F]" fill="currentColor">
                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
               </svg>
               <span>Facebook</span>

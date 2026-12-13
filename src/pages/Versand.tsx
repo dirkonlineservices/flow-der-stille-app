@@ -56,7 +56,7 @@ export default function Versand() {
       {/* 3 Kernpunkte auf einen Blick */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] shadow-sm flex flex-col gap-3">
-          <div className="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#8A9A8A] flex items-center justify-center">
             <Zap size={22} />
           </div>
           <div>
@@ -68,7 +68,7 @@ export default function Versand() {
         </div>
 
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] shadow-sm flex flex-col gap-3">
-          <div className="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#8A9A8A] flex items-center justify-center">
             <Globe size={22} />
           </div>
           <div>
@@ -80,7 +80,7 @@ export default function Versand() {
         </div>
 
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] shadow-sm flex flex-col gap-3">
-          <div className="w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#8A9A8A] flex items-center justify-center">
             <Download size={22} />
           </div>
           <div>

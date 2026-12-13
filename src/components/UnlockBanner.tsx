@@ -21,19 +21,19 @@ export default function UnlockBanner() {
   }, []);
 
   return (
-    <div className="bg-emerald-50 border border-emerald-100 rounded-2xl p-5 mb-8 shadow-sm">
+    <div className="bg-[#F4F6F2] border border-[#EBEFE8] rounded-2xl p-5 mb-8 shadow-sm">
       <div className="flex items-center gap-4">
-        <div className="bg-emerald-100 p-2 rounded-full">
-          <CheckCircle2 className="text-emerald-600 h-6 w-6" />
+        <div className="bg-[#EBEFE8] p-2 rounded-full">
+          <CheckCircle2 className="text-[#4F614F] h-6 w-6" />
         </div>
         <div className="flex-1">
-          <p className="text-sm font-bold text-emerald-900">Vielen Dank für deine Unterstützung!</p>
-          <p className="text-xs text-emerald-700">Dein Kurs wurde erfolgreich freigeschaltet.</p>
+          <p className="text-sm font-bold text-[#2A3429]">Vielen Dank für deine Unterstützung!</p>
+          <p className="text-xs text-[#3F4F3F]">Dein Kurs wurde erfolgreich freigeschaltet.</p>
         </div>
       </div>
-      <div className="h-2 w-full bg-emerald-100 rounded-full mt-4 overflow-hidden">
+      <div className="h-2 w-full bg-[#EBEFE8] rounded-full mt-4 overflow-hidden">
         <motion.div 
-            className="h-full bg-emerald-500"
+            className="h-full bg-[#5F6F5F]"
             initial={{ width: 0 }}
             animate={{ width: `${progress}%` }}
             transition={{ duration: 0.5 }}

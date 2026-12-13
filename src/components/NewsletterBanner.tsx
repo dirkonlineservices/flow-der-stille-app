@@ -155,12 +155,12 @@ export default function NewsletterBanner({ variant }: NewsletterBannerProps) {
     return (
       <div className="bg-[var(--bg-card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <span className="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+          <span className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0">
             <CheckCircle2 size={20} />
           </span>
           <div className="text-left">
             <p className="text-sm sm:text-base font-semibold text-[var(--text-main)]">
-              Du bist für unseren Newsletter angemeldet 🌿
+              Du bist für unseren Newsletter angemeldet
             </p>
             <p className="text-xs sm:text-sm text-[var(--text-muted)] mt-0.5">
               Sanfte Impulse für mehr Stille landen direkt in deiner Inbox.
@@ -218,7 +218,7 @@ export default function NewsletterBanner({ variant }: NewsletterBannerProps) {
           <button
             type="submit"
             disabled={loading}
-            className="w-full sm:w-auto h-11 px-5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-semibold rounded-xl transition-all flex items-center justify-center gap-2 shadow-xs hover:shadow active:scale-95 disabled:opacity-60 cursor-pointer shrink-0"
+            className="w-full sm:w-auto h-11 px-5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold rounded-xl transition-all flex items-center justify-center gap-2 shadow-xs hover:shadow active:scale-95 disabled:opacity-60 cursor-pointer shrink-0"
           >
             {loading ? (
               <>

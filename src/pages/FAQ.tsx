@@ -229,7 +229,7 @@ export default function FAQ() {
 
       {/* Hilfe & Kontakt Banner */}
       <div className="p-6 md:p-8 rounded-3xl bg-[var(--color-bg-card)] border border-[var(--color-border-main)] text-center space-y-4 mt-12 shadow-sm">
-        <div className="w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-600 flex items-center justify-center mx-auto">
+        <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] flex items-center justify-center mx-auto">
           <MessageCircle size={20} />
         </div>
         <h3 className="text-xl font-serif text-[var(--color-text-main)] font-medium">

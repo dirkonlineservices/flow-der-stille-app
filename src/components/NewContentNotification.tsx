@@ -119,12 +119,12 @@ export function NewContentNotification() {
         className="fixed bottom-20 left-4 right-4 sm:left-auto sm:right-6 z-[90] sm:w-96 bg-white/98 border border-stone-300 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.35)] ring-1 ring-black/10 p-4.5 sm:p-5 backdrop-blur-xl text-stone-900 overflow-hidden"
       >
         {/* Dekorative Hintergrundwelle */}
-        <div className="absolute -top-12 -right-12 w-24 h-24 bg-emerald-500/10 rounded-full blur-xl pointer-events-none" />
+        <div className="absolute -top-12 -right-12 w-24 h-24 bg-[#5F6F5F]/10 rounded-full blur-xl pointer-events-none" />
 
         {/* Header-Zeile mit Kategorie-Badge und Schließen-Button */}
         <div className="flex items-center justify-between gap-2 mb-2">
           <span className="px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-md bg-[#344034] text-white flex items-center gap-1 shadow-xs">
-            <Sparkles size={11} /> ✨ Frisch erschienen
+            <Sparkles size={11} /> Frisch erschienen
           </span>
 
           <button
@@ -159,7 +159,7 @@ export function NewContentNotification() {
 
           <button
             onClick={handleGoToProduct}
-            className="px-3.5 py-1.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold shadow-xs transition-all flex items-center gap-1.5 cursor-pointer active:scale-95"
+            className="px-3.5 py-1.5 rounded-xl bg-[#344034] hover:bg-[#2A3429] text-white text-xs font-bold shadow-xs transition-all flex items-center gap-1.5 cursor-pointer active:scale-95"
           >
             <span>Jetzt entdecken</span>
             <ArrowRight size={13} />

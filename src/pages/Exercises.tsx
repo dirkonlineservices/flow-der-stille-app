@@ -77,10 +77,10 @@ function ExerciseCard({ id, title, category, duration, description, image, isAud
             onClick={(e) => {
               e.stopPropagation();
             }}
-            title="Cover-Illustration: KI-Design | Audios: Digitale Sprachsynthese & Musik (Klick für Transparenzhinweis)"
+            title="Bildgestaltung: Digitalart, mit KI erstellt | Audios: digitale Sprachsynthese und Musik (Klick für den KI-Transparenzhinweis)"
             className="absolute bottom-3 left-3 z-10 text-[10px] font-bold tracking-wide text-white/95 bg-black/65 backdrop-blur-md px-2.5 py-1 rounded-md border border-white/20 shadow-md hover:bg-black/85 hover:scale-105 transition-all flex items-center gap-1 cursor-pointer"
           >
-            ✨ KI-Design
+            Digitalart
           </a>
           <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 z-0" />
         </div>
@@ -93,7 +93,7 @@ function ExerciseCard({ id, title, category, duration, description, image, isAud
               </span>
               <div className="flex items-center gap-3">
                 {isAudioExercise && (
-                  <span className="text-xs px-2.5 py-1 bg-amber-500/10 text-amber-700 dark:text-amber-400 rounded-md font-medium border border-amber-500/20 flex items-center gap-1">
+                  <span className="text-xs px-2.5 py-1 bg-[#5F6F5F]/10 text-[#3F4F3F] dark:text-[#8A9A8A] rounded-md font-medium border border-[#5F6F5F]/20 flex items-center gap-1">
                     <Lock size={12} /> Kostenlose Registrierung für Audio
                   </span>
                 )}

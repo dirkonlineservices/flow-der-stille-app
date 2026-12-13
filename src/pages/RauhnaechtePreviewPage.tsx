@@ -335,7 +335,7 @@ export default function RauhnaechtePreviewPage() {
       <div className="relative overflow-hidden border-b border-[var(--border)] bg-gradient-to-b from-[var(--bg-alt)]/60 via-[var(--bg-main)] to-[var(--bg-main)] pt-8 pb-14 sm:pt-12 sm:pb-20">
         
         {/* Dekorative Hintergrund-Lichter (Nordlicht / Wintersonnenwende-Atmosphäre) */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-72 bg-gradient-to-r from-emerald-500/10 via-amber-500/15 to-indigo-500/10 blur-3xl pointer-events-none rounded-full opacity-60 dark:opacity-40" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-72 bg-gradient-to-r from-[#5F6F5F]/10 via-[#5F6F5F]/15 to-[#5F6F5F]/10 blur-3xl pointer-events-none rounded-full opacity-60 dark:opacity-40" />
 
         <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
           
@@ -351,23 +351,23 @@ export default function RauhnaechtePreviewPage() {
 
           {/* Admin Banner (NUR für Admins sichtbar) */}
           {isAdmin && (
-            <div className="mb-6 p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-900 dark:text-amber-200 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
+            <div className="mb-6 p-4 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/30 text-[#2A3429] dark:text-[#D9E0D5] flex flex-col sm:flex-row items-center justify-between gap-3 shadow-sm">
               <div className="flex items-center gap-3 text-left">
-                <div className="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-xs">
+                <div className="w-9 h-9 rounded-xl bg-[#5F6F5F] text-white flex items-center justify-center shrink-0 shadow-xs">
                   <ShieldCheck size={20} />
                 </div>
                 <div>
-                  <div className="font-bold text-xs uppercase tracking-wider text-amber-600 dark:text-amber-400">
+                  <div className="font-bold text-xs uppercase tracking-wider text-[#4F614F] dark:text-[#8A9A8A]">
                     Administrator-Zugang aktiv
                   </div>
-                  <div className="text-xs text-amber-800/90 dark:text-amber-200/90">
+                  <div className="text-xs text-[#344034]/90 dark:text-[#D9E0D5]/90">
                     Du hast vollen Zugriff auf das komplette Hörbuch (2 Std. 59 Min.) mit allen 16 Kapitel-Sprungmarken.
                   </div>
                 </div>
               </div>
               <button
                 onClick={() => navigate('/hoerbuch/rauhnaechte')}
-                className="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white text-xs font-semibold transition-all shadow-sm flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
+                className="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-[#4F614F] hover:bg-[#5F6F5F] text-white text-xs font-semibold transition-all shadow-sm flex items-center justify-center gap-1.5 cursor-pointer shrink-0"
               >
                 <span>Vollen Player öffnen</span>
                 <ArrowRight size={14} />
@@ -434,7 +434,7 @@ export default function RauhnaechtePreviewPage() {
                 {isOwned ? (
                   <Link
                     to="/hoerbuch/rauhnaechte"
-                    className="px-6 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                    className="px-6 py-4 rounded-2xl bg-[#4F614F] hover:bg-[#5F6F5F] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Play size={18} className="fill-white" />
                     <span>Jetzt anhören</span>
@@ -442,7 +442,7 @@ export default function RauhnaechtePreviewPage() {
                 ) : (
                   <Link
                     to="/premium#product-rauhnaechte"
-                    className="px-6 py-4 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                    className="px-6 py-4 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Gift size={18} />
                     <span>Jetzt vorab kaufen (9,99\u00A0€)</span>
@@ -451,7 +451,7 @@ export default function RauhnaechtePreviewPage() {
               </div>
 
               <p className="text-xs text-[var(--text-muted)] italic pt-1">
-                💡 Du darfst selbst entscheiden, wann es für dich stimmig ist: Du kannst das Hörbuch schon jetzt erwerben und vorab hineinhören oder traditionell zur Wintersonnenwende starten.
+                Du darfst selbst entscheiden, wann es für dich stimmig ist: Du kannst das Hörbuch schon jetzt erwerben und vorab hineinhören oder traditionell zur Wintersonnenwende starten.
               </p>
 
             </div>
@@ -514,7 +514,7 @@ export default function RauhnaechtePreviewPage() {
           <div className="flex items-center gap-4">
             <button
               onClick={togglePlay}
-              className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white flex items-center justify-center shadow-lg transition-transform active:scale-95 shrink-0 cursor-pointer"
+              className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] flex items-center justify-center shadow-lg transition-transform active:scale-95 shrink-0 cursor-pointer"
               aria-label={isPlaying ? 'Pause' : 'Abspielen'}
             >
               {isPlaying ? <Pause size={24} className="fill-white" /> : <Play size={24} className="fill-white ml-0.5" />}
@@ -539,7 +539,7 @@ export default function RauhnaechtePreviewPage() {
 
           {currentTime >= PREVIEW_LIMIT && (
             <div className="mt-4 p-3 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] text-xs text-[var(--text-muted)] text-center">
-              ✨ Die Hörprobe ist beendet. Sichere dir das vollständige Hörbuch mit allen 13 Meditationen für 9,99&nbsp;€ oder trage dich unten für News & Impulse ein.
+              Die Hörprobe ist beendet. Sichere dir das vollständige Hörbuch mit allen 13 Meditationen für 9,99&nbsp;€ oder trage dich unten für News & Impulse ein.
             </div>
           )}
 
@@ -565,8 +565,8 @@ export default function RauhnaechtePreviewPage() {
             </p>
 
             {newsStatus === 'success' ? (
-              <div className="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-800 dark:text-emerald-300 flex items-start gap-3">
-                <CheckCircle2 size={20} className="shrink-0 mt-0.5 text-emerald-500" />
+              <div className="p-4 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/30 text-[#344034] dark:text-[#C9D1C6] flex items-start gap-3">
+                <CheckCircle2 size={20} className="shrink-0 mt-0.5 text-[#4F614F]" />
                 <div className="text-xs sm:text-sm space-y-1">
                   <div className="font-bold">Herzlichen Dank für deine Eintragung!</div>
                   <p className="opacity-90">
@@ -588,7 +588,7 @@ export default function RauhnaechtePreviewPage() {
                   <button
                     type="submit"
                     disabled={newsLoading}
-                    className="px-6 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-xs sm:text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                    className="px-6 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-xs sm:text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
                   >
                     {newsLoading ? (
                       <>
@@ -611,7 +611,7 @@ export default function RauhnaechtePreviewPage() {
                 )}
 
                 <p className="text-[11px] text-[var(--text-muted)]">
-                  🔒 Kein Spam. Du kannst dich jederzeit mit nur einem Klick wieder abmelden.
+                  Kein Spam. Du kannst dich jederzeit mit nur einem Klick wieder abmelden.
                 </p>
               </form>
             )}
@@ -703,7 +703,7 @@ export default function RauhnaechtePreviewPage() {
                     </div>
 
                     <div className="p-3 rounded-xl bg-[var(--bg-card)]/80 border border-[var(--border)]/60 text-[11px] text-[var(--text-muted)] flex items-center gap-2">
-                      <Leaf size={14} className="text-emerald-500 shrink-0" />
+                      <Leaf size={14} className="text-[#4F614F] shrink-0" />
                       <span><strong>Fokus:</strong> {station.focus}</span>
                     </div>
                   </div>

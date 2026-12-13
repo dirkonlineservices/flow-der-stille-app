@@ -24,25 +24,25 @@ export default function Learn() {
         <Section 
           title="Unser Nervensystem"
           subtitle="Wie alles zusammenhängt"
-          icon={<Brain className="text-violet-600 dark:text-violet-400" />}
+          icon={<Brain className="text-[#4F614F] dark:text-[#8A9A8A]" />}
           content="Das Nervensystem steuert alle Funktionen unseres Körpers und reagiert empfindlich auf Stress und Entspannung. Der Sympathikus bereitet uns als 'Gaspedal' auf Aktivität vor (Kampf/Flucht), während der Parasympathikus als 'Bremse' für Ruhe und Regeneration sorgt. Ein gesundes Nervensystem kann flexibel zwischen diesen Zuständen wechseln. Unsere Übungen helfen dir dabei, diese Regulation bewusst zu stärken."
-          color="bg-violet-500/15"
+          color="bg-[#5F6F5F]/15"
         />
 
         <Section 
           title={t('learn.sympathetic.title')}
           subtitle={t('learn.sympathetic.subtitle')}
-          icon={<Zap className="text-amber-600 dark:text-amber-400" />}
+          icon={<Zap className="text-[#4F614F] dark:text-[#8A9A8A]" />}
           content={t('learn.sympathetic.content')}
-          color="bg-amber-500/15"
+          color="bg-[#5F6F5F]/15"
         />
 
         <Section 
           title={t('learn.parasympathetic.title')}
           subtitle={t('learn.parasympathetic.subtitle')}
-          icon={<Shield className="text-emerald-600 dark:text-emerald-400" />}
+          icon={<Shield className="text-[#4F614F] dark:text-[#8A9A8A]" />}
           content={t('learn.parasympathetic.content')}
-          color="bg-emerald-500/15"
+          color="bg-[#5F6F5F]/15"
         />
       </div>
 

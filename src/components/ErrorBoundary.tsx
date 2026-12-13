@@ -32,7 +32,7 @@ export class ErrorBoundary extends Component<Props, State> {
       return (
         <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] flex items-center justify-center p-4 sm:p-6">
           <div className="max-w-md w-full bg-[var(--bg-card)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-xl text-center space-y-5">
-            <div className="w-14 h-14 rounded-2xl bg-amber-500/15 text-amber-600 mx-auto flex items-center justify-center">
+            <div className="w-14 h-14 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] mx-auto flex items-center justify-center">
               <AlertCircle size={28} />
             </div>
 
@@ -49,7 +49,7 @@ export class ErrorBoundary extends Component<Props, State> {
               <button
                 type="button"
                 onClick={() => window.location.reload()}
-                className="flex-1 py-3 px-4 rounded-2xl bg-[var(--accent)] hover:opacity-90 text-white font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                className="flex-1 py-3 px-4 rounded-2xl bg-[var(--accent)] hover:opacity-90 text-[var(--on-accent)] font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <RefreshCw size={14} />
                 <span>Seite neu laden</span>

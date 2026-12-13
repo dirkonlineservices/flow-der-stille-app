@@ -85,12 +85,12 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
 
   return (
     <div className="w-full flex flex-col gap-2.5 mt-1.5">
-      <label className={`flex items-start gap-2.5 p-3 rounded-xl cursor-pointer transition-colors border ${acceptedTerms ? 'bg-emerald-500/10 border-emerald-600' : 'bg-[var(--bg-alt)] border-[var(--border)] hover:bg-[var(--bg-main)]'}`}>
+      <label className={`flex items-start gap-2.5 p-3 rounded-xl cursor-pointer transition-colors border ${acceptedTerms ? 'bg-[#5F6F5F]/10 border-[#4F614F]' : 'bg-[var(--bg-alt)] border-[var(--border)] hover:bg-[var(--bg-main)]'}`}>
         <input
           type="checkbox"
           checked={acceptedTerms}
           onChange={(e) => setAcceptedTerms(e.target.checked)}
-          className="mt-0.5 w-4 h-4 accent-emerald-700 cursor-pointer shrink-0"
+          className="mt-0.5 w-4 h-4 accent-[#3F4F3F] cursor-pointer shrink-0"
         />
         <span className="flex-1 text-xs text-[var(--text-muted)] leading-relaxed">
           Ich stimme ausdrücklich zu, dass mit der Ausführung des Vertrags vor Ablauf der Widerrufsfrist begonnen wird. <strong className="text-[var(--text-main)] font-semibold">Mir ist bekannt, dass ich dadurch mein Widerrufsrecht verliere.</strong>
@@ -505,7 +505,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
               <div className="px-6 py-5 space-y-4">
 
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
-                  <div className="p-2 rounded-xl bg-emerald-500/10 text-emerald-600 shrink-0 mt-0.5">
+                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0 mt-0.5">
                     <Users size={18} />
                   </div>
                   <div>
@@ -517,7 +517,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
                 </div>
 
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
-                  <div className="p-2 rounded-xl bg-blue-500/10 text-blue-600 shrink-0 mt-0.5">
+                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0 mt-0.5">
                     <CreditCard size={18} />
                   </div>
                   <div>
@@ -529,7 +529,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
                 </div>
 
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
-                  <div className="p-2 rounded-xl bg-violet-500/10 text-violet-600 shrink-0 mt-0.5">
+                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0 mt-0.5">
                     <Building2 size={18} />
                   </div>
                   <div>
@@ -546,7 +546,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
               <div className="px-6 pb-6">
                 <button
                   onClick={() => setShowHelpModal(false)}
-                  className="w-full py-3 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer shadow-sm"
+                  className="w-full py-3 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer shadow-sm"
                 >
                   Verstanden
                 </button>

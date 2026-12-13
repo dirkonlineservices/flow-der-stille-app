@@ -21,28 +21,28 @@ export const ADVENT_PILLARS = [
     title: 'MEDITATIONEN',
     category: 'meditation' as AdventCategory,
     emoji: '🧘',
-    description: 'Je ca. 10 Min. an den Sonntagen & Heiligabend zur tiefen Entlastung.'
+    description: 'Je etwa 10 Minuten an den Sonntagen und an Heiligabend.'
   },
   {
     count: '3 ×',
     title: 'GEWINNSPIELE',
     category: 'gewinnspiel' as AdventCategory,
     emoji: '🎁',
-    description: 'Rauhnacht-Hörbuch Verlosungen zu Nikolaus, Halbzeit & Sonnenwende.'
+    description: 'Rauhnacht-Hörbuch Verlosungen zu Nikolaus, Halbzeit und Sonnenwende.'
   },
   {
     count: '8 ×',
     title: 'ALTES WISSEN',
     category: 'altes_wissen' as AdventCategory,
     emoji: '📜',
-    description: 'Mythen, Wintersonnenwende, Julzeit & die Zyklen der Natur.'
+    description: 'Mythen, Wintersonnenwende, Julzeit und die Zyklen der Natur.'
   },
   {
     count: '8 ×',
     title: 'ACHTSAMKEIT',
     category: 'achtsamkeit' as AdventCategory,
     emoji: '🌿',
-    description: 'Praktische Mini-Rituale, Atemimpulse & somatische Erdung.'
+    description: 'Praktische Mini-Rituale, Atemimpulse und somatische Erdung.'
   }
 ];
 

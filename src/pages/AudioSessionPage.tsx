@@ -225,12 +225,12 @@ export default function AudioSessionPage() {
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
             <div className="absolute top-3 left-3 flex flex-wrap gap-2">
-              <span className={`px-2.5 py-1 text-[10px] font-bold tracking-wider rounded-lg uppercase shadow-md ${isFreeProduct ? 'bg-emerald-700 text-white' : 'bg-[var(--accent)] text-white'}`}>
+              <span className={`px-2.5 py-1 text-[10px] font-bold tracking-wider rounded-lg uppercase shadow-md ${isFreeProduct ? 'bg-[#3F4F3F] text-[var(--on-accent)]' : 'bg-[var(--accent)] text-[var(--on-accent)]'}`}>
                 {isFreeProduct ? '100% Kostenfrei (Wert: 1,99 €)' : priceDisplay}
               </span>
             </div>
             {hasFullAccess && (
-              <span className="absolute bottom-3 right-3 text-[10px] font-semibold text-white bg-emerald-700/90 backdrop-blur-xs px-2.5 py-1 rounded-full shadow-md flex items-center gap-1">
+              <span className="absolute bottom-3 right-3 text-[10px] font-semibold text-white bg-[#3F4F3F]/90 backdrop-blur-xs px-2.5 py-1 rounded-full shadow-md flex items-center gap-1">
                 <CheckCircle2 size={12} />
                 <span>Freigeschaltet</span>
               </span>
@@ -246,23 +246,23 @@ export default function AudioSessionPage() {
               </span>
 
               {hasFullAccess ? (
-                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#5F6F5F]/15 text-[#3F4F3F] dark:text-[#C9D1C6] text-xs font-semibold">
                   <CheckCircle2 size={13} />
                   <span>Vollversion aktiv</span>
                 </span>
               ) : (
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/15 text-amber-700 dark:text-amber-300 text-xs font-semibold">
+                  <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#5F6F5F]/15 text-[#3F4F3F] dark:text-[#C9D1C6] text-xs font-semibold">
                     <Lock size={12} />
                     <span>{isFreeProduct ? 'Gratis nach Registrierung (Wert: 1,99&nbsp;€)' : `Einmalig ${priceDisplay} • Kein Abo`}</span>
                   </span>
                   {!isFreeProduct && (
                     <Link
                       to={`/ruhe-shop#product-${resolvedId}`}
-                      className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 hover:bg-amber-500/30 text-amber-950 dark:text-amber-200 border border-amber-500/35 text-xs font-bold shadow-2xs active:scale-95 transition-all cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#5F6F5F]/20 hover:bg-[#5F6F5F]/30 text-[#1F2A1F] dark:text-[#D9E0D5] border border-[#5F6F5F]/35 text-xs font-bold shadow-2xs active:scale-95 transition-all cursor-pointer"
                       title="Ohne Registrierung per Magic Link kaufen"
                     >
-                      <Key size={13} className="text-amber-800 dark:text-amber-400 shrink-0" />
+                      <Key size={13} className="text-[#344034] dark:text-[#8A9A8A] shrink-0" />
                       <span>Express-Kauf mit Magic Link ({priceDisplay})</span>
                     </Link>
                   )}
@@ -303,7 +303,7 @@ export default function AudioSessionPage() {
             </h3>
 
             {isFreeProduct && user && (
-              <span className="text-xs font-mono font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-500/15 px-2.5 py-1 rounded-full border border-emerald-500/25">
+              <span className="text-xs font-mono font-bold text-[#3F4F3F] dark:text-[#C9D1C6] bg-[#5F6F5F]/15 px-2.5 py-1 rounded-full border border-[#5F6F5F]/25">
                 Vollversion freigeschaltet
               </span>
             )}
@@ -334,10 +334,10 @@ export default function AudioSessionPage() {
                 <div className="pt-3 space-y-4">
                   {/* Express-Kauf Box mit Magic Link (ohne Passwort) */}
                   {!isFreeProduct && (
-                    <div className="p-4 sm:p-5 rounded-3xl bg-amber-500/10 border border-amber-500/25 text-left space-y-3 shadow-2xs">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-amber-500/20 pb-3">
+                    <div className="p-4 sm:p-5 rounded-3xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 text-left space-y-3 shadow-2xs">
+                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#5F6F5F]/20 pb-3">
                         <div className="flex items-center gap-2">
-                          <div className="w-8 h-8 rounded-xl bg-amber-500/20 flex items-center justify-center text-amber-800 dark:text-amber-300 shrink-0">
+                          <div className="w-8 h-8 rounded-xl bg-[#5F6F5F]/20 flex items-center justify-center text-[#344034] dark:text-[#C9D1C6] shrink-0">
                             <Key size={16} />
                           </div>
                           <div>
@@ -352,7 +352,7 @@ export default function AudioSessionPage() {
 
                         <Link
                           to={`/ruhe-shop#product-${resolvedId}`}
-                          className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs shadow-sm transition-all flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap active:scale-95 text-center"
+                          className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white font-bold text-xs shadow-sm transition-all flex items-center justify-center gap-1.5 cursor-pointer whitespace-nowrap active:scale-95 text-center"
                         >
                           <Gift size={14} />
                           <span>Jetzt mit Magic Link kaufen ({priceDisplay}) →</span>
@@ -396,10 +396,10 @@ export default function AudioSessionPage() {
 
               {/* Kauf-Button für eingeloggte Nutzer */}
               {user && !isFreeProduct && !isOwned && (
-                <div className="pt-2 p-4 sm:p-5 rounded-2xl bg-amber-500/10 border border-amber-500/25 flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
+                <div className="pt-2 p-4 sm:p-5 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
                   <div className="space-y-1">
                     <div className="flex items-center gap-1.5 font-bold text-sm text-stone-950">
-                      <Key size={15} className="text-amber-800 shrink-0" />
+                      <Key size={15} className="text-[#344034] shrink-0" />
                       <span className="text-stone-950 font-bold">Express-Kauf mit Magic Link ({priceDisplay})</span>
                     </div>
                     <span className="text-xs text-[var(--text-muted)] block leading-relaxed">
@@ -409,7 +409,7 @@ export default function AudioSessionPage() {
 
                   <Link
                     to={`/ruhe-shop#product-${resolvedId}`}
-                    className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-bold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap active:scale-95 text-center shrink-0"
+                    className="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white font-bold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap active:scale-95 text-center shrink-0"
                   >
                     <Gift size={15} />
                     <span>Jetzt für {priceDisplay} kaufen →</span>
@@ -489,9 +489,9 @@ export default function AudioSessionPage() {
         </div>
 
         {/* 4. APP DOWNLOAD BANNER */}
-        <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-emerald-950/30 via-[var(--bg-alt)] to-[var(--bg-card)] border border-emerald-500/30 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-r from-[#1F2A1F]/30 via-[var(--bg-alt)] to-[var(--bg-card)] border border-[#5F6F5F]/30 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="space-y-2 text-center sm:text-left">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 font-bold text-xs uppercase tracking-wider">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#5F6F5F]/15 text-[#3F4F3F] dark:text-[#C9D1C6] font-bold text-xs uppercase tracking-wider">
               <Smartphone size={13} />
               <span>Offline-Hören im Flugmodus</span>
             </div>

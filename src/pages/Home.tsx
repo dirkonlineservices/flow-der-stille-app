@@ -185,9 +185,9 @@ export default function Home() {
           </div>
           <Link
             to="/dashboard"
-            className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs sm:text-sm font-bold shadow-xs active:scale-95 transition flex items-center gap-1.5 cursor-pointer shrink-0"
+            className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-bold shadow-xs active:scale-95 transition flex items-center gap-1.5 cursor-pointer shrink-0"
           >
-            <span>👉 Zu deinem persönlichen Dashboard</span>
+            <span>Zu deinem persönlichen Dashboard</span>
           </Link>
         </div>
       )}

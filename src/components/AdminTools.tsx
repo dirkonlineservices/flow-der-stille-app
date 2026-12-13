@@ -34,7 +34,7 @@ export function AdminTools() {
       <Link
         to="/blog/schreiben"
         onClick={trackEditorOpen}
-        className="bg-[var(--accent)] text-white px-6 py-4 rounded-full shadow-lg font-medium hover:bg-[var(--accent-hover)] transition flex items-center gap-2"
+        className="bg-[var(--accent)] text-[var(--on-accent)] px-6 py-4 rounded-full shadow-lg font-medium hover:bg-[var(--accent-hover)] transition flex items-center gap-2"
       >
         <span>+ Beitrag verfassen</span>
       </Link>

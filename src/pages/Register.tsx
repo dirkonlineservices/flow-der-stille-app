@@ -451,7 +451,7 @@ export default function Register() {
           <button
             type="submit"
             disabled={loading || !dsgvo}
-            className="w-full py-4 flex items-center justify-center bg-emerald-700 hover:bg-emerald-800 text-white rounded-full font-bold transition-all shadow-sm active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed mt-4 cursor-pointer"
+            className="w-full py-4 flex items-center justify-center bg-[#3F4F3F] hover:bg-[#344034] text-white rounded-full font-bold transition-all shadow-sm active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed mt-4 cursor-pointer"
           >
             {loading ? 'Bitte warten...' : 'Konto registrieren'}
           </button>
@@ -499,7 +499,7 @@ export default function Register() {
 
         <div className="mt-6 pt-6 border-t border-[var(--border)] text-center text-sm text-[var(--text-muted)]">
           Hast du bereits ein Konto?{' '}
-          <Link to="/login" className="text-emerald-700 dark:text-emerald-400 font-semibold hover:underline">
+          <Link to="/login" className="text-[#3F4F3F] dark:text-[#8A9A8A] font-semibold hover:underline">
             Hier einloggen
           </Link>
         </div>

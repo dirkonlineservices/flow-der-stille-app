@@ -121,7 +121,7 @@ export default function AudiobooksHub() {
   // Hauptansicht für alle Besucher
   // =========================================================================
   return (
-    <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans pb-20 selection:bg-[var(--accent)] selection:text-white">
+    <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans pb-20 selection:bg-[var(--accent)] selection:text-[var(--on-accent)]">
       <SEO
         title="Die Hörbuch-Welt von Flow der Stille | Achtsamkeit, Trost und Innere Ruhe"
         description="Ganzheitliche Hörbücher von Jacqueline Schmetzer, gesprochen von Lisa Ragusa. Beruhigende Geschichten, die dein Nervensystem sanft entspannen."
@@ -185,7 +185,7 @@ export default function AudiobooksHub() {
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
             <button
               onClick={togglePlaySnippet}
-              className="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2.5 cursor-pointer"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2.5 cursor-pointer"
             >
               {isPlayingSnippet ? (
                 <>
@@ -234,7 +234,7 @@ export default function AudiobooksHub() {
           <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] flex flex-col sm:flex-row items-center gap-4">
             <button
               onClick={togglePlaySnippet}
-              className="w-14 h-14 rounded-2xl bg-[var(--accent)] text-white flex items-center justify-center shrink-0 shadow-md hover:scale-105 active:scale-95 transition-all cursor-pointer"
+              className="w-14 h-14 rounded-2xl bg-[var(--accent)] text-[var(--on-accent)] flex items-center justify-center shrink-0 shadow-md hover:scale-105 active:scale-95 transition-all cursor-pointer"
               aria-label={isPlayingSnippet ? 'Pausieren' : 'Abspielen'}
             >
               {isPlayingSnippet ? <Pause size={22} /> : <Play size={22} className="fill-white ml-0.5" />}
@@ -449,7 +449,7 @@ export default function AudiobooksHub() {
                 {isAudiobookOwned ? (
                   <Link
                     to="/hoerbuch/hoerbuch_der_tag_an_dem_der_schmetterling_erwachte"
-                    className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Play size={16} className="fill-white" />
                     <span>Vollständiges Hörbuch abspielen</span>
@@ -458,7 +458,7 @@ export default function AudiobooksHub() {
                   <>
                     <Link
                       to="/premium#product-hoerbuch_der_tag_an_dem_der_schmetterling_erwachte"
-                      className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                      className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <Gift size={16} />
                       <span>Hörbuch für 4,99 € freischalten</span>
@@ -540,7 +540,7 @@ export default function AudiobooksHub() {
                 {isMenschSeinOwned ? (
                   <Link
                     to="/hoerbuch/mensch_sein"
-                    className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Play size={16} className="fill-white" />
                     <span>Vollständiges Hörbuch abspielen</span>
@@ -549,7 +549,7 @@ export default function AudiobooksHub() {
                   <>
                     <Link
                       to="/premium#product-mensch_sein"
-                      className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                      className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <Gift size={16} />
                       <span>Hörbuch für 4,99 € freischalten</span>
@@ -680,7 +680,7 @@ export default function AudiobooksHub() {
                 {isRauhnaechteOwned ? (
                   <Link
                     to="/hoerbuch/rauhnaechte"
-                    className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                    className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Play size={16} className="fill-white" />
                     <span>Vollständiges Hörbuch abspielen</span>
@@ -689,7 +689,7 @@ export default function AudiobooksHub() {
                   <>
                     <Link
                       to="/hoerbuch/rauhnaechte"
-                      className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                      className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <Gift size={16} />
                       <span>Hörbuch für 9,99 € freischalten</span>
@@ -759,7 +759,7 @@ export default function AudiobooksHub() {
 
                 <Link
                   to="/hoerbuch/hoerbuch_sternenlichter?play=true"
-                  className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Play size={16} className="fill-white" />
                   <span>Geschichte kostenlos anhören</span>

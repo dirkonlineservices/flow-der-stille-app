@@ -52,22 +52,32 @@
     --bg-main: #f5f5f0;
     --bg-alt: #F7F6F2;
     --bg-card: #FFFFFF;
+    --bg-footer: #ECE9E1;
+    --calm-ink: #344034;
+    --calm-tile: #EBEFE8;
+    --calm-line: #C9D1C6;
     --border: #E3E1D9;
     --text-main: #3D3B35;
     --text-muted: #695C4D;
-    --accent: #8A9A8A;
-    --accent-hover: #728372;
+    --accent: #4F614F;
+    --accent-hover: #3F4F3F;
+    --on-accent: #FFFFFF;
   }
 
   [data-theme='dark'] {
     --bg-main: #1c1917;
     --bg-alt: #292524;
     --bg-card: #292524;
+    --bg-footer: #141210;
+    --calm-ink: #CFD8CB;
+    --calm-tile: rgba(138, 154, 138, 0.18);
+    --calm-line: #4B5A4B;
     --border: #44403c;
     --text-main: #e7e5e4;
     --text-muted: #a8a29e;
-    --accent: #8A9A8A;
-    --accent-hover: #a3b2a3;
+    --accent: #A3B2A3;
+    --accent-hover: #B5C2B5;
+    --on-accent: #1C1917;
   }
 }
 
@@ -95,15 +105,20 @@
   --bg-alt: #F7F6F2;
   --bg-alt-darker: #ECEBE4;
   --bg-card: #FFFFFF;
+    --bg-footer: #ECE9E1;
+    --calm-ink: #344034;
+    --calm-tile: #EBEFE8;
+    --calm-line: #C9D1C6;
   --bg-border: #f5f5f0;
   --border-main: #E3E1D9;
   
   --text-main: #3D3B35;
   --text-muted: #695C4D;
-  --text-muted-light: #A09E94;
+  --text-muted-light: #706A60;
   
-  --accent-primary: #8A9A8A;
-  --accent-hover: #728372;
+  --accent-primary: #4F614F;
+  --accent-hover: #3F4F3F;
+  --on-accent: #FFFFFF;
 }
 
 .dark, [data-theme='dark'] {
@@ -112,6 +127,10 @@
   --bg-alt: #3e3a38;
   --bg-alt-darker: #2f2a28;
   --bg-card: #292524;
+    --bg-footer: #141210;
+    --calm-ink: #CFD8CB;
+    --calm-tile: rgba(138, 154, 138, 0.18);
+    --calm-line: #4B5A4B;
   --bg-border: #292524;
   --border-main: #44403c;
   --border: #44403c;
@@ -120,9 +139,10 @@
   --text-muted: #a8a29e;
   --text-muted-light: #78716c;
   
-  --accent-primary: #8A9A8A;
-  --accent: #8A9A8A;
-  --accent-hover: #a3b2a3;
+  --accent-primary: #A3B2A3;
+  --accent: #A3B2A3;
+  --accent-hover: #B5C2B5;
+  --on-accent: #1C1917;
 }
 
 html, body {
@@ -154,7 +174,7 @@ p, span, div, a, button, input, textarea, label {
 /* Custom Utility Classes */
 .olive-button {
   background-color: var(--color-accent-primary);
-  color: white;
+  color: var(--on-accent);
   border-radius: 9999px;
   padding: 12px 24px;
   letter-spacing: 0.5px;

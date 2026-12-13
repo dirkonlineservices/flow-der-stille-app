@@ -535,7 +535,7 @@ export default function Settings() {
                     Hallo, {user.first_name || user.username || 'Achtsamkeits-Freund'}!
                   </h2>
                   {isAdminUser && (
-                    <span className="text-[10px] bg-emerald-600 text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
+                    <span className="text-[10px] bg-[#4F614F] text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
                       Admin
                     </span>
                   )}
@@ -552,7 +552,7 @@ export default function Settings() {
                 to="/dashboard"
                 className="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white text-xs sm:text-sm font-bold shadow-xs active:scale-95 transition flex items-center justify-center gap-2"
               >
-                <span>👉 Zum persönlichen Dashboard</span>
+                <span>Zum persönlichen Dashboard</span>
                 <ArrowRight size={14} />
               </Link>
               <button
@@ -568,22 +568,22 @@ export default function Settings() {
 
           {/* 2. Admin-Bereich & Live-Statistiken (nur für Admins sichtbar, standardmäßig ZUGEKLAPPT zum Schutz personenbezogener Daten) */}
           {isAdminUser && (
-            <section className="bg-emerald-50/80 dark:bg-emerald-950/30 rounded-3xl border border-emerald-300 dark:border-emerald-800/60 shadow-xs overflow-hidden transition-all duration-300">
+            <section className="bg-[#F4F6F2]/80 dark:bg-[#1F2A1F]/30 rounded-3xl border border-[#C9D1C6] dark:border-[#344034]/60 shadow-xs overflow-hidden transition-all duration-300">
               <div className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center shadow-xs shrink-0">
+                  <div className="w-12 h-12 rounded-2xl bg-[#4F614F] text-white flex items-center justify-center shadow-xs shrink-0">
                     <ShieldCheck size={24} />
                   </div>
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
-                      <h2 className="text-lg sm:text-xl font-serif font-bold text-emerald-950 dark:text-emerald-100">
+                      <h2 className="text-lg sm:text-xl font-serif font-bold text-[#1F2A1F] dark:text-[#EBEFE8]">
                         Admin-Bereich &amp; Live-Statistiken
                       </h2>
-                      <span className="text-[10px] bg-emerald-600 text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
+                      <span className="text-[10px] bg-[#4F614F] text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
                         Admin
                       </span>
                     </div>
-                    <p className="text-xs text-emerald-800/80 dark:text-emerald-300/80 mt-0.5">
+                    <p className="text-xs text-[#344034]/80 dark:text-[#C9D1C6]/80 mt-0.5">
                       {isAdminSectionOpen 
                         ? 'Live-Statistiken & Gamification-Radar geöffnet. Zum Schutz hier wieder zuklappen.' 
                         : 'Zum Schutz personenbezogener Daten standardmäßig eingeklappt.'}
@@ -594,7 +594,7 @@ export default function Settings() {
                 <div className="flex items-center gap-2.5 shrink-0 self-end sm:self-center">
                   <Link
                     to="/admin"
-                    className="px-3.5 py-2 rounded-xl bg-white dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-200 text-xs font-bold border border-emerald-300 dark:border-emerald-700 hover:bg-emerald-100 dark:hover:bg-emerald-900 transition flex items-center gap-1.5 cursor-pointer shadow-2xs"
+                    className="px-3.5 py-2 rounded-xl bg-white dark:bg-[#2A3429]/60 text-[#344034] dark:text-[#D9E0D5] text-xs font-bold border border-[#C9D1C6] dark:border-[#3F4F3F] hover:bg-[#EBEFE8] dark:hover:bg-[#2A3429] transition flex items-center gap-1.5 cursor-pointer shadow-2xs"
                     title="Geschützte Admin-Zentrale mit PIN-Sperre & Nutzerverwaltung öffnen"
                   >
                     <span>Admin-Zentrale öffnen</span>
@@ -608,7 +608,7 @@ export default function Settings() {
                       setIsAdminSectionOpen(next);
                       if (next && !adminStats) loadAdminStats();
                     }}
-                    className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition shadow-xs flex items-center gap-1.5 cursor-pointer"
+                    className="px-4 py-2 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white text-xs font-bold transition shadow-xs flex items-center gap-1.5 cursor-pointer"
                     aria-expanded={isAdminSectionOpen}
                   >
                     <span>{isAdminSectionOpen ? 'Bereich zuklappen' : 'Statistiken aufklappen'}</span>
@@ -619,17 +619,17 @@ export default function Settings() {
 
               {/* Aufgeklappter Inhalt (Statistiken & Gamification-Radar) */}
               {isAdminSectionOpen && (
-                <div className="px-5 sm:px-6 pb-6 pt-2 border-t border-emerald-200/60 dark:border-emerald-800/60 space-y-5 animate-fade-in">
+                <div className="px-5 sm:px-6 pb-6 pt-2 border-t border-[#D9E0D5]/60 dark:border-[#344034]/60 space-y-5 animate-fade-in">
                   
                   {/* Statuszeile mit Aktualisieren-Button */}
                   <div className="flex items-center justify-between pt-1">
-                    <span className="text-xs text-emerald-900/80 dark:text-emerald-200/80 font-medium">
+                    <span className="text-xs text-[#2A3429]/80 dark:text-[#D9E0D5]/80 font-medium">
                       Echtzeit-Kennzahlen &amp; 52-Wochen Gamification Monitor
                     </span>
                     <button
                       onClick={loadAdminStats}
                       disabled={loadingAdminStats}
-                      className="px-3 py-1.5 rounded-xl bg-white dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-200 text-xs font-semibold border border-emerald-300 dark:border-emerald-700 hover:bg-emerald-100 transition flex items-center gap-1.5 cursor-pointer"
+                      className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#2A3429]/60 text-[#344034] dark:text-[#D9E0D5] text-xs font-semibold border border-[#C9D1C6] dark:border-[#3F4F3F] hover:bg-[#EBEFE8] transition flex items-center gap-1.5 cursor-pointer"
                       title="Statistiken neu laden"
                     >
                       <RefreshCw size={13} className={loadingAdminStats ? 'animate-spin' : ''} />
@@ -639,49 +639,49 @@ export default function Settings() {
 
                   {/* 4 Live-Statistik Kacheln */}
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/80 shadow-2xs">
-                      <span className="text-[11px] font-bold text-emerald-800 dark:text-emerald-400 uppercase tracking-wider block">
+                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#1F2A1F]/60 border border-[#D9E0D5] dark:border-[#344034]/80 shadow-2xs">
+                      <span className="text-[11px] font-bold text-[#344034] dark:text-[#8A9A8A] uppercase tracking-wider block">
                         👥 Nutzer gesamt
                       </span>
-                      <div className="text-2xl sm:text-3xl font-bold font-serif text-emerald-950 dark:text-white mt-1">
+                      <div className="text-2xl sm:text-3xl font-bold font-serif text-[#1F2A1F] dark:text-white mt-1">
                         {adminStats?.totalUsers ?? '...'}
                       </div>
-                      <span className="text-[10px] text-emerald-700 dark:text-emerald-300 mt-0.5 block">
+                      <span className="text-[10px] text-[#3F4F3F] dark:text-[#C9D1C6] mt-0.5 block">
                         +{adminStats?.newUsers7Days ?? 0} letzte 7 Tage
                       </span>
                     </div>
 
-                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/80 shadow-2xs">
-                      <span className="text-[11px] font-bold text-emerald-800 dark:text-emerald-400 uppercase tracking-wider block">
+                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#1F2A1F]/60 border border-[#D9E0D5] dark:border-[#344034]/80 shadow-2xs">
+                      <span className="text-[11px] font-bold text-[#344034] dark:text-[#8A9A8A] uppercase tracking-wider block">
                         💎 Käufe gesamt
                       </span>
-                      <div className="text-2xl sm:text-3xl font-bold font-serif text-emerald-950 dark:text-white mt-1">
+                      <div className="text-2xl sm:text-3xl font-bold font-serif text-[#1F2A1F] dark:text-white mt-1">
                         {adminStats?.totalPurchases ?? '...'}
                       </div>
-                      <span className="text-[10px] text-emerald-700 dark:text-emerald-300 mt-0.5 block">
+                      <span className="text-[10px] text-[#3F4F3F] dark:text-[#C9D1C6] mt-0.5 block">
                         Verifizierte Käufe
                       </span>
                     </div>
 
-                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/80 shadow-2xs">
-                      <span className="text-[11px] font-bold text-emerald-800 dark:text-emerald-400 uppercase tracking-wider block">
+                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#1F2A1F]/60 border border-[#D9E0D5] dark:border-[#344034]/80 shadow-2xs">
+                      <span className="text-[11px] font-bold text-[#344034] dark:text-[#8A9A8A] uppercase tracking-wider block">
                         ⭐ Bewertungen
                       </span>
-                      <div className="text-2xl sm:text-3xl font-bold font-serif text-emerald-950 dark:text-white mt-1">
+                      <div className="text-2xl sm:text-3xl font-bold font-serif text-[#1F2A1F] dark:text-white mt-1">
                         {adminStats?.totalReviews ?? 0}
                       </div>
-                      <span className="text-[10px] text-amber-700 dark:text-amber-300 mt-0.5 block font-semibold">
+                      <span className="text-[10px] text-[#3F4F3F] dark:text-[#C9D1C6] mt-0.5 block font-semibold">
                         Ø {adminStats?.averageRating ?? '5.0'} Sterne
                       </span>
                     </div>
 
-                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/80 shadow-2xs flex flex-col justify-between">
-                      <span className="text-[11px] font-bold text-emerald-800 dark:text-emerald-400 uppercase tracking-wider block">
+                    <div className="p-3.5 sm:p-4 rounded-2xl bg-white dark:bg-[#1F2A1F]/60 border border-[#D9E0D5] dark:border-[#344034]/80 shadow-2xs flex flex-col justify-between">
+                      <span className="text-[11px] font-bold text-[#344034] dark:text-[#8A9A8A] uppercase tracking-wider block">
                         🎁 Freischaltungen
                       </span>
                       <Link
                         to="/admin"
-                        className="mt-2 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline inline-flex items-center gap-1"
+                        className="mt-2 text-xs font-bold text-[#3F4F3F] dark:text-[#C9D1C6] hover:underline inline-flex items-center gap-1"
                       >
                         <span>Zur Verwaltung →</span>
                       </Link>
@@ -708,8 +708,8 @@ export default function Settings() {
               </h2>
 
               {profileSuccess && (
-                <div className="mb-6 p-4 bg-emerald-50 text-emerald-800 rounded-xl flex items-center gap-2 text-sm border border-emerald-100">
-                  <CheckCircle2 size={18} className="shrink-0 text-emerald-600" />
+                <div className="mb-6 p-4 bg-[#F4F6F2] text-[#344034] rounded-xl flex items-center gap-2 text-sm border border-[#EBEFE8]">
+                  <CheckCircle2 size={18} className="shrink-0 text-[#4F614F]" />
                   <span>{profileSuccess}</span>
                 </div>
               )}
@@ -814,8 +814,8 @@ export default function Settings() {
               </h2>
 
               {passwordSuccess && (
-                <div className="mb-6 p-4 bg-emerald-50 text-emerald-800 rounded-xl flex items-center gap-2 text-sm border border-emerald-100">
-                  <CheckCircle2 size={18} className="shrink-0 text-emerald-600" />
+                <div className="mb-6 p-4 bg-[#F4F6F2] text-[#344034] rounded-xl flex items-center gap-2 text-sm border border-[#EBEFE8]">
+                  <CheckCircle2 size={18} className="shrink-0 text-[#4F614F]" />
                   <span>{passwordSuccess}</span>
                 </div>
               )}
@@ -953,7 +953,7 @@ export default function Settings() {
                       >
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 w-full">
                           <div className="flex items-center gap-3">
-                            <div className={`p-2 rounded-xl shrink-0 ${isWeekly ? 'bg-amber-500 text-white shadow-xs' : 'bg-emerald-700 text-white shadow-xs'}`}>
+                            <div className={`p-2 rounded-xl shrink-0 ${isWeekly ? 'bg-[#5F6F5F] text-white shadow-xs' : 'bg-[#3F4F3F] text-white shadow-xs'}`}>
                               <CheckCircle2 size={16} />
                             </div>
                             <div>
@@ -993,7 +993,7 @@ export default function Settings() {
                     <h2 className="text-xl sm:text-2xl font-serif text-[var(--color-text-main)]">
                       Meine gekauften Produkte
                     </h2>
-                    <span className="px-3 py-0.5 rounded-full text-xs font-bold bg-emerald-700 dark:bg-emerald-600 text-white shadow-xs">
+                    <span className="px-3 py-0.5 rounded-full text-xs font-bold bg-[#3F4F3F] dark:bg-[#4F614F] text-white shadow-xs">
                       {purchases.length} {purchases.length === 1 ? 'Inhalt' : 'Inhalte'}
                     </span>
                   </div>
@@ -1039,7 +1039,7 @@ export default function Settings() {
                             />
                             <div className="min-w-0">
                               <div className="flex flex-wrap items-center gap-1.5 mb-1">
-                                <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-md bg-emerald-700 text-white shadow-2xs">
+                                <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-md bg-[#3F4F3F] text-white shadow-2xs">
                                   Freigeschaltet
                                 </span>
                                 {course?.kategorie && (
@@ -1065,7 +1065,7 @@ export default function Settings() {
                             {isAudiobook ? (
                               <Link 
                                 to={`/hoerbuch/${targetHoerbuchId}?purchased=true&play=true`}
-                                className="w-full sm:w-auto px-4 py-2 bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-xs"
+                                className="w-full sm:w-auto px-4 py-2 bg-[#3F4F3F] hover:bg-[#344034] text-white text-xs font-semibold rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-xs"
                               >
                                 <Headphones size={14} />
                                 <span>Hörbuch abspielen</span>

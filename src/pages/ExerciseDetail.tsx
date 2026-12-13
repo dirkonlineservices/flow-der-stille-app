@@ -260,7 +260,7 @@ export default function ExerciseDetail() {
                   animate={{ opacity: 1, scale: 1 }}
                   className="space-y-6 py-8"
                 >
-                  <div className="w-16 h-16 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center mx-auto border border-emerald-100">
+                  <div className="w-16 h-16 rounded-full bg-[#F4F6F2] text-[#3F4F3F] flex items-center justify-center mx-auto border border-[#EBEFE8]">
                     <Check size={32} />
                   </div>
                   <h2 className="text-3xl font-serif text-[var(--color-text-main)]">
@@ -280,7 +280,7 @@ export default function ExerciseDetail() {
                         disabled={savingProgress || progressSaved}
                         className={`px-6 py-3 rounded-full font-medium text-sm transition-all shadow-sm ${
                           progressSaved 
-                            ? 'bg-emerald-50 text-emerald-800 border border-emerald-100 cursor-default' 
+                            ? 'bg-[#F4F6F2] text-[#344034] border border-[#EBEFE8] cursor-default' 
                             : 'bg-[var(--color-accent-primary)] text-white hover:bg-[var(--color-accent-hover)] active:scale-95'
                         }`}
                       >
@@ -373,10 +373,10 @@ export default function ExerciseDetail() {
           </div>
           <a 
             href="/impressum#ki-transparenz" 
-            title="Cover-Illustration: KI-Design | Audios: Digitale Sprachsynthese & Musik (Klick für Transparenzhinweis)"
+            title="Bildgestaltung: Digitalart, mit KI erstellt | Audios: digitale Sprachsynthese und Musik (Klick für den KI-Transparenzhinweis)"
             className="absolute bottom-4 left-4 z-10 text-[10px] font-bold tracking-wide text-white/95 bg-black/65 backdrop-blur-md px-2.5 py-1 rounded-md border border-white/20 shadow-md hover:bg-black/85 hover:scale-105 transition-all flex items-center gap-1 cursor-pointer"
           >
-            ✨ KI-Design
+            Digitalart
           </a>
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
             <div>
@@ -434,9 +434,9 @@ export default function ExerciseDetail() {
               <AudioDisclaimerNotice isLoggedIn={!!user} />
 
               {!user && (
-                <div className="bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 rounded-2xl p-6 text-amber-900 dark:text-amber-200 shadow-sm">
+                <div className="bg-[#F4F6F2] dark:bg-[#1F2A1F]/30 border border-[#D9E0D5] dark:border-[#2A3429]/50 rounded-2xl p-6 text-[#2A3429] dark:text-[#D9E0D5] shadow-sm">
                   <div className="flex items-start gap-4">
-                    <div className="p-3 bg-amber-100 dark:bg-amber-900/50 rounded-xl text-amber-700 dark:text-amber-300 shrink-0">
+                    <div className="p-3 bg-[#EBEFE8] dark:bg-[#2A3429]/50 rounded-xl text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0">
                       <Lock size={22} />
                     </div>
                     <div>

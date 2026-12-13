@@ -16,7 +16,7 @@ export default function DataDeletion() {
 
         <a 
           href="mailto:support@flow-der-stille.de?subject=Anforderung%20zur%20Kontol%C3%B6schung&body=Hallo%20Team%2C%20bitte%20l%C3%B6scht%20mein%20Konto%20und%20alle%20zugeh%C3%B6rigen%20Daten%20bei%20Flow%20der%20Stille.%20Meine%20registrierte%20E-Mail-Adresse%20lautet%3A%20%5BBitte%20E-Mail%20eintragen%5D."
-          className="inline-flex items-center gap-3 bg-emerald-900/30 border border-emerald-900/50 hover:bg-emerald-900/50 text-emerald-200 px-8 py-4 rounded-2xl transition-all font-medium text-lg"
+          className="inline-flex items-center gap-3 bg-[#2A3429]/30 border border-[#2A3429]/50 hover:bg-[#2A3429]/50 text-[#D9E0D5] px-8 py-4 rounded-2xl transition-all font-medium text-lg"
         >
           <Mail size={20} />
           E-Mail-Anfrage senden

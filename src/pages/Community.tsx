@@ -65,8 +65,8 @@ export default function Community() {
 
         {/* HERO SECTION */}
         <section className="text-center space-y-3 sm:space-y-4 max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold uppercase tracking-wider">
-            <Users size={14} className="text-emerald-700" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBEFE8] text-[#1F2A1F] border border-[#C9D1C6] text-xs font-bold uppercase tracking-wider">
+            <Users size={14} className="text-[#3F4F3F]" />
             <span>{user ? 'Geschützter Ruheraum' : 'Exklusiv für registrierte User'}</span>
           </div>
 
@@ -84,9 +84,9 @@ export default function Community() {
 
         {/* CONDITION: NON-REGISTERED USER GATE */}
         {!user ? (
-          <section className="bg-[var(--bg-card)] border-2 border-emerald-600/30 rounded-3xl p-6 sm:p-10 shadow-xl space-y-6 text-center">
-            <div className="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-950 flex items-center justify-center mx-auto border border-emerald-300">
-              <Lock size={26} className="text-emerald-800" />
+          <section className="bg-[var(--bg-card)] border-2 border-[#4F614F]/30 rounded-3xl p-6 sm:p-10 shadow-xl space-y-6 text-center">
+            <div className="w-14 h-14 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center mx-auto border border-[#C9D1C6]">
+              <Lock size={26} className="text-[#344034]" />
             </div>
 
             <div className="space-y-2 max-w-xl mx-auto">
@@ -102,21 +102,21 @@ export default function Community() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto text-left text-xs">
               <div className="p-3.5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                 <div className="font-bold text-stone-950 flex items-center gap-1.5">
-                  <ShieldCheck size={14} className="text-emerald-700 shrink-0" />
+                  <ShieldCheck size={14} className="text-[#3F4F3F] shrink-0" />
                   <span>Geschützter Raum</span>
                 </div>
                 <p className="text-stone-600 font-normal">Kein Spam, keine Werbung und keine anonymen Trolle.</p>
               </div>
               <div className="p-3.5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                 <div className="font-bold text-stone-950 flex items-center gap-1.5">
-                  <Heart size={14} className="text-rose-600 shrink-0" />
+                  <Heart size={14} className="text-[#4F614F] shrink-0" />
                   <span>2 Gratis-Sessions</span>
                 </div>
                 <p className="text-stone-600 font-normal">Sofort Schlaf-Selbsthypnose und Herz-Meditation freischalten.</p>
               </div>
               <div className="p-3.5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                 <div className="font-bold text-stone-950 flex items-center gap-1.5">
-                  <Sparkles size={14} className="text-amber-800 shrink-0" />
+                  <Sparkles size={14} className="text-[#344034] shrink-0" />
                   <span>Dauerhaft 0 €</span>
                 </div>
                 <p className="text-stone-600 font-normal">Garantiert kein Abo und keine Zahlungsdaten erforderlich.</p>
@@ -127,7 +127,7 @@ export default function Community() {
             <div className="pt-2 max-w-md mx-auto space-y-2.5">
               <Link
                 to="/registrieren?redirectTo=/community"
-                className="w-full py-4 px-6 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-md hover:shadow-lg active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
+                className="w-full py-4 px-6 rounded-2xl bg-[#3F4F3F] hover:bg-[#344034] text-white font-bold text-sm shadow-md hover:shadow-lg active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
               >
                 <Sparkles size={16} />
                 <span>Mit 1 Klick kostenlos Hörer-Konto anlegen (0 €)</span>
@@ -140,7 +140,7 @@ export default function Community() {
               <div className="pt-2">
                 <Link
                   to="/anmelden?redirectTo=/community"
-                  className="text-xs font-semibold text-emerald-900 hover:underline inline-flex items-center gap-1"
+                  className="text-xs font-semibold text-[#2A3429] hover:underline inline-flex items-center gap-1"
                 >
                   <LogIn size={13} />
                   <span>Bereits registriert? Hier mit deinem Konto einloggen →</span>
@@ -153,8 +153,8 @@ export default function Community() {
           <section className="space-y-6">
             <div className="bg-[var(--bg-card)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-md space-y-4">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-950 flex items-center justify-center shrink-0 border border-emerald-300">
-                  <Users size={22} className="text-emerald-800" />
+                <div className="w-12 h-12 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center shrink-0 border border-[#C9D1C6]">
+                  <Users size={22} className="text-[#344034]" />
                 </div>
                 <div>
                   <h2 className="font-serif font-bold text-xl sm:text-2xl text-stone-950">
@@ -171,7 +171,7 @@ export default function Community() {
                 <div className="p-6 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] flex flex-col sm:flex-row items-center justify-between gap-4">
                   <div className="space-y-1.5 flex-1 min-w-0 text-center sm:text-left">
                     <div className="flex items-center justify-center sm:justify-start gap-2">
-                      <MessageCircle size={20} className="text-emerald-600 shrink-0" />
+                      <MessageCircle size={20} className="text-[#4F614F] shrink-0" />
                       <h4 className="font-bold text-stone-950 text-base sm:text-lg">
                         WhatsApp: Tägliche Impulse und Achtsamkeit
                       </h4>
@@ -184,7 +184,7 @@ export default function Community() {
                     href="https://whatsapp.com/channel/0029VbDGNKFKmCPPBOppWs2M"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-bold transition shadow-xs cursor-pointer active:scale-95 shrink-0"
+                    className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#3F4F3F] hover:bg-[#344034] text-white text-xs sm:text-sm font-bold transition shadow-xs cursor-pointer active:scale-95 shrink-0"
                   >
                     <MessageCircle size={16} />
                     <span>WhatsApp-Kanal abonnieren</span>
@@ -196,20 +196,20 @@ export default function Community() {
             {/* Community Werte */}
             <div className="bg-[var(--bg-card)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 space-y-3">
               <h3 className="font-serif font-bold text-lg text-stone-950 flex items-center gap-2">
-                <ShieldCheck size={18} className="text-emerald-700" />
+                <ShieldCheck size={18} className="text-[#3F4F3F]" />
                 <span>Unsere Community-Leitlinien für einen achtsamen Raum</span>
               </h3>
               <ul className="space-y-2 text-xs sm:text-sm text-stone-700 leading-relaxed font-normal">
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 size={15} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={15} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Respekt und Wertschätzung:</strong> Jeder Mensch bringt seine eigene Lebensgeschichte mit. Wir begegnen einander mit Wohlwollen und ohne Verurteilung.</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 size={15} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={15} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Werbefreier Ruheraum:</strong> Keine Produktwerbung, keine Affiliate-Links und kein Spam.</span>
                 </li>
                 <li className="flex items-start gap-2">
-                  <CheckCircle2 size={15} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={15} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Vertraulichkeit:</strong> Persönliche Erfahrungen und Gedanken bleiben innerhalb des geschützten Raumes.</span>
                 </li>
               </ul>
@@ -221,7 +221,7 @@ export default function Community() {
         <section className="bg-gradient-to-br from-[var(--bg-card)] to-[var(--bg-alt)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-sm space-y-4">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div className="space-y-1">
-              <span className="text-xs font-mono uppercase tracking-wider font-bold text-pink-900 bg-pink-100 px-3 py-0.5 rounded-full border border-pink-300 inline-block">
+              <span className="text-xs font-mono uppercase tracking-wider font-bold text-[#2A3429] bg-[#EBEFE8] px-3 py-0.5 rounded-full border border-[#C9D1C6] inline-block">
                 Öffentliche Kanäle
               </span>
               <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950">
@@ -238,7 +238,7 @@ export default function Community() {
                 href="https://www.facebook.com/flowderstille"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[#1877F2]/10 hover:bg-[#1877F2]/20 text-[#1877F2] border border-[#1877F2]/30 text-xs sm:text-sm font-bold transition shadow-2xs hover:scale-105"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-[var(--calm-tile)] hover:bg-[var(--calm-line)] text-[var(--calm-ink)] border border-[var(--calm-line)] text-xs sm:text-sm font-bold transition shadow-2xs hover:scale-105"
                 title="Besuche unsere Facebook-Seite"
               >
                 <FacebookIcon className="w-4 h-4 shrink-0" />
@@ -251,10 +251,10 @@ export default function Community() {
                 href="https://www.instagram.com/flowderstille"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-pink-500/10 via-purple-500/10 to-amber-500/10 hover:from-pink-500/20 hover:to-amber-500/20 text-pink-900 border border-pink-300 text-xs sm:text-sm font-bold transition shadow-2xs hover:scale-105"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-[#5F6F5F]/10 via-[#5F6F5F]/10 to-[#5F6F5F]/10 hover:from-[#5F6F5F]/20 hover:to-[#5F6F5F]/20 text-[#2A3429] border border-[#C9D1C6] text-xs sm:text-sm font-bold transition shadow-2xs hover:scale-105"
                 title="Folge unserem Instagram-Kanal"
               >
-                <InstagramIcon className="w-4 h-4 text-pink-600 shrink-0" />
+                <InstagramIcon className="w-4 h-4 text-[#4F614F] shrink-0" />
                 <span>Instagram</span>
                 <ExternalLink size={12} className="opacity-70" />
               </a>

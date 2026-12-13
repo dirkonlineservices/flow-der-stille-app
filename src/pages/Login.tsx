@@ -15,27 +15,27 @@ function getFriendlyErrorMessage(rawError: string) {
   const lower = rawError.toLowerCase();
   if (lower.includes('invalid login credentials') || lower.includes('invalid_credentials') || lower.includes('wrong password') || lower.includes('invalid email')) {
     return {
-      title: "Hattest du nicht genügend Ruhe beim Einloggen? 🧘‍♂️",
+      title: "Hattest du nicht genügend Ruhe beim Einloggen?",
       description: "Deine E-Mail-Adresse oder dein Passwort scheint nicht ganz zu stimmen. Bitte überprüfe kurz die Schreibweise oder ob sich ein Tippfehler eingeschlichen hat.",
       showRegisterLink: true
     };
   }
   if (lower.includes('user not found') || lower.includes('email not found')) {
     return {
-      title: "Deine E-Mail ist uns noch nicht bekannt 🌿",
+      title: "Deine E-Mail ist uns noch nicht bekannt",
       description: "Es sieht so aus, als ob diese E-Mail-Adresse bei uns noch kein Konto hat. Prüfe bitte die Schreibweise oder erstelle dir einfach einen kostenlosen Account.",
       showRegisterLink: true
     };
   }
   if (lower.includes('email not confirmed')) {
     return {
-      title: "Bestätige bitte kurz deine E-Mail-Adresse 📧",
+      title: "Bestätige bitte kurz deine E-Mail-Adresse",
       description: "Wir haben dir einen Bestätigungslink per E-Mail geschickt. Bitte klicke darauf, um dich einzuloggen.",
       showRegisterLink: false
     };
   }
   return {
-    title: "Ein kleiner Moment der Unruhe 🌿",
+    title: "Ein kleiner Moment der Unruhe",
     description: rawError || "Bitte überprüfe deine Daten und versuche es noch einmal.",
     showRegisterLink: true
   };
@@ -198,7 +198,7 @@ export default function Login() {
               className="p-5 mb-6 bg-[var(--bg-alt)] border border-[#E5DEC9] dark:border-[#3D3830] rounded-2xl shadow-sm text-sm text-[var(--text-main)]"
             >
               <div className="flex items-start gap-3.5">
-                <div className="p-2.5 rounded-xl bg-[#EFE7DA] dark:bg-[#38332B] text-[#8A9A8A] shrink-0 mt-0.5 shadow-sm">
+                <div className="p-2.5 rounded-xl bg-[#EFE7DA] dark:bg-[#38332B] text-[var(--accent)] shrink-0 mt-0.5 shadow-sm">
                   <Sparkles size={20} />
                 </div>
                 <div className="space-y-1.5 flex-1">
@@ -210,7 +210,7 @@ export default function Login() {
                   </p>
                   {friendly.showRegisterLink && (
                     <div className="pt-2">
-                      <Link to="/register" className="inline-flex items-center gap-1 text-xs font-semibold text-[#8A9A8A] hover:text-[#728372] hover:underline">
+                      <Link to="/register" className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--accent)] hover:text-[var(--accent-hover)] hover:underline">
                         Noch keinen Account? Hier kostenfrei registrieren →
                       </Link>
                     </div>
@@ -243,7 +243,7 @@ export default function Login() {
           <div>
             <div className="flex justify-between items-center mb-2">
               <label className="block text-xs font-semibold text-[var(--text-muted)] uppercase tracking-wider">Passwort</label>
-              <Link to="/forgot-password" className="text-xs font-medium text-[#8A9A8A] hover:text-[#728372] hover:underline">
+              <Link to="/forgot-password" className="text-xs font-medium text-[var(--accent)] hover:text-[var(--accent-hover)] hover:underline">
                 Passwort vergessen?
               </Link>
             </div>
@@ -287,7 +287,7 @@ export default function Login() {
               dataLayer.push({ event: 'login', method: 'email' });
             }}
             /* Hoher Kontrast mit sattem Waldgrün */
-            className="w-full py-4 flex items-center justify-center bg-emerald-700 hover:bg-emerald-800 text-white rounded-full font-bold transition-all shadow-sm active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed mt-6 cursor-pointer"
+            className="w-full py-4 flex items-center justify-center bg-[#3F4F3F] hover:bg-[#344034] text-white rounded-full font-bold transition-all shadow-sm active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed mt-6 cursor-pointer"
           >
             {loading ? (
               <span className="flex items-center gap-2">
@@ -348,7 +348,7 @@ export default function Login() {
 
         <div className="mt-6 pt-6 border-t border-[var(--border)] text-center text-sm text-[var(--text-muted)]">
           Neu bei Flow der Stille?{' '}
-          <Link to="/register" className="text-emerald-700 dark:text-emerald-400 font-semibold hover:underline">
+          <Link to="/register" className="text-[#3F4F3F] dark:text-[#8A9A8A] font-semibold hover:underline">
             Konto erstellen
           </Link>
         </div>

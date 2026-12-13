@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { PillarIcon } from '../lib/calmStyle';
 import { Link } from 'react-router-dom';
 import {
   Sparkles, Gift, Calendar, X, ArrowRight, CheckCircle2,
@@ -106,8 +107,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
         </button>
 
         {/* Top-Badge */}
-        <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-950 text-[11px] font-bold uppercase tracking-wider mb-2">
-          <Sparkles size={12} />
+        <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-[#C9D1C6] text-[#344034] text-[13px] font-medium mb-2">
           <span>Dezember-Begleitung · Kostenfrei</span>
         </div>
 
@@ -127,7 +127,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
               key={pillar.title}
               className="p-2 sm:p-2.5 rounded-xl bg-white border border-[#E3E1D9] text-center flex flex-col items-center justify-center shadow-xs"
             >
-              <span className="text-base mb-0.5">{pillar.emoji}</span>
+              <span className="mb-1"><PillarIcon title={pillar.title} size="sm" /></span>
               <span className="text-sm font-serif font-bold text-stone-950">
                 {pillar.count}
               </span>
@@ -139,8 +139,8 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
         </div>
 
         {/* Highlight: 3x Rauhnacht-Hörbuch Gewinnspiele */}
-        <div className="p-3 rounded-2xl bg-amber-50 border border-amber-300 mb-3.5 flex items-center gap-3">
-          <div className="w-12 h-12 rounded-lg overflow-hidden border border-amber-300 shrink-0 shadow-xs bg-stone-900">
+        <div className="p-3 rounded-2xl bg-[#F4F6F2] border border-[#C9D1C6] mb-3.5 flex items-center gap-3">
+          <div className="w-12 h-12 rounded-lg overflow-hidden border border-[#C9D1C6] shrink-0 shadow-xs bg-stone-900">
             <img
               src="/images/products/cover_rauhnaechte.jpg?v=2"
               alt="Yggdrasils Atem | 12 Rauhnächte"
@@ -152,7 +152,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
             />
           </div>
           <div className="flex-1 min-w-0">
-            <div className="text-[11px] font-bold uppercase tracking-wider text-amber-950 flex items-center gap-1.5">
+            <div className="text-[11px] font-bold uppercase tracking-wider text-[#1F2A1F] flex items-center gap-1.5">
               <Gift size={13} />
               <span>3 × Hörbuch-Verlosung im Kalender</span>
             </div>
@@ -168,7 +168,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
           className="mb-3.5 p-3 rounded-2xl bg-white border border-stone-200 shadow-2xs"
         >
           <label className="block text-xs font-bold text-stone-950 mb-1.5">
-            🔔 Tägliche Erinnerung für das neue Türchen erhalten (kostenfrei):
+            Tägliche Erinnerung für das neue Türchen erhalten (kostenfrei):
           </label>
           <div className="flex flex-col sm:flex-row gap-2">
             <div className="relative flex-1">
@@ -178,13 +178,13 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Deine E-Mail-Adresse..."
-                className="w-full pl-8 pr-3 py-2 rounded-xl bg-stone-50 border border-stone-300 text-xs text-stone-950 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+                className="w-full pl-8 pr-3 py-2 rounded-xl bg-stone-50 border border-stone-300 text-xs text-stone-950 focus:outline-none focus:ring-2 focus:ring-[#4F614F]"
               />
             </div>
             <button
               type="submit"
               disabled={submitting}
-              className="px-3.5 py-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer shrink-0 disabled:opacity-60 shadow-xs active:scale-95"
+              className="px-3.5 py-2 rounded-xl bg-[#344034] hover:bg-[#2a3429] text-white text-xs font-bold transition flex items-center justify-center gap-1.5 cursor-pointer shrink-0 disabled:opacity-60 shadow-xs active:scale-95"
             >
               {submitting ? <Loader2 size={13} className="animate-spin" /> : <CheckCircle2 size={13} />}
               <span>Erinnerung aktivieren</span>
@@ -194,7 +194,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
             <p
               className={`text-xs mt-1.5 font-medium ${
                 statusMsg.type === 'success'
-                  ? 'text-emerald-700'
+                  ? 'text-[#3F4F3F]'
                   : 'text-red-600'
               }`}
             >
@@ -208,7 +208,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
           <Link
             to="/adventskalender"
             onClick={onClose}
-            className="flex-1 py-2.5 px-4 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs sm:text-sm text-center transition-all shadow-xs flex items-center justify-center gap-1.5 cursor-pointer active:scale-95"
+            className="flex-1 py-2.5 px-4 rounded-xl bg-[#344034] hover:bg-[#2a3429] text-white font-bold text-xs sm:text-sm text-center transition-all shadow-xs flex items-center justify-center gap-1.5 cursor-pointer active:scale-95"
           >
             <Calendar size={15} />
             <span>Zu den 24 Türchen</span>
@@ -294,7 +294,7 @@ export const AdventskalenderHomeSection: React.FC = () => {
     <>
       <section
         id="adventskalender-teaser"
-        className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#8A9A8A]/20 via-[#F5F5F0] to-[#8A9A8A]/15 text-[#3D3B35] p-4 sm:p-6 md:p-8 border border-[#8A9A8A]/40 shadow-sm"
+        className="relative overflow-hidden rounded-2xl sm:rounded-3xl bg-[#F5F5F0] bg-gradient-to-br from-[#8A9A8A]/20 via-[#F5F5F0] to-[#8A9A8A]/15 text-[#3D3B35] p-4 sm:p-6 md:p-8 border border-[#8A9A8A]/40 shadow-sm"
       >
         <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#8A9A8A]/25 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-[#C8A96E]/20 rounded-full blur-3xl pointer-events-none" />
@@ -303,9 +303,8 @@ export const AdventskalenderHomeSection: React.FC = () => {
           {/* Header */}
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#E3E1D9] pb-5">
             <div className="space-y-2">
-              <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-950 text-xs font-bold uppercase tracking-wider">
-                <Sparkles size={13} />
-                <span>Flow der Stille · Winter- und Adventsbegleitung</span>
+              <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full border border-[#C9D1C6] text-[#344034] text-[13px] font-medium">
+                <span>Winter- und Adventsbegleitung</span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-stone-950 leading-tight">
@@ -327,7 +326,7 @@ export const AdventskalenderHomeSection: React.FC = () => {
                     localStorage.setItem('fds_advent_visited', 'true');
                   } catch {}
                 }}
-                className="w-full sm:w-auto px-5 py-3 rounded-2xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer text-center"
+                className="w-full sm:w-auto px-5 py-3 rounded-2xl bg-[#344034] hover:bg-[#2a3429] text-white font-bold text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer text-center"
               >
                 <Calendar size={16} />
                 <span>Zum 24-Türchen-Kalender</span>
@@ -338,7 +337,7 @@ export const AdventskalenderHomeSection: React.FC = () => {
                 onClick={() => setIsPopupOpen(true)}
                 className="w-full sm:w-auto px-4 py-2.5 rounded-2xl bg-white hover:bg-stone-50 border border-[#E3E1D9] text-stone-900 font-semibold text-xs transition flex items-center justify-center gap-1.5 cursor-pointer shadow-2xs text-center"
               >
-                <Gift size={14} className="text-emerald-800" />
+                <Gift size={14} className="text-[#344034]" />
                 <span>Schnellvorschau (Pop-Up)</span>
               </button>
             </div>
@@ -349,11 +348,11 @@ export const AdventskalenderHomeSection: React.FC = () => {
             {ADVENT_PILLARS.map((pillar) => (
               <div
                 key={pillar.title}
-                className="p-4 rounded-2xl bg-white border border-[#E3E1D9] flex flex-col justify-between shadow-2xs"
+                className="p-4 rounded-2xl bg-white border border-[#E3E1D9] flex flex-col shadow-2xs"
               >
-                <div className="flex items-center justify-between mb-2">
-                  <span className="text-2xl">{pillar.emoji}</span>
-                  <span className="text-xl sm:text-2xl font-serif font-bold text-[#8A9A8A]">
+                <div className="flex items-center justify-between mb-3">
+                  <PillarIcon title={pillar.title} />
+                  <span className="text-xl sm:text-2xl font-serif font-bold text-[#344034]">
                     {pillar.count}
                   </span>
                 </div>

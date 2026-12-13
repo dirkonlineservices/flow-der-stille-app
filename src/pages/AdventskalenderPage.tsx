@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { PillarIcon } from '../lib/calmStyle';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
   Sparkles, Gift, Calendar, BookOpen, Heart,
@@ -287,7 +288,7 @@ export const AdventskalenderPage: React.FC = () => {
   if (checkingAdmin) {
     return (
       <div className="min-h-[60vh] flex items-center justify-center p-8 text-[#695C4D]">
-        <Loader2 className="w-6 h-6 animate-spin mr-2 text-[#8A9A8A]" />
+        <Loader2 className="w-6 h-6 animate-spin mr-2 text-[#4F614F]" />
         <span>Prüfe Berechtigung...</span>
       </div>
     );
@@ -323,7 +324,7 @@ export const AdventskalenderPage: React.FC = () => {
             <button
               type="button"
               onClick={() => setAdminTimeBypass(!adminTimeBypass)}
-              className="px-2.5 py-1 rounded-lg bg-[#8A9A8A] hover:bg-[#728372] text-white text-[11px] font-bold transition-colors cursor-pointer"
+              className="px-2.5 py-1 rounded-lg bg-[#4F614F] hover:bg-[#3F4F3F] text-white text-[11px] font-bold transition-colors cursor-pointer"
             >
               {adminTimeBypass ? 'Zeit-Sperre aktivieren' : 'Alle Türchen testen'}
             </button>
@@ -338,8 +339,8 @@ export const AdventskalenderPage: React.FC = () => {
 
         <div className="max-w-6xl mx-auto relative z-10 text-center space-y-4 sm:space-y-5">
           <div className="flex items-center justify-center">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold uppercase tracking-widest shadow-2xs">
-              <Sparkles className="w-3.5 h-3.5 text-emerald-800" />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EBEFE8] text-[#1F2A1F] border border-[#C9D1C6] text-xs font-bold uppercase tracking-widest shadow-2xs">
+              <Sparkles className="w-3.5 h-3.5 text-[#344034]" />
               <span>Kostenfrei | Dein Geschenk im Advent</span>
             </div>
           </div>
@@ -376,7 +377,7 @@ export const AdventskalenderPage: React.FC = () => {
           <div className="pt-4 sm:pt-6 max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 text-left">
             <div className="bg-white rounded-2xl border border-[#E3E1D9] p-4 sm:p-5 shadow-2xs">
               <div className="flex items-center gap-2 mb-2">
-                <span className="p-1.5 rounded-lg bg-emerald-100 text-emerald-900">
+                <span className="p-1.5 rounded-lg bg-[#EBEFE8] text-[#2A3429]">
                   <Unlock className="w-4 h-4" />
                 </span>
                 <h2 className="text-sm sm:text-base font-bold text-stone-950">
@@ -418,7 +419,7 @@ export const AdventskalenderPage: React.FC = () => {
       <section className="max-w-6xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-8 pb-4 sm:pb-6">
         <div className="mb-6 sm:mb-8 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
           <div>
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 block mb-1">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#344034] block mb-1">
               24 Tage Innehalten
             </span>
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-stone-950">
@@ -475,7 +476,7 @@ export const AdventskalenderPage: React.FC = () => {
                       title="Bereits geöffnet"
                       className="inline-flex items-center gap-1 text-[10px] font-bold text-[#4A563E]"
                     >
-                      <CheckCircle2 size={13} className="text-[#8A9A8A]" />
+                      <CheckCircle2 size={13} className="text-[#4F614F]" />
                     </span>
                   ) : isUnlocked ? (
                     <span title="Bereit zum Öffnen" className="text-white/90">
@@ -532,7 +533,7 @@ export const AdventskalenderPage: React.FC = () => {
         {/* ─── DIE 4 SÄULEN (HINTERGRUND-ÜBERSICHT) ──────────────────────────── */}
         <div className="mt-8 sm:mt-10 bg-white rounded-2xl sm:rounded-3xl border border-[#E3E1D9] p-5 sm:p-6 shadow-xs">
           <div className="text-center max-w-2xl mx-auto mb-5">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#8A9A8A] block mb-1">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#4F614F] block mb-1">
               Ganzheitliches Konzept
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#3D3B35]">
@@ -552,8 +553,8 @@ export const AdventskalenderPage: React.FC = () => {
               >
                 <div>
                   <div className="flex items-center justify-between mb-2">
-                    <span className="text-2xl">{pillar.emoji}</span>
-                    <span className="font-serif text-2xl font-bold text-[#8A9A8A]">
+                    <PillarIcon title={pillar.title} />
+                    <span className="font-serif text-2xl font-bold text-[#344034]">
                       {pillar.count}
                     </span>
                   </div>
@@ -570,7 +571,7 @@ export const AdventskalenderPage: React.FC = () => {
         </div>
 
         {/* ─── BRÜCKE ZU DEN RAUHNÄCHTEN (AB 24./25. DEZEMBER) ──────────────── */}
-        <div className="mt-6 sm:mt-8 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-[#8A9A8A]/25 via-[#F5F5F0] to-[#8A9A8A]/20 text-[#3D3B35] p-5 sm:p-6 md:p-8 border border-[#8A9A8A]/40 shadow-xs relative overflow-hidden">
+        <div className="mt-6 sm:mt-8 rounded-2xl sm:rounded-3xl bg-[#F5F5F0] bg-gradient-to-br from-[#8A9A8A]/25 via-[#F5F5F0] to-[#8A9A8A]/20 text-[#3D3B35] p-5 sm:p-6 md:p-8 border border-[#8A9A8A]/40 shadow-xs relative overflow-hidden">
           <div className="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-[#8A9A8A]/20 blur-3xl pointer-events-none" />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6 items-center relative z-10">
@@ -596,7 +597,7 @@ export const AdventskalenderPage: React.FC = () => {
               <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-1">
                 <Link
                   to="/hoerbuch/rauhnaechte"
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm transition-all shadow-md cursor-pointer text-center"
+                  className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#344034] hover:bg-[#2A3429] text-white font-bold text-sm transition-all shadow-md cursor-pointer text-center"
                 >
                   <BookOpen className="w-4 h-4 shrink-0" />
                   <span>Rauhnacht-Hörbuch entdecken</span>
@@ -606,7 +607,7 @@ export const AdventskalenderPage: React.FC = () => {
                   to="/ruhe-shop#product-fds_rauhnaechte"
                   className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-white hover:bg-stone-50 border border-[#E3E1D9] text-stone-950 font-semibold text-sm transition-colors cursor-pointer shadow-2xs text-center"
                 >
-                  <span>🔑 Express-Kauf im Ruhe-Shop (<span className="whitespace-nowrap font-bold">9,99&nbsp;€</span> • Kein Abo)</span>
+                  <span>Express-Kauf im Ruhe-Shop (<span className="whitespace-nowrap font-bold">9,99&nbsp;€</span> • Kein Abo)</span>
                 </Link>
               </div>
             </div>
@@ -620,15 +621,15 @@ export const AdventskalenderPage: React.FC = () => {
                   </span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#8A9A8A] shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-[#4F614F] shrink-0" />
                   12 ausführliche Kapitel für jede Nacht
                 </div>
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#8A9A8A] shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-[#4F614F] shrink-0" />
                   Reines Streaming im Web-Player und in der App
                 </div>
                 <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-[#8A9A8A] shrink-0" />
+                  <CheckCircle2 className="w-4 h-4 text-[#4F614F] shrink-0" />
                   Einmalkauf ohne Abo | Dauerhaft aktiv
                 </div>
               </div>
@@ -639,7 +640,7 @@ export const AdventskalenderPage: React.FC = () => {
         {/* ─── C. FAQ-AKKORDEON (HÄUFIGE FRAGEN) ─────────────────────────────── */}
         <div className="mt-8 sm:mt-10 bg-white rounded-2xl sm:rounded-3xl border border-[#E3E1D9] p-5 sm:p-7 shadow-xs">
           <div className="text-center max-w-2xl mx-auto mb-6">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#8A9A8A] block mb-1">
+            <span className="text-xs font-bold uppercase tracking-widest text-[#4F614F] block mb-1">
               Häufige Fragen
             </span>
             <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#3D3B35]">
@@ -732,12 +733,12 @@ export const AdventskalenderPage: React.FC = () => {
               >
                 {copiedLink ? (
                   <>
-                    <Check className="w-4 h-4 text-emerald-700" />
-                    <span className="text-emerald-800 font-bold">Link kopiert!</span>
+                    <Check className="w-4 h-4 text-[#3F4F3F]" />
+                    <span className="text-[#344034] font-bold">Link kopiert!</span>
                   </>
                 ) : (
                   <>
-                    <Copy className="w-4 h-4 text-emerald-800" />
+                    <Copy className="w-4 h-4 text-[#344034]" />
                     <span>Link kopieren</span>
                   </>
                 )}
@@ -749,9 +750,9 @@ export const AdventskalenderPage: React.FC = () => {
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 border border-[#25D366]/30 text-xs sm:text-sm font-semibold text-[#1B6F3E] transition-colors cursor-pointer shadow-2xs text-center"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#EBEFE8] hover:bg-[#D9E0D5] border border-[#C9D1C6] text-xs sm:text-sm font-semibold text-[#344034] transition-colors cursor-pointer shadow-2xs text-center"
               >
-                <MessageCircle className="w-4 h-4 text-[#25D366]" />
+                <MessageCircle className="w-4 h-4 text-[#344034]" />
                 <span>Per WhatsApp teilen</span>
               </a>
 
@@ -763,7 +764,7 @@ export const AdventskalenderPage: React.FC = () => {
                 )}`}
                 className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-stone-50 border border-[#E3E1D9] text-xs sm:text-sm font-semibold text-stone-900 transition-colors cursor-pointer shadow-2xs text-center"
               >
-                <Mail className="w-4 h-4 text-emerald-800" />
+                <Mail className="w-4 h-4 text-[#344034]" />
                 <span>Per E-Mail teilen</span>
               </a>
             </div>
@@ -837,7 +838,7 @@ export const AdventskalenderPage: React.FC = () => {
 
               <div className="rounded-2xl bg-white border border-[#E3E1D9] p-5 sm:p-6 shadow-xs space-y-2.5">
                 <div className="flex items-center gap-2 text-[#4A563E] text-xs font-bold uppercase tracking-wider">
-                  <Heart className="w-4 h-4 text-[#8A9A8A]" />
+                  <Heart className="w-4 h-4 text-[#4F614F]" />
                   {activeDay.practiceTitle}
                 </div>
                 <p className="text-sm sm:text-base text-[#3D3B35] leading-relaxed font-medium">
@@ -857,7 +858,7 @@ export const AdventskalenderPage: React.FC = () => {
                     />
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 text-[#4A563E] text-xs font-bold uppercase tracking-wider">
-                        <Gift className="w-4 h-4 text-[#8A9A8A]" />
+                        <Gift className="w-4 h-4 text-[#4F614F]" />
                         Kinderhörbuch · Geschenk für die Kleinen
                       </div>
                       <h4 className="font-serif text-lg font-bold text-[#3D3B35] mt-1 leading-snug">
@@ -876,7 +877,7 @@ export const AdventskalenderPage: React.FC = () => {
                   />
                   <Link
                     to="/hoerbuch/hoerbuch_sternenlichter"
-                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#8A9A8A] hover:bg-[#728372] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer shadow-xs"
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer shadow-xs"
                   >
                     <BookOpen className="w-4 h-4" />
                     Ganze Geschichte kostenlos anhören
@@ -905,7 +906,7 @@ export const AdventskalenderPage: React.FC = () => {
 
                   {raffleSuccess ? (
                     <div className="p-4 rounded-xl bg-white border border-[#8A9A8A] text-[#3D3B35] text-xs sm:text-sm font-medium flex items-start gap-2.5">
-                      <CheckCircle2 className="w-5 h-5 shrink-0 text-[#8A9A8A] mt-0.5" />
+                      <CheckCircle2 className="w-5 h-5 shrink-0 text-[#4F614F] mt-0.5" />
                       <span>{raffleSuccess}</span>
                     </div>
                   ) : (
@@ -937,9 +938,9 @@ export const AdventskalenderPage: React.FC = () => {
                         <button
                           type="submit"
                           disabled={raffleSubmitting}
-                          className="px-5 py-3 rounded-xl bg-[#8A9A8A] hover:bg-[#728372] text-white font-bold text-xs sm:text-sm transition-colors shrink-0 cursor-pointer shadow-xs"
+                          className="px-5 py-3 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white font-bold text-xs sm:text-sm transition-colors shrink-0 cursor-pointer shadow-xs"
                         >
-                          {raffleSubmitting ? 'Wird gesendet...' : '🎁 Jetzt im Lostopf sichern'}
+                          {raffleSubmitting ? 'Wird gesendet...' : 'Jetzt im Lostopf sichern'}
                         </button>
                       </div>
                       <label className="flex items-start gap-2.5 text-xs text-stone-800 leading-relaxed cursor-pointer">
@@ -1019,7 +1020,7 @@ export const AdventskalenderPage: React.FC = () => {
                   </div>
                   <Link
                     to="/meditation"
-                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#8A9A8A] hover:bg-[#728372] text-white text-xs font-bold transition-colors shrink-0 cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white text-xs font-bold transition-colors shrink-0 cursor-pointer"
                   >
                     <Volume2 className="w-3.5 h-3.5" />
                     Zu den Meditationen
@@ -1071,11 +1072,11 @@ export const AdventskalenderPage: React.FC = () => {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="w-14 h-14 rounded-2xl bg-[#8A9A8A]/20 text-[#4A563E] flex items-center justify-center mx-auto">
-              <Lock className="w-6 h-6 text-[#8A9A8A]" />
+              <Lock className="w-6 h-6 text-[#4F614F]" />
             </div>
 
             <div className="space-y-1.5">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#8A9A8A]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#4F614F]">
                 Noch etwas Geduld
               </span>
               <h3 className="font-serif text-2xl font-bold text-[#3D3B35]">
@@ -1094,7 +1095,7 @@ export const AdventskalenderPage: React.FC = () => {
               <button
                 type="button"
                 onClick={handleCloseModal}
-                className="w-full py-3 px-5 rounded-xl bg-[#8A9A8A] hover:bg-[#728372] text-white font-bold text-xs transition-colors cursor-pointer"
+                className="w-full py-3 px-5 rounded-xl bg-[#4F614F] hover:bg-[#3F4F3F] text-white font-bold text-xs transition-colors cursor-pointer"
               >
                 Verstanden und zurück zum Kalender
               </button>

@@ -34,11 +34,11 @@ export default function Recipes() {
 
   const getIcon = (type: string) => {
     switch (type) {
-      case 'Coffee': return <Coffee className="text-amber-500" />;
-      case 'Leaf': return <Leaf className="text-emerald-500" />;
-      case 'Utensils': return <Utensils className="text-blue-500" />;
-      case 'Droplets': return <Droplets className="text-cyan-500" />;
-      case 'Flame': return <Flame className="text-orange-500" />;
+      case 'Coffee': return <Coffee className="text-[#4F614F]" />;
+      case 'Leaf': return <Leaf className="text-[#4F614F]" />;
+      case 'Utensils': return <Utensils className="text-[#4F614F]" />;
+      case 'Droplets': return <Droplets className="text-[#4F614F]" />;
+      case 'Flame': return <Flame className="text-[#4F614F]" />;
       default: return <Utensils className="text-[var(--color-text-muted)]" />;
     }
   };

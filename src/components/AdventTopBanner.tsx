@@ -138,10 +138,10 @@ export const AdventTopBanner: React.FC = () => {
                 localStorage.setItem('fds_advent_visited', 'true');
               } catch {}
             }}
-            className="group inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-emerald-800 hover:bg-emerald-900 text-white font-medium text-xs sm:text-sm transition-all shadow-xs shrink-0 cursor-pointer active:scale-95"
+            className="group inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-[#344034] hover:bg-[#2A3429] text-white font-medium text-xs sm:text-sm transition-all shadow-xs shrink-0 cursor-pointer active:scale-95"
             title="Zum kostenfreien Adventskalender"
           >
-            <Sparkles className="w-4 h-4 text-amber-200 shrink-0" />
+            <Sparkles className="w-4 h-4 text-[#D9E0D5] shrink-0" />
             <span className="font-serif font-bold tracking-tight text-white">Adventskalender</span>
             <span className="text-white/60 text-xs">|</span>
             <span className="px-2 py-0.5 rounded-full bg-white/20 text-white font-bold text-xs tracking-wide">
@@ -155,8 +155,8 @@ export const AdventTopBanner: React.FC = () => {
           <div className="text-xs sm:text-sm text-stone-800 font-medium leading-normal flex items-center gap-1.5 flex-wrap justify-center">
             <span>Hallo <strong className="font-bold text-stone-950">{userName}</strong>!</span>
             {isSubscribed ? (
-              <span className="inline-flex items-center gap-1 text-emerald-800 font-semibold bg-emerald-100/90 px-2.5 py-0.5 rounded-full text-xs shadow-2xs">
-                <CheckCircle2 size={13} className="text-emerald-700" />
+              <span className="inline-flex items-center gap-1 text-[#344034] font-semibold bg-[#EBEFE8]/90 px-2.5 py-0.5 rounded-full text-xs shadow-2xs">
+                <CheckCircle2 size={13} className="text-[#3F4F3F]" />
                 Für tägliche Türchen vorgemerkt
               </span>
             ) : (
@@ -181,12 +181,12 @@ export const AdventTopBanner: React.FC = () => {
               onChange={(e) => setEmailInput(e.target.value)}
               placeholder="Deine E-Mail-Adresse..."
               required
-              className="px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs text-stone-950 placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-emerald-700 w-44 sm:w-52 shadow-2xs transition-all"
+              className="px-3.5 py-1.5 rounded-full bg-white border border-stone-300 text-xs text-stone-950 placeholder:text-stone-500 focus:outline-none focus:ring-2 focus:ring-[#3F4F3F] w-44 sm:w-52 shadow-2xs transition-all"
             />
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-3.5 sm:px-4 py-1.5 rounded-full bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 disabled:opacity-60 flex items-center gap-1.5 active:scale-95"
+              className="px-3.5 sm:px-4 py-1.5 rounded-full bg-[#344034] hover:bg-[#2A3429] text-white text-xs font-bold transition-all cursor-pointer shadow-xs shrink-0 disabled:opacity-60 flex items-center gap-1.5 active:scale-95"
             >
               {isSubmitting ? (
                 <Loader2 size={13} className="animate-spin" />
@@ -204,12 +204,12 @@ export const AdventTopBanner: React.FC = () => {
             type="button"
             onClick={handleQuickOptinForUser}
             disabled={isSubmitting}
-            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white hover:bg-stone-50 border border-emerald-700 text-emerald-900 text-xs font-bold transition-all shadow-2xs hover:shadow-xs cursor-pointer disabled:opacity-60 shrink-0"
+            className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white hover:bg-stone-50 border border-[#3F4F3F] text-[#2A3429] text-xs font-bold transition-all shadow-2xs hover:shadow-xs cursor-pointer disabled:opacity-60 shrink-0"
           >
             {isSubmitting ? (
               <Loader2 size={13} className="animate-spin" />
             ) : (
-              <Bell size={13} className="text-emerald-700" />
+              <Bell size={13} className="text-[#3F4F3F]" />
             )}
             <span>Erinnerung vormerken</span>
           </button>
@@ -217,7 +217,7 @@ export const AdventTopBanner: React.FC = () => {
 
         {/* Feedback-Meldung */}
         {feedbackMsg && (
-          <span className="text-xs text-emerald-800 font-semibold px-2.5 py-1 bg-emerald-100/90 rounded-full shadow-2xs">
+          <span className="text-xs text-[#344034] font-semibold px-2.5 py-1 bg-[#EBEFE8]/90 rounded-full shadow-2xs">
             {feedbackMsg}
           </span>
         )}
@@ -234,7 +234,7 @@ export const AdventTopBanner: React.FC = () => {
           className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white hover:bg-stone-50 text-stone-900 border border-stone-300 text-xs font-semibold transition-all cursor-pointer shadow-2xs hover:shadow-xs shrink-0"
         >
           <span>Zum Kalender</span>
-          <ArrowRight size={13} className="text-emerald-800" />
+          <ArrowRight size={13} className="text-[#344034]" />
         </Link>
 
         {/* Schließen-Button - mobil oben rechts, ab Tablet/Desktop mit sicherem Abstand im Inhaltsfluss */}

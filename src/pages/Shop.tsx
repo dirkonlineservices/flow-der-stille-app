@@ -42,7 +42,7 @@ export default function Shop() {
 
       <section>
         <h2 className="text-2xl font-serif text-[var(--color-text-main)] mb-6 flex items-center gap-2">
-          <ShieldCheck className="text-emerald-500" /> Geführte Meditationen
+          <ShieldCheck className="text-[#4F614F]" /> Geführte Meditationen
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {PRODUCTS.filter(p => p.category === 'meditation').map(product => (

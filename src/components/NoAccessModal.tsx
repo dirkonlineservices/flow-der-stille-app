@@ -39,7 +39,7 @@ export default function NoAccessModal({ isOpen, onClose, produktId, titel }: NoA
           <X size={20} />
         </button>
 
-        <div className="flex items-center justify-center w-14 h-14 bg-emerald-50 rounded-full mb-5 mx-auto text-emerald-900 border border-emerald-100">
+        <div className="flex items-center justify-center w-14 h-14 bg-[#F4F6F2] rounded-full mb-5 mx-auto text-[#2A3429] border border-[#EBEFE8]">
           <Lock size={26} />
         </div>
 

@@ -14,7 +14,7 @@ export default function Evening() {
           Zurück zur Startseite
         </Link>
         <h1 className="text-4xl md:text-5xl font-serif text-[var(--color-accent-primary)] mb-4 flex items-center gap-3">
-          <Moon className="w-10 h-10 text-indigo-400" />
+          <Moon className="w-10 h-10 text-[#5F6F5F]" />
           Abendliche Entspannung
         </h1>
         <p className="text-[var(--color-text-muted)] text-lg max-w-2xl leading-relaxed">
@@ -26,13 +26,13 @@ export default function Evening() {
         <EveningCard
           title="Schaffe die richtige Atmosphäre"
           desc="Zünde eine Kerze an, dimm das Licht und schalte Bildschirme mindestens eine Stunde vor dem Schlafengehen aus. Das sanfte Licht signalisiert dem Gehirn, dass es Zeit für Ruhe ist."
-          icon={<Flame className="w-6 h-6 text-amber-500" />}
+          icon={<Flame className="w-6 h-6 text-[#4F614F]" />}
           delay={0.1}
         />
         <EveningCard
           title="Tief durchatmen"
           desc="Nutze die Atemführung, um dein Nervensystem herunterzufahren. Die 4-7-8 Atemtechnik eignet sich besonders gut, um in den Schlaf zu gleiten."
-          icon={<Wind className="w-6 h-6 text-blue-400" />}
+          icon={<Wind className="w-6 h-6 text-[#5F6F5F]" />}
           linkTo="/exercises"
           linkText="Zur Atemübung"
           delay={0.2}
@@ -40,7 +40,7 @@ export default function Evening() {
         <EveningCard
           title="Meditation & Klänge"
           desc="Höre einer sanften Meditation oder beruhigenden Klängen zu, um Gedankenkreisen zu stoppen und den Geist auf Entspannung zu programmieren."
-          icon={<Headphones className="w-6 h-6 text-purple-400" />}
+          icon={<Headphones className="w-6 h-6 text-[#5F6F5F]" />}
           linkTo="/learn"
           linkText="Mehr erfahren"
           delay={0.3}

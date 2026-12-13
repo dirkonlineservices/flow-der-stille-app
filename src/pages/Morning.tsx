@@ -33,7 +33,7 @@ export default function Morning() {
           Zurück zur Startseite
         </Link>
         <h1 className="text-4xl md:text-5xl font-serif text-[var(--color-accent-primary)] mb-4 flex items-center gap-3">
-          <Sun className="w-10 h-10 text-amber-500" />
+          <Sun className="w-10 h-10 text-[#4F614F]" />
           Dein Morgenritual für mehr Klarheit
         </h1>
         <p className="text-[var(--color-text-muted)] text-lg max-w-2xl leading-relaxed">
@@ -45,7 +45,7 @@ export default function Morning() {
         <MorningCard
           title="Sanfte Vagus-Aktivierung"
           desc="Starte nicht mit Hektik. Zwei Minuten bewusste Bauchatmung direkt nach dem Aufstehen signalisieren deinem Gehirn Sicherheit und innere Ruhe."
-          icon={<Wind className="w-6 h-6 text-blue-400" />}
+          icon={<Wind className="w-6 h-6 text-[#5F6F5F]" />}
           linkTo="/exercises"
           linkText="Zur Atemübung"
           delay={0.1}
@@ -53,7 +53,7 @@ export default function Morning() {
         <MorningCard
           title="Tages-Intention setzen"
           desc="Nimm dir beim ersten Glas Wasser einen Moment Zeit: Welches Gefühl soll deinen heutigen Tag leiten? Setze deinen Fokus vor der ersten E-Mail."
-          icon={<Sparkles className="w-6 h-6 text-amber-500" />}
+          icon={<Sparkles className="w-6 h-6 text-[#4F614F]" />}
           linkTo="/premium?filter=Selbsthypnose"
           linkText="Fokus-Audio anhören"
           delay={0.2}
@@ -61,7 +61,7 @@ export default function Morning() {
         <MorningCard
           title="Geführte Morgen-Meditation"
           desc="Erlebe 5 Minuten geführte Aufmerksamkeit, um Gedanken zu ordnen und mit positiver Energie in den Tag zu starten."
-          icon={<Headphones className="w-6 h-6 text-emerald-500" />}
+          icon={<Headphones className="w-6 h-6 text-[#4F614F]" />}
           linkTo="/premium?filter=Meditation"
           linkText="Morgen-Meditation starten"
           delay={0.3}

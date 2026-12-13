@@ -145,7 +145,7 @@ export function ProductRating({
             {isCritical ? (
               <AlertTriangle size={15} className="text-amber-500" />
             ) : (
-              <Sparkles size={15} className="text-amber-400" />
+              <Sparkles size={15} className="text-[#5F6F5F]" />
             )}
             <span>Wie gefällt dir {getRatingSubject(kategorie, produktId)}?</span>
           </div>
@@ -200,7 +200,7 @@ export function ProductRating({
           )}
 
           {savedSuccess && (
-            <span className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 flex items-center gap-1 animate-fade-in whitespace-nowrap">
+            <span className="text-xs font-semibold text-[#4F614F] dark:text-[#8A9A8A] flex items-center gap-1 animate-fade-in whitespace-nowrap">
               <Check size={14} strokeWidth={2.5} /> Gespeichert &amp; Team benachrichtigt!
             </span>
           )}
@@ -212,7 +212,7 @@ export function ProductRating({
         <form onSubmit={handleCommentSubmit} className="mt-3.5 pt-3 border-t border-[var(--border)]/70 space-y-2">
           <label className="block text-xs font-medium text-[var(--text-main)]">
             {userRating && userRating <= 2 ? (
-              <span className="text-amber-700 dark:text-amber-300 font-semibold flex items-center gap-1">
+              <span className="text-[#3F4F3F] dark:text-[#C9D1C6] font-semibold flex items-center gap-1">
                 <AlertTriangle size={13} /> Was hat dir nicht gefallen oder was können wir verbessern?
               </span>
             ) : (
@@ -233,7 +233,7 @@ export function ProductRating({
             <button
               type="submit"
               disabled={isSubmitting}
-              className="px-3.5 py-1.5 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer disabled:opacity-50"
+              className="px-3.5 py-1.5 rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs font-semibold flex items-center gap-1.5 transition cursor-pointer disabled:opacity-50"
             >
               <Send size={12} />
               <span>Absenden</span>

@@ -544,7 +544,7 @@ export default function AdminUnlock() {
         </p>
         <Link
           to="/"
-          className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[var(--accent)] text-white text-xs font-semibold rounded-2xl hover:bg-[var(--accent-hover)] transition-all shadow-md"
+          className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[var(--accent)] text-[var(--on-accent)] text-xs font-semibold rounded-2xl hover:bg-[var(--accent-hover)] transition-all shadow-md"
         >
           <ArrowLeft size={16} />
           <span>Zurück zur Startseite</span>
@@ -868,7 +868,7 @@ export default function AdminUnlock() {
                             handleSelectUser(u);
                             setActiveTab('unlock');
                           }}
-                          className="px-3 py-1.5 bg-[var(--accent)]/10 hover:bg-[var(--accent)] text-[var(--accent)] hover:text-white rounded-xl text-xs font-semibold transition-all flex items-center gap-1 cursor-pointer shrink-0"
+                          className="px-3 py-1.5 bg-[var(--accent)]/10 hover:bg-[var(--accent)] text-[var(--accent)] hover:text-[var(--on-accent)] rounded-xl text-xs font-semibold transition-all flex items-center gap-1 cursor-pointer shrink-0"
                           title="Für diesen Nutzer ein Produkt freischalten"
                         >
                           <Gift size={13} />
@@ -970,7 +970,7 @@ export default function AdminUnlock() {
               <div className="p-4 bg-[var(--bg-alt)] rounded-2xl border border-[var(--accent)]/30 space-y-4">
                 <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                   <div className="flex items-center gap-3.5">
-                    <div className="w-12 h-12 rounded-2xl bg-[var(--accent)] text-white flex items-center justify-center shrink-0 shadow-sm">
+                    <div className="w-12 h-12 rounded-2xl bg-[var(--accent)] text-[var(--on-accent)] flex items-center justify-center shrink-0 shadow-sm">
                       <User size={22} />
                     </div>
                     <div>
@@ -1079,28 +1079,28 @@ export default function AdminUnlock() {
               <button
                 type="button"
                 onClick={() => selectCategoryProducts('meditation')}
-                className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-white border border-[var(--border)] text-xs font-medium transition-colors cursor-pointer"
+                className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-[var(--on-accent)] border border-[var(--border)] text-xs font-medium transition-colors cursor-pointer"
               >
                 🧘 Alle Meditationen
               </button>
               <button
                 type="button"
                 onClick={() => selectCategoryProducts('selbsthypnose')}
-                className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-white border border-[var(--border)] text-xs font-medium transition-colors cursor-pointer"
+                className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-[var(--on-accent)] border border-[var(--border)] text-xs font-medium transition-colors cursor-pointer"
               >
                 🧠 Alle Selbsthypnosen
               </button>
               <button
                 type="button"
                 onClick={() => selectCategoryProducts('hörbuch')}
-                className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-white border border-[var(--border)] text-xs font-medium transition-colors cursor-pointer"
+                className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-[var(--on-accent)] border border-[var(--border)] text-xs font-medium transition-colors cursor-pointer"
               >
                 📖 Hörbuch
               </button>
               <button
                 type="button"
                 onClick={selectAllUnownedProducts}
-                className="px-3 py-1.5 rounded-xl bg-[var(--accent)]/10 hover:bg-[var(--accent)] text-[var(--accent)] hover:text-white border border-[var(--accent)]/30 text-xs font-semibold transition-colors cursor-pointer"
+                className="px-3 py-1.5 rounded-xl bg-[var(--accent)]/10 hover:bg-[var(--accent)] text-[var(--accent)] hover:text-[var(--on-accent)] border border-[var(--accent)]/30 text-xs font-semibold transition-colors cursor-pointer"
               >
                 ✨ Alle verfügbaren
               </button>
@@ -1194,7 +1194,7 @@ export default function AdminUnlock() {
               <button
                 type="submit"
                 disabled={!selectedUser || selectedProductIds.length === 0 || isSubmitting}
-                className="w-full sm:w-auto px-8 py-4 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold rounded-2xl text-sm transition-all shadow-md hover:shadow-lg active:scale-98 flex items-center justify-center gap-2.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+                className="w-full sm:w-auto px-8 py-4 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold rounded-2xl text-sm transition-all shadow-md hover:shadow-lg active:scale-98 flex items-center justify-center gap-2.5 disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
               >
                 {isSubmitting ? (
                   <>

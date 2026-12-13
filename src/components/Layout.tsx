@@ -11,7 +11,7 @@ import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import { AdminTools } from './AdminTools';
-import { ProductDisclaimerTrigger } from './ProductDisclaimerTrigger';
+import { SiteFooter } from './SiteFooter';
 import { getSupabase } from '../lib/supabaseClient';
 import { getOfflineHoerproben } from '../lib/offlineProductsService';
 import { AppDownloadBanner } from './AppDownloadBanner';
@@ -125,7 +125,7 @@ export default function Layout() {
         {!user ? (
           <Link
             to="/login"
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-800 hover:bg-emerald-900 text-white text-xs sm:text-sm font-bold shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#344034] hover:bg-[#2A3429] text-white text-xs sm:text-sm font-bold shadow-md hover:shadow-lg active:scale-95 transition-all cursor-pointer"
             title="Jetzt anmelden oder registrieren"
           >
             <LogIn size={15} />
@@ -148,7 +148,7 @@ export default function Layout() {
             className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full bg-[var(--bg-card)]/90 backdrop-blur-md border border-[var(--border)] text-[var(--text-main)] text-xs font-semibold hover:border-[var(--accent)] hover:bg-[var(--bg-alt)] transition-all shadow-xs cursor-pointer"
             title="Flow der Stille App für iPhone und Android"
           >
-            <Smartphone size={15} className="shrink-0 text-emerald-900" />
+            <Smartphone size={15} className="shrink-0 text-[#2A3429]" />
             <span className="font-medium">App</span>
           </Link>
         )}
@@ -165,7 +165,7 @@ export default function Layout() {
           {!user ? (
             <Link
               to="/login"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-800 hover:bg-emerald-900 text-white text-xs font-bold shadow-xs active:scale-95 transition-all cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#344034] hover:bg-[#2A3429] text-white text-xs font-bold shadow-xs active:scale-95 transition-all cursor-pointer"
               title="Anmelden"
             >
               <LogIn size={13} />
@@ -177,7 +177,7 @@ export default function Layout() {
               className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-stone-100 border border-stone-300 text-stone-900 text-xs font-semibold cursor-pointer"
               title="Mein Bereich"
             >
-              <User size={13} className="text-emerald-800" />
+              <User size={13} className="text-[#344034]" />
               <span className="text-[11px]">Bereich</span>
             </Link>
           )}
@@ -269,45 +269,7 @@ export default function Layout() {
       )}
 
       {/* FOOTER */}
-      <footer className="w-full max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto px-4 md:px-8 mt-6 md:mt-8 pt-4 pb-[calc(4.25rem+env(safe-area-inset-bottom))] md:pb-6 border-t border-[var(--border)] flex flex-wrap items-center justify-center gap-x-6 gap-y-2 transition-all duration-300">
-        {[
-          { to: '/contact', label: 'Kontakt', isButton: true },
-          { to: '/ueber-uns', label: 'Über uns' },
-          { to: '/adventskalender', label: '🎄 Adventskalender' },
-          { to: '/klangproben', label: 'Klangproben' },
-          { to: '/app', label: 'App für iPhone und Android' },
-          { to: '/faq', label: 'FAQ' },
-          { to: '/impressum', label: 'Impressum' },
-          { to: '/datenschutz', label: 'Datenschutz' },
-          { to: '/agb', label: 'AGB' },
-          { to: '/versand', label: 'Versand und Lieferung' },
-          { to: '/rueckgaberichtlinie', label: 'Rückgaberichtlinie' },
-          { to: '/rechtliches', label: 'Rechtliches' },
-          { to: '/online-widerruf', label: 'Online-Widerruf' },
-          { to: '/konto-loeschen', label: 'Konto löschen' }
-        ].map((link) => (
-          link.isButton ? (
-            <Link
-              key={link.to}
-              to={link.to}
-              onClick={() => handleMenuClick(link.label)}
-              className="px-3 py-1 rounded-lg bg-[var(--accent)] text-white text-[11px] uppercase tracking-wider font-semibold hover:opacity-90 transition-opacity whitespace-nowrap shadow-xs"
-            >
-              {link.label}
-            </Link>
-          ) : (
-            <Link 
-              key={link.to} 
-              to={link.to} 
-              onClick={() => handleMenuClick(link.label)}
-              className="text-[11px] uppercase tracking-wider font-semibold text-[var(--text-muted)] hover:text-[var(--text-main)] transition-colors whitespace-nowrap"
-            >
-              {link.label}
-            </Link>
-          )
-        ))}
-        <ProductDisclaimerTrigger />
-      </footer>
+      <SiteFooter isNativeApp={isNativeApp} onLinkClick={handleMenuClick} />
 
       {/* Slide-Up Menü (Drawer) für Mobil & Desktop "Mehr" */}
       <AnimatePresence>
@@ -410,7 +372,7 @@ export default function Layout() {
                   onClick={() => handleMenuClick('Adventskalender')}
                   className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--bg-card)] border border-[#8A9A8A]/50 hover:border-[#8A9A8A] transition-all text-left shadow-xs group"
                 >
-                  <div className="w-11 h-11 rounded-xl bg-[#8A9A8A]/15 text-[#8A9A8A] flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+                  <div className="w-11 h-11 rounded-xl bg-[#8A9A8A]/15 text-[var(--accent)] flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
                     <Gift size={22} />
                   </div>
                   <div>
@@ -424,9 +386,9 @@ export default function Layout() {
                   <Link
                     to="/klangproben"
                     onClick={() => handleMenuClick('Klangproben')}
-                    className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-amber-400 transition-all text-left shadow-xs group"
+                    className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[#8A9A8A] transition-all text-left shadow-xs group"
                   >
-                    <div className="w-11 h-11 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+                    <div className="w-11 h-11 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
                       <Headphones size={22} />
                     </div>
                     <div>
@@ -465,7 +427,7 @@ export default function Layout() {
                   <div>
                     <div className="font-semibold text-sm text-[var(--text-main)] flex items-center gap-1.5">
                       <span>Hörbücher</span>
-                      <span className="text-[9px] bg-[var(--accent)] text-white font-bold px-1.5 py-0.5 rounded-full uppercase">Neu</span>
+                      <span className="text-[9px] bg-[var(--accent)] text-[var(--on-accent)] font-bold px-1.5 py-0.5 rounded-full uppercase">Neu</span>
                     </div>
                     <div className="text-xs text-[var(--text-muted)]">Die Hörbuch-Welt von Flow der Stille</div>
                   </div>
@@ -476,19 +438,19 @@ export default function Layout() {
                   <Link
                     to="/admin"
                     onClick={() => handleMenuClick('Admin-Bereich')}
-                    className="flex items-center gap-4 p-4 rounded-2xl bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-300 dark:border-emerald-700/60 hover:border-emerald-500 transition-all text-left shadow-xs group sm:col-span-2 cursor-pointer"
+                    className="flex items-center gap-4 p-4 rounded-2xl bg-[#F4F6F2]/80 dark:bg-[#1F2A1F]/40 border border-[#C9D1C6] dark:border-[#3F4F3F]/60 hover:border-[#5F6F5F] transition-all text-left shadow-xs group sm:col-span-2 cursor-pointer"
                   >
-                    <div className="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center group-hover:scale-105 transition-transform shrink-0 shadow-xs">
+                    <div className="w-11 h-11 rounded-xl bg-[#4F614F] text-white flex items-center justify-center group-hover:scale-105 transition-transform shrink-0 shadow-xs">
                       <ShieldCheck size={22} />
                     </div>
                     <div className="flex-1">
-                      <div className="font-semibold text-sm text-emerald-800 dark:text-emerald-300 flex items-center gap-2">
+                      <div className="font-semibold text-sm text-[#344034] dark:text-[#C9D1C6] flex items-center gap-2">
                         <span>Admin-Bereich</span>
-                        <span className="text-[10px] bg-emerald-600 text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Admin</span>
+                        <span className="text-[10px] bg-[#4F614F] text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Admin</span>
                       </div>
-                      <div className="text-xs text-emerald-700/80 dark:text-emerald-400/80">Produkte freischalten & Benutzerrechte verwalten</div>
+                      <div className="text-xs text-[#3F4F3F]/80 dark:text-[#8A9A8A]/80">Produkte freischalten & Benutzerrechte verwalten</div>
                     </div>
-                    <div className="text-emerald-600 dark:text-emerald-400 font-semibold text-xs pr-1">
+                    <div className="text-[#4F614F] dark:text-[#8A9A8A] font-semibold text-xs pr-1">
                       Öffnen →
                     </div>
                   </Link>
@@ -515,7 +477,7 @@ export default function Layout() {
                   <Link
                     to="/login"
                     onClick={() => handleMenuClick('Anmelden / Profil')}
-                    className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--accent)] text-white transition-all text-left shadow-md group sm:col-span-2 hover:opacity-95"
+                    className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--accent)] text-[var(--on-accent)] transition-all text-left shadow-md group sm:col-span-2 hover:opacity-95"
                   >
                     <div className="w-11 h-11 rounded-xl bg-white/20 text-white flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
                       <LogIn size={22} />

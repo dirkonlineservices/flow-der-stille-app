@@ -40,7 +40,7 @@ export default function SmartAppBanner() {
 
       {/* App Icon + Info */}
       <div className="flex items-center gap-2.5 min-w-0 flex-1">
-        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden bg-emerald-50 dark:bg-stone-800 border border-[var(--border)] shrink-0 flex items-center justify-center p-1 shadow-2xs">
+        <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden bg-[#F4F6F2] dark:bg-stone-800 border border-[var(--border)] shrink-0 flex items-center justify-center p-1 shadow-2xs">
           <img
             src="/logo-transparent.png"
             alt="Flow der Stille App Icon"
@@ -53,10 +53,10 @@ export default function SmartAppBanner() {
         <div className="min-w-0 flex-1">
           <div className="font-bold text-xs sm:text-sm truncate leading-tight flex items-center gap-2">
             <span>Flow der Stille: Innere Ruhe</span>
-            <span className="text-[10px] bg-emerald-600/15 text-emerald-700 dark:text-emerald-400 font-semibold px-2 py-0.5 rounded-full hidden sm:inline">{isIOS ? 'iPhone App' : 'App'}</span>
+            <span className="text-[10px] bg-[#4F614F]/15 text-[#3F4F3F] dark:text-[#8A9A8A] font-semibold px-2 py-0.5 rounded-full hidden sm:inline">{isIOS ? 'iPhone App' : 'App'}</span>
           </div>
           <div className="flex flex-wrap items-center gap-1.5 text-[10px] sm:text-xs text-[var(--text-muted)] mt-0.5">
-            <div className="flex items-center text-amber-500 shrink-0">
+            <div className="flex items-center text-[#4F614F] shrink-0">
               <Star size={11} className="fill-amber-400 text-amber-400" />
               <span className="ml-0.5 font-bold text-[10px]">5.0</span>
             </div>
@@ -72,7 +72,7 @@ export default function SmartAppBanner() {
         target="_blank"
         rel="noopener noreferrer"
         onClick={handleDownloadClick}
-        className="px-4 py-2 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs shadow-xs active:scale-95 transition-all shrink-0 flex items-center gap-1 cursor-pointer whitespace-nowrap"
+        className="px-4 py-2 rounded-full bg-[#3F4F3F] hover:bg-[#344034] text-white font-bold text-xs shadow-xs active:scale-95 transition-all shrink-0 flex items-center gap-1 cursor-pointer whitespace-nowrap"
       >
         <span>APP HERUNTERLADEN</span>
       </a>

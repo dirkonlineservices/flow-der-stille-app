@@ -182,9 +182,9 @@ export default function AuthCallback() {
         {isSuccess && (
           <a
             href="app.flowderstille.de://auth/callback"
-            className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-xl bg-[var(--accent)] text-white text-sm font-semibold shadow-sm hover:opacity-90 transition-opacity mt-2"
+            className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-xl bg-[var(--accent)] text-[var(--on-accent)] text-sm font-semibold shadow-sm hover:opacity-90 transition-opacity mt-2"
           >
-            📱 Zurück in die Flow der Stille App wechseln
+            Zurück in die Flow der Stille App wechseln
           </a>
         )}
       </div>

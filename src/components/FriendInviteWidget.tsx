@@ -55,7 +55,7 @@ export const FriendInviteWidget: React.FC = () => {
   const handleCopyLink = () => {
     navigator.clipboard.writeText(referralLink);
     setCopiedLink(true);
-    triggerToast('Empfehlungs-Link in Zwischenablage kopiert! 📋');
+    triggerToast('Empfehlungs-Link in Zwischenablage kopiert!');
     setTimeout(() => setCopiedLink(false), 3000);
 
     if (typeof window !== 'undefined' && (window as any).dataLayer) {
@@ -70,7 +70,7 @@ export const FriendInviteWidget: React.FC = () => {
   const handleCopyStoryText = () => {
     navigator.clipboard.writeText(storyText);
     setCopiedStory(true);
-    triggerToast('Story-Text kopiert! Bereit für Instagram oder TikTok 🎬');
+    triggerToast('Story-Text kopiert! Bereit für Instagram oder TikTok');
     setTimeout(() => setCopiedStory(false), 3000);
   };
 
@@ -340,7 +340,7 @@ export const FriendInviteWidget: React.FC = () => {
       {/* Reel & Story Vorlage Section */}
       <div className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-3xl p-6 md:p-8 shadow-sm text-[var(--color-text-main)]">
         <div className="flex items-center gap-3 mb-3">
-          <div className="w-10 h-10 rounded-2xl bg-amber-500/15 text-amber-600 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] flex items-center justify-center">
             <Video size={20} />
           </div>
           <div>
@@ -369,7 +369,7 @@ export const FriendInviteWidget: React.FC = () => {
       {/* Recommendations Section */}
       <div className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-3xl p-6 md:p-8 shadow-sm text-[var(--color-text-main)]">
         <div className="flex items-center gap-3 mb-4">
-          <div className="w-10 h-10 rounded-2xl bg-rose-500/15 text-rose-600 flex items-center justify-center">
+          <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] flex items-center justify-center">
             <Heart size={20} />
           </div>
           <h3 className="text-lg font-serif font-medium">

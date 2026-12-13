@@ -65,17 +65,17 @@ export function RauhnaechtePreviewModal() {
             <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950 leading-tight">
               Yggdrasils Atem
             </h3>
-            <p className="text-xs sm:text-sm text-emerald-900 font-semibold">
+            <p className="text-xs sm:text-sm text-[#2A3429] font-semibold">
               12 Rauhnächte auf der Schwelle
             </p>
             <div className="flex flex-wrap gap-2 justify-center sm:justify-start pt-1 text-[11px] text-stone-600">
               <span className="inline-flex items-center gap-1 font-medium">
-                <Moon size={11} className="text-emerald-700" />
+                <Moon size={11} className="text-[#3F4F3F]" />
                 <span>Auftakt: 21. Dezember</span>
               </span>
               <span>•</span>
               <span className="inline-flex items-center gap-1 font-medium">
-                <BookOpen size={11} className="text-emerald-700" />
+                <BookOpen size={11} className="text-[#3F4F3F]" />
                 <span>13 Meditationen</span>
               </span>
             </div>
@@ -91,7 +91,7 @@ export function RauhnaechtePreviewModal() {
           <Link
             to="/hoerbuch/rauhnaechte"
             onClick={handleClose}
-            className="flex-1 py-3 px-5 rounded-2xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs sm:text-sm text-center transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer"
+            className="flex-1 py-3 px-5 rounded-2xl bg-[#344034] hover:bg-[#2A3429] text-white font-bold text-xs sm:text-sm text-center transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer"
           >
             <span>Zur Vorschau und Vorabkauf</span>
             <ArrowRight size={15} />

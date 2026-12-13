@@ -137,7 +137,7 @@ export function AdminSecurityLock({ onUnlock, adminName }: AdminSecurityLockProp
 
         <button
           type="submit"
-          className="w-full py-3.5 px-5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold rounded-2xl text-sm transition-all shadow-md active:scale-98 flex items-center justify-center gap-2 cursor-pointer mt-3"
+          className="w-full py-3.5 px-5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold rounded-2xl text-sm transition-all shadow-md active:scale-98 flex items-center justify-center gap-2 cursor-pointer mt-3"
         >
           <Key size={16} />
           <span>Admin-Bereich entsperren</span>

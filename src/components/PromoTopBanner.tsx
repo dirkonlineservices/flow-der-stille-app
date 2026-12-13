@@ -40,7 +40,7 @@ export const PromoTopBanner: React.FC = () => {
       className="relative z-20 w-full bg-stone-950 text-white border-b border-stone-800"
     >
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-8 md:pr-56 py-2.5 relative flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center">
-        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-300 text-stone-950 font-bold text-xs sm:text-sm shrink-0">
+        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#C9D1C6] text-stone-950 font-bold text-xs sm:text-sm shrink-0">
           <Tag size={14} className="shrink-0" />
           <span>{promo.title}</span>
           <span aria-hidden="true">|</span>

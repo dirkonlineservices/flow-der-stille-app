@@ -120,7 +120,7 @@ export function OfflineDownloadButton({
             setShowConfirmDelete(!showConfirmDelete);
           }}
           title="Offline verfügbar (Flugmodus) – Klick zum Entfernen"
-          className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-semibold hover:bg-red-500/15 hover:text-red-600 transition-all cursor-pointer"
+          className="flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#8A9A8A] text-xs font-semibold hover:bg-red-500/15 hover:text-red-600 transition-all cursor-pointer"
         >
           <CheckCircle2 size={13} />
           <span>Offline</span>
@@ -161,9 +161,9 @@ export function OfflineDownloadButton({
         </div>
       ) : isCached ? (
         <div className="flex flex-col gap-1.5">
-          <div className="flex items-center justify-between gap-2 p-2.5 sm:p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300">
+          <div className="flex items-center justify-between gap-2 p-2.5 sm:p-3 rounded-xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/30 text-[#3F4F3F] dark:text-[#C9D1C6]">
             <div className="flex items-center gap-2 text-xs font-medium">
-              <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
+              <CheckCircle2 size={16} className="text-[#4F614F] shrink-0" />
               <div>
                 <span className="font-semibold block">Offline verfügbar (Flugmodus-bereit)</span>
                 <span className="text-[11px] opacity-80 flex items-center gap-1 mt-0.5">
@@ -174,7 +174,7 @@ export function OfflineDownloadButton({
 
             <button
               onClick={() => setShowConfirmDelete(!showConfirmDelete)}
-              className="p-1.5 rounded-lg text-emerald-700 dark:text-emerald-300 hover:bg-emerald-500/20 transition-colors cursor-pointer shrink-0"
+              className="p-1.5 rounded-lg text-[#3F4F3F] dark:text-[#C9D1C6] hover:bg-[#5F6F5F]/20 transition-colors cursor-pointer shrink-0"
               title="Aus Offline-Speicher entfernen"
             >
               <Trash2 size={14} />

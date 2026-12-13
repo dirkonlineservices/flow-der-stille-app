@@ -73,13 +73,13 @@ export default function ForgotPassword() {
           <motion.div 
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="p-6 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 rounded-2xl border border-emerald-200 dark:border-emerald-800/50 text-center space-y-4 shadow-sm"
+            className="p-6 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#2A3429] dark:text-[#D9E0D5] rounded-2xl border border-[#D9E0D5] dark:border-[#344034]/50 text-center space-y-4 shadow-sm"
           >
-            <CheckCircle2 size={32} className="text-emerald-600 dark:text-emerald-400 mx-auto" />
+            <CheckCircle2 size={32} className="text-[#4F614F] dark:text-[#8A9A8A] mx-auto" />
             <p className="text-xs sm:text-sm leading-relaxed">{message}</p>
             <Link
               to="/login"
-              className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-400 hover:underline pt-2"
+              className="inline-flex items-center justify-center gap-1.5 text-xs font-semibold text-[#3F4F3F] dark:text-[#8A9A8A] hover:underline pt-2"
             >
               <ArrowLeft size={14} />
               <span>Zurück zum Login</span>
@@ -107,7 +107,7 @@ export default function ForgotPassword() {
             <button
               type="submit"
               disabled={loading}
-              className="w-full py-4 flex items-center justify-center gap-2 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white rounded-full font-semibold transition-all shadow-md active:scale-98 disabled:opacity-50 disabled:cursor-not-allowed mt-6 cursor-pointer"
+              className="w-full py-4 flex items-center justify-center gap-2 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] rounded-full font-semibold transition-all shadow-md active:scale-98 disabled:opacity-50 disabled:cursor-not-allowed mt-6 cursor-pointer"
             >
               {loading ? (
                 <>

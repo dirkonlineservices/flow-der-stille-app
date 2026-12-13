@@ -41,8 +41,8 @@ export const LisaVoiceVideo: React.FC = () => {
               className="w-full h-full object-cover"
             />
             <span className="absolute inset-0 bg-black/20 group-hover:bg-black/30 transition-colors" />
-            <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full bg-white/95 text-emerald-900 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
-              <Play size={24} className="fill-emerald-900 ml-1" />
+            <span className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-14 h-14 rounded-full bg-white/95 text-[#2A3429] flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+              <Play size={24} className="fill-[#2A3429] ml-1" />
             </span>
             <span className="absolute bottom-2 left-2 px-2 py-0.5 rounded-full bg-black/60 text-white text-[11px] font-semibold">
               0:20
@@ -52,7 +52,7 @@ export const LisaVoiceVideo: React.FC = () => {
       </div>
 
       <div className="flex-1 min-w-0 flex flex-col justify-center text-center sm:text-left">
-        <span className="inline-flex items-center gap-1.5 self-center sm:self-start px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-900 text-[11px] font-bold uppercase tracking-wider mb-2">
+        <span className="inline-flex items-center gap-1.5 self-center sm:self-start px-2.5 py-0.5 rounded-full border border-[#C9D1C6] text-[#344034] text-xs font-medium mb-2">
           <Mic size={12} />
           Echte Stimme, keine KI
         </span>

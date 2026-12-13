@@ -33,8 +33,8 @@ export default function DisclaimerModal({ isOpen, onAccepted }: DisclaimerModalP
         <div className="absolute top-0 left-0 right-0 h-1.5 bg-[var(--accent)]" />
 
         <div className="flex items-center gap-3 mb-6">
-          <div className="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center shrink-0">
-            <ShieldAlert className="w-6 h-6 text-emerald-800" />
+          <div className="w-12 h-12 rounded-xl bg-[#F4F6F2] border border-[#D9E0D5] flex items-center justify-center shrink-0">
+            <ShieldAlert className="w-6 h-6 text-[#344034]" />
           </div>
           <div>
             <h2 className="text-2xl sm:text-3xl font-serif font-bold tracking-tight text-stone-950" style={{ fontFamily: "'Cormorant Garamond', serif" }}>
@@ -87,7 +87,7 @@ export default function DisclaimerModal({ isOpen, onAccepted }: DisclaimerModalP
             disabled={!isChecked}
             className={`w-full py-3.5 px-6 rounded-xl font-medium text-sm transition-all duration-200 flex items-center justify-center gap-2 ${
               isChecked 
-                ? 'bg-[var(--accent)] text-white hover:opacity-95 shadow-md cursor-pointer' 
+                ? 'bg-[var(--accent)] text-[var(--on-accent)] hover:opacity-95 shadow-md cursor-pointer' 
                 : 'bg-[var(--bg-alt)] text-[var(--text-muted)] opacity-50 cursor-not-allowed border border-[var(--border)]'
             }`}
           >

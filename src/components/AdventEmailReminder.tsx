@@ -81,7 +81,7 @@ export const AdventEmailReminder: React.FC<AdventEmailReminderProps> = ({
       <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-[#C8A96E]/20 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative z-10 max-w-2xl mx-auto text-center space-y-4">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-950 text-xs font-bold uppercase tracking-widest">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EBEFE8] border border-[#C9D1C6] text-[#1F2A1F] text-xs font-bold uppercase tracking-widest">
           <Bell className="w-3.5 h-3.5" />
           <span>Tägliche Advents-Begleitung</span>
         </div>
@@ -98,7 +98,7 @@ export const AdventEmailReminder: React.FC<AdventEmailReminderProps> = ({
 
         {status?.type === 'success' ? (
           <div className="p-5 rounded-2xl bg-white border border-[#8A9A8A] text-[#3D3B35] text-sm leading-relaxed text-left flex items-start gap-3 mt-6 shadow-xs">
-            <CheckCircle2 className="w-5 h-5 text-[#8A9A8A] shrink-0 mt-0.5" />
+            <CheckCircle2 className="w-5 h-5 text-[#4F614F] shrink-0 mt-0.5" />
             <div>
               <div className="font-bold text-[#3D3B35] mb-1">Vielen Dank für dein Vertrauen!</div>
               <div className="text-[#695C4D]">{status.message}</div>
@@ -108,7 +108,7 @@ export const AdventEmailReminder: React.FC<AdventEmailReminderProps> = ({
           <form onSubmit={handleSubmit} className="mt-6 space-y-3">
             <div className="flex flex-col sm:flex-row gap-2.5 max-w-xl mx-auto">
               <div className="relative flex-1">
-                <Mail className="w-4 h-4 text-[#8A9A8A] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+                <Mail className="w-4 h-4 text-[#4F614F] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <input
                   type="email"
                   value={email}
@@ -123,7 +123,7 @@ export const AdventEmailReminder: React.FC<AdventEmailReminderProps> = ({
               <button
                 type="submit"
                 disabled={submitting}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#8A9A8A] hover:bg-[#728372] disabled:opacity-60 text-white font-bold text-sm transition-all shadow-md shrink-0 cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-[#4F614F] hover:bg-[#3F4F3F] disabled:opacity-60 text-white font-bold text-sm transition-all shadow-md shrink-0 cursor-pointer"
               >
                 {submitting ? (
                   <>
@@ -148,15 +148,15 @@ export const AdventEmailReminder: React.FC<AdventEmailReminderProps> = ({
 
             <div className="pt-2 flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-[11px] text-[#695C4D]">
               <span className="inline-flex items-center gap-1">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#8A9A8A]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#4F614F]" />
                 100 % werbefrei und DSGVO-konform
               </span>
               <span className="inline-flex items-center gap-1">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#8A9A8A]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#4F614F]" />
                 Double-Opt-In Bestätigung
               </span>
               <span className="inline-flex items-center gap-1">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#8A9A8A]" />
+                <ShieldCheck className="w-3.5 h-3.5 text-[#4F614F]" />
                 Jederzeit mit einem Klick abmeldbar
               </span>
             </div>

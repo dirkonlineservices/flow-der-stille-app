@@ -28,7 +28,7 @@ const NotFound = () => {
       </h1>
       <button
         onClick={handleReturnHome}
-        className="px-6 py-3 bg-[var(--accent)] text-white rounded-full font-medium transition-all hover:bg-[var(--accent-hover)]"
+        className="px-6 py-3 bg-[var(--accent)] text-[var(--on-accent)] rounded-full font-medium transition-all hover:bg-[var(--accent-hover)]"
       >
         Zurück zur Startseite
       </button>

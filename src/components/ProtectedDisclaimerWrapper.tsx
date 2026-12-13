@@ -33,7 +33,7 @@ export const ProtectedDisclaimerWrapper: React.FC<ProtectedAreaProps> = ({ child
             onClick={acceptDisclaimer}
             style={{
               width: '100%', padding: '0.75rem', borderRadius: '14px', background: 'var(--accent)',
-              color: '#ffffff', border: 'none', fontWeight: 600, fontSize: '0.875rem', cursor: 'pointer'
+              color: 'var(--on-accent)', border: 'none', fontWeight: 600, fontSize: '0.875rem', cursor: 'pointer'
             }}
           >
             Ich habe den Hinweis gelesen und stimme der Nutzung auf eigene Verantwortung zu.

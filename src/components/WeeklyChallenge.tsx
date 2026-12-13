@@ -160,13 +160,13 @@ export default function WeeklyChallenge() {
         {/* Header mit Woche & Level */}
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-2">
-            <Trophy size={18} className="text-emerald-700 dark:text-emerald-400" />
-            <span className="text-xs font-bold uppercase tracking-widest text-emerald-800 dark:text-emerald-300">
+            <Trophy size={18} className="text-[#3F4F3F] dark:text-[#8A9A8A]" />
+            <span className="text-xs font-bold uppercase tracking-widest text-[#344034] dark:text-[#C9D1C6]">
               Woche {currentTaskIndex + 1} von 52
             </span>
           </div>
           {user && (
-            <div className="text-xs uppercase font-bold text-white bg-emerald-800 dark:bg-emerald-700 px-3 py-1 rounded-full border border-emerald-900/30 shadow-xs flex items-center gap-1.5">
+            <div className="text-xs uppercase font-bold text-white bg-[#344034] dark:bg-[#3F4F3F] px-3 py-1 rounded-full border border-[#2A3429]/30 shadow-xs flex items-center gap-1.5">
               <span>Level {currentTaskIndex + 1}</span>
             </div>
           )}
@@ -183,13 +183,13 @@ export default function WeeklyChallenge() {
         {/* Tipps Section */}
         <div className="bg-[var(--color-bg-card)] rounded-2xl p-4 sm:p-5 border-2 border-[var(--color-border-main)] mb-6 shadow-sm">
           <div className="flex items-center gap-2 mb-3">
-            <Lightbulb size={17} className="text-amber-600 dark:text-amber-400" />
-            <h4 className="text-xs sm:text-sm uppercase tracking-wider font-bold text-emerald-900 dark:text-emerald-200">Schritt-für-Schritt Fokus</h4>
+            <Lightbulb size={17} className="text-[#4F614F] dark:text-[#8A9A8A]" />
+            <h4 className="text-xs sm:text-sm uppercase tracking-wider font-bold text-[#2A3429] dark:text-[#D9E0D5]">Schritt-für-Schritt Fokus</h4>
           </div>
           <ul className="space-y-2.5">
             {task.tips.map((tip, idx) => (
               <li key={idx} className="text-xs sm:text-sm text-[var(--color-text-main)] flex items-start gap-2.5 leading-relaxed font-medium">
-                <span className="w-2 h-2 rounded-full bg-emerald-700 dark:bg-emerald-400 mt-1.5 shrink-0" />
+                <span className="w-2 h-2 rounded-full bg-[#3F4F3F] dark:bg-[#8A9A8A] mt-1.5 shrink-0" />
                 <span>{tip}</span>
               </li>
             ))}
@@ -222,17 +222,17 @@ export default function WeeklyChallenge() {
                 <motion.div 
                   initial={{ opacity: 0, y: 4 }}
                   animate={{ opacity: 1, y: 0 }}
-                  className="p-4 sm:p-5 bg-white dark:bg-stone-900 border-2 border-emerald-600 dark:border-emerald-500 rounded-2xl text-xs sm:text-sm text-[var(--color-text-main)] flex items-start gap-3.5 shadow-sm"
+                  className="p-4 sm:p-5 bg-white dark:bg-stone-900 border-2 border-[#4F614F] dark:border-[#5F6F5F] rounded-2xl text-xs sm:text-sm text-[var(--color-text-main)] flex items-start gap-3.5 shadow-sm"
                 >
-                  <div className="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                  <div className="w-9 h-9 rounded-xl bg-[#3F4F3F] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
                     <Sparkles size={18} />
                   </div>
                   <div className="leading-relaxed">
-                    <strong className="text-emerald-900 dark:text-emerald-100 font-bold block text-sm sm:text-base mb-1">
-                      3 Wiederholungen gemeistert! ✨
+                    <strong className="text-[#2A3429] dark:text-[#EBEFE8] font-bold block text-sm sm:text-base mb-1">
+                      3 Wiederholungen gemeistert!
                     </strong>
                     <p className="text-stone-700 dark:text-stone-300 text-xs sm:text-sm leading-relaxed">
-                      Noch <strong className="text-emerald-800 dark:text-emerald-300 font-bold">{daysRemaining} {daysRemaining === 1 ? 'Tag' : 'Tage'} Reifezeit</strong> bis Woche {currentTaskIndex + 2}. Vertiefe die Übung gern weiterhin in deinem eigenen Rhythmus!
+                      Noch <strong className="text-[#344034] dark:text-[#C9D1C6] font-bold">{daysRemaining} {daysRemaining === 1 ? 'Tag' : 'Tage'} Reifezeit</strong> bis Woche {currentTaskIndex + 2}. Vertiefe die Übung gern weiterhin in deinem eigenen Rhythmus!
                     </p>
                   </div>
                 </motion.div>
@@ -243,14 +243,14 @@ export default function WeeklyChallenge() {
                 <motion.div 
                   initial={{ opacity: 0, scale: 0.98 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  className="p-4 sm:p-5 bg-white dark:bg-stone-900 border-2 border-emerald-600 dark:border-emerald-500 rounded-2xl text-xs sm:text-sm flex items-start gap-3.5 shadow-sm"
+                  className="p-4 sm:p-5 bg-white dark:bg-stone-900 border-2 border-[#4F614F] dark:border-[#5F6F5F] rounded-2xl text-xs sm:text-sm flex items-start gap-3.5 shadow-sm"
                 >
-                  <div className="w-9 h-9 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
+                  <div className="w-9 h-9 rounded-xl bg-[#3F4F3F] text-white flex items-center justify-center shrink-0 mt-0.5 shadow-xs">
                     <Trophy size={18} />
                   </div>
                   <div className="leading-relaxed">
-                    <strong className="text-emerald-900 dark:text-emerald-100 font-bold block text-sm sm:text-base mb-1">
-                      Woche {currentTaskIndex + 1} vollständig gemeistert! 🏆
+                    <strong className="text-[#2A3429] dark:text-[#EBEFE8] font-bold block text-sm sm:text-base mb-1">
+                      Woche {currentTaskIndex + 1} vollständig gemeistert!
                     </strong>
                     <p className="text-stone-700 dark:text-stone-300 text-xs sm:text-sm leading-relaxed">
                       Großartige Leistung. Du bist bereit für die nächste Stufe und kannst nun in Woche {currentTaskIndex + 2} aufsteigen.
@@ -266,7 +266,7 @@ export default function WeeklyChallenge() {
                   id="btn-complete-weekly-challenge"
                   onClick={handleComplete}
                   disabled={loading}
-                  className="flex-1 flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-bold transition-all bg-emerald-700 hover:bg-emerald-800 text-white shadow-sm active:scale-95 cursor-pointer"
+                  className="flex-1 flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-bold transition-all bg-[#3F4F3F] hover:bg-[#344034] text-white shadow-sm active:scale-95 cursor-pointer"
                 >
                   <CheckCircle size={18} />
                   <span>{loading ? 'Wird gespeichert...' : 'Fokus abgeschlossen (+1)'}</span>
@@ -281,7 +281,7 @@ export default function WeeklyChallenge() {
                       exit={{ opacity: 0, scale: 0.9 }}
                       onClick={handleAdvance}
                       disabled={loading}
-                      className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold transition-all bg-emerald-800 hover:bg-emerald-900 text-white shadow-md whitespace-nowrap active:scale-95 cursor-pointer"
+                      className="flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-bold transition-all bg-[#344034] hover:bg-[#2A3429] text-white shadow-md whitespace-nowrap active:scale-95 cursor-pointer"
                       title="Woche abgeschlossen. Zeit für das nächste Level!"
                     >
                       <span>Nächste Woche (Level {currentTaskIndex + 2})</span>

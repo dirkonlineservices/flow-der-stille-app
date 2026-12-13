@@ -108,7 +108,7 @@ export default function NewsletterConfirmation() {
               transition={{ duration: 0.4 }}
               className="space-y-6"
             >
-              <div className="mx-auto w-20 h-20 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 flex items-center justify-center shadow-inner">
+              <div className="mx-auto w-20 h-20 rounded-full bg-[#EBEFE8] dark:bg-[#2A3429]/40 text-[#3F4F3F] dark:text-[#C9D1C6] flex items-center justify-center shadow-inner">
                 <CheckCircle2 size={42} className="stroke-[2.2]" />
               </div>
 
@@ -148,7 +148,7 @@ export default function NewsletterConfirmation() {
               <div className="pt-4 flex flex-col sm:flex-row gap-3 justify-center">
                 <Link
                   to="/"
-                  className="px-6 py-3.5 bg-[var(--color-accent-primary,var(--accent,#8A9A8A))] hover:bg-[var(--color-accent-hover,#788878)] text-white text-sm font-medium rounded-2xl transition-all shadow-sm flex items-center justify-center gap-2 active:scale-95"
+                  className="px-6 py-3.5 bg-[var(--color-accent-primary,var(--accent,#8A9A8A))] hover:bg-[var(--color-accent-hover,#788878)] text-[var(--on-accent)] text-sm font-medium rounded-2xl transition-all shadow-sm flex items-center justify-center gap-2 active:scale-95"
                 >
                   <span>Zur Startseite</span>
                   <ArrowRight size={16} />
@@ -228,7 +228,7 @@ export default function NewsletterConfirmation() {
                 <button
                   type="submit"
                   disabled={loading || !email || !isAgreed}
-                  className="w-full py-4 bg-[var(--color-accent-primary,var(--accent,#8A9A8A))] hover:bg-[var(--color-accent-hover,#788878)] text-white text-sm font-semibold rounded-2xl transition-all shadow-sm flex items-center justify-center gap-2 disabled:opacity-50 active:scale-95"
+                  className="w-full py-4 bg-[var(--color-accent-primary,var(--accent,#8A9A8A))] hover:bg-[var(--color-accent-hover,#788878)] text-[var(--on-accent)] text-sm font-semibold rounded-2xl transition-all shadow-sm flex items-center justify-center gap-2 disabled:opacity-50 active:scale-95"
                 >
                   {loading ? (
                     <>

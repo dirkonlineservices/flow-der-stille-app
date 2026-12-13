@@ -34,9 +34,9 @@ export function PurchaseToast({ toast, onClose }: Props) {
         return {
           bg: 'bg-stone-900/95 dark:bg-stone-900/95 text-white border-stone-700/80',
           iconBg: 'bg-stone-800 text-stone-300',
-          icon: <ShoppingCart size={20} className="text-amber-400" />,
+          icon: <ShoppingCart size={20} className="text-[#5F6F5F]" />,
           badge: 'Kauf abgebrochen',
-          badgeColor: 'text-amber-400 bg-amber-500/10 border-amber-500/20'
+          badgeColor: 'text-[#5F6F5F] bg-[#5F6F5F]/10 border-[#5F6F5F]/20'
         };
       case 'failed':
         return {
@@ -48,19 +48,19 @@ export function PurchaseToast({ toast, onClose }: Props) {
         };
       case 'success':
         return {
-          bg: 'bg-stone-900/95 dark:bg-stone-900/95 text-white border-emerald-500/40',
-          iconBg: 'bg-emerald-500/15 text-emerald-400',
-          icon: <CheckCircle2 size={20} className="text-emerald-400" />,
+          bg: 'bg-stone-900/95 dark:bg-stone-900/95 text-white border-[#5F6F5F]/40',
+          iconBg: 'bg-[#5F6F5F]/15 text-[#5F6F5F]',
+          icon: <CheckCircle2 size={20} className="text-[#5F6F5F]" />,
           badge: 'Kauf erfolgreich',
-          badgeColor: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20'
+          badgeColor: 'text-[#5F6F5F] bg-[#5F6F5F]/10 border-[#5F6F5F]/20'
         };
       default:
         return {
           bg: 'bg-stone-900/95 dark:bg-stone-900/95 text-white border-stone-700',
           iconBg: 'bg-stone-800 text-stone-300',
-          icon: <HelpCircle size={20} className="text-blue-400" />,
+          icon: <HelpCircle size={20} className="text-[#5F6F5F]" />,
           badge: 'Hinweis',
-          badgeColor: 'text-blue-400 bg-blue-500/10 border-blue-500/20'
+          badgeColor: 'text-[#5F6F5F] bg-[#5F6F5F]/10 border-[#5F6F5F]/20'
         };
     }
   };
@@ -94,7 +94,7 @@ export function PurchaseToast({ toast, onClose }: Props) {
               </h4>
 
               {toast.productTitle && (
-                <p className="text-xs font-medium text-amber-300/90 truncate mt-0.5">
+                <p className="text-xs font-medium text-[#C9D1C6]/90 truncate mt-0.5">
                   {toast.productTitle}
                 </p>
               )}
@@ -105,7 +105,7 @@ export function PurchaseToast({ toast, onClose }: Props) {
 
               {toast.type === 'cancelled' && (
                 <div className="mt-2.5 pt-2 border-t border-white/10 text-[11px] text-stone-400 italic flex items-center gap-1.5">
-                  <span>💡 Es wurde kein Betrag abgebucht. Du kannst es jederzeit erneut versuchen.</span>
+                  <span>Es wurde kein Betrag abgebucht. Du kannst es jederzeit erneut versuchen.</span>
                 </div>
               )}
 
@@ -113,9 +113,9 @@ export function PurchaseToast({ toast, onClose }: Props) {
                 <div className="mt-3 pt-2 border-t border-white/10">
                   <a
                     href={`mailto:hallo@flow-der-stille.de?subject=${encodeURIComponent(`Hilfe beim Kauf: ${toast.productTitle || 'Produkt'}`)}&body=${encodeURIComponent(`Hallo Flow der Stille Team,\n\nich hatte Rückfragen/Probleme beim Kauf von "${toast.productTitle || 'Produkt'}".\n\nBitte helft mir weiter.`)}`}
-                    className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/30 rounded-lg text-xs font-medium transition"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#5F6F5F]/20 hover:bg-[#5F6F5F]/30 text-[#D9E0D5] border border-[#5F6F5F]/30 rounded-lg text-xs font-medium transition"
                   >
-                    ✉️ Support kontaktieren
+                    Support kontaktieren
                   </a>
                 </div>
               )}

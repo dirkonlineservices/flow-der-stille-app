@@ -26,7 +26,7 @@ export default function AuthRequiredModal({ isOpen, onClose }: AuthRequiredModal
           <X size={20} />
         </button>
 
-        <div className="flex items-center justify-center w-14 h-14 bg-emerald-50 rounded-full mb-5 mx-auto text-emerald-600 border border-emerald-100">
+        <div className="flex items-center justify-center w-14 h-14 bg-[#F4F6F2] rounded-full mb-5 mx-auto text-[#4F614F] border border-[#EBEFE8]">
           <Lock size={26} />
         </div>
 
@@ -44,7 +44,7 @@ export default function AuthRequiredModal({ isOpen, onClose }: AuthRequiredModal
               onClose();
               navigate('/register');
             }}
-            className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[var(--accent)] text-white font-semibold shadow-md hover:bg-[var(--accent-hover)] transition-all"
+            className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[var(--accent)] text-[var(--on-accent)] font-semibold shadow-md hover:bg-[var(--accent-hover)] transition-all"
           >
             <UserPlus size={18} />
             <span>Jetzt kostenlos registrieren</span>

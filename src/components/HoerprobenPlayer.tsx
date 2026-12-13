@@ -210,7 +210,7 @@ export function HoerprobenPlayer({ produkt, variant = 'compact', showProductLink
             {showProductLink && (
               <button
                 onClick={scrollToProduct}
-                className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white transition-all shrink-0 cursor-pointer shadow-xs active:scale-95"
+                className="px-3 py-1.5 text-xs font-semibold rounded-lg bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] transition-all shrink-0 cursor-pointer shadow-xs active:scale-95"
               >
                 Zum Produkt →
               </button>

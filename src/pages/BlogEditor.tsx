@@ -161,7 +161,7 @@ export default function BlogEditor() {
                 {isUploading ? 'Lädt hoch...' : 'Bild an Cursor-Position einfügen'}
               </span>
             </div>
-            <label className="cursor-pointer bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white px-4 py-2 rounded-lg text-sm font-medium transition flex items-center gap-2">
+            <label className="cursor-pointer bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] px-4 py-2 rounded-lg text-sm font-medium transition flex items-center gap-2">
               {isUploading && <Loader2 size={16} className="animate-spin" />}
               {isUploading ? 'Lädt hoch...' : 'Durchsuchen'}
               <input 
@@ -209,7 +209,7 @@ export default function BlogEditor() {
 
         <button
           type="submit"
-          className="w-full bg-[var(--accent)] text-white py-4 rounded-xl font-medium hover:bg-[var(--accent-hover)] transition-colors shadow-sm"
+          className="w-full bg-[var(--accent)] text-[var(--on-accent)] py-4 rounded-xl font-medium hover:bg-[var(--accent-hover)] transition-colors shadow-sm"
         >
           Beitrag veröffentlichen
         </button>

@@ -14,9 +14,9 @@ function getPasswordStrength(pwd: string): { score: number; label: string; color
   if (/[0-9]/.test(pwd) || /[^A-Za-z0-9]/.test(pwd)) score += 1;
 
   if (score <= 1) return { score, label: 'Schwach (mind. 6 Zeichen)', color: 'bg-red-500', width: '25%' };
-  if (score === 2) return { score, label: 'Mäßig (Tipp: Großbuchstaben & Zahlen)', color: 'bg-amber-500', width: '50%' };
-  if (score === 3) return { score, label: 'Gut', color: 'bg-emerald-600', width: '75%' };
-  return { score, label: 'Sehr stark ✨', color: 'bg-emerald-700', width: '100%' };
+  if (score === 2) return { score, label: 'Mäßig (Tipp: Großbuchstaben & Zahlen)', color: 'bg-[#5F6F5F]', width: '50%' };
+  if (score === 3) return { score, label: 'Gut', color: 'bg-[#4F614F]', width: '75%' };
+  return { score, label: 'Sehr stark', color: 'bg-[#3F4F3F]', width: '100%' };
 }
 
 export default function ResetPassword() {
@@ -168,16 +168,16 @@ export default function ResetPassword() {
           animate={{ opacity: 1, scale: 1 }}
           className="w-full max-w-md bg-[var(--bg-card)] p-8 md:p-10 rounded-3xl shadow-md border border-[var(--border)] text-center"
         >
-          <div className="w-16 h-16 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6 border border-emerald-200 dark:border-emerald-800/40 shadow-sm">
+          <div className="w-16 h-16 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#4F614F] rounded-full flex items-center justify-center mx-auto mb-6 border border-[#D9E0D5] dark:border-[#344034]/40 shadow-sm">
             <CheckCircle2 size={32} />
           </div>
-          <h2 className="text-2xl font-serif font-bold text-[var(--text-main)] mb-3">Passwort erfolgreich geändert! 🎉</h2>
+          <h2 className="text-2xl font-serif font-bold text-[var(--text-main)] mb-3">Passwort erfolgreich geändert!</h2>
           <p className="text-sm text-[var(--text-muted)] mb-8 leading-relaxed">
             Dein neues Passwort ist ab sofort aktiv. Bitte melde dich jetzt mit deiner E-Mail und deinem neuen Passwort an.
           </p>
           <Link
             to="/login"
-            className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold rounded-2xl text-sm transition-all shadow-md active:scale-98"
+            className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold rounded-2xl text-sm transition-all shadow-md active:scale-98"
           >
             <span>Jetzt anmelden →</span>
           </Link>
@@ -196,7 +196,7 @@ export default function ResetPassword() {
           animate={{ opacity: 1, y: 0 }}
           className="w-full max-w-md bg-[var(--bg-card)] p-8 md:p-10 rounded-3xl shadow-md border border-[var(--border)] text-center"
         >
-          <div className="w-16 h-16 bg-amber-50 dark:bg-amber-950/40 text-amber-600 rounded-full flex items-center justify-center mx-auto mb-6 border border-amber-200 dark:border-amber-800/40 shadow-sm">
+          <div className="w-16 h-16 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#4F614F] rounded-full flex items-center justify-center mx-auto mb-6 border border-[#D9E0D5] dark:border-[#344034]/40 shadow-sm">
             <AlertCircle size={32} />
           </div>
           <h2 className="text-2xl font-serif font-bold text-[var(--text-main)] mb-3">Link abgelaufen oder ungültig</h2>
@@ -206,7 +206,7 @@ export default function ResetPassword() {
           <div className="space-y-3">
             <Link
               to="/forgot-password"
-              className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold rounded-2xl text-sm transition-all shadow-md active:scale-98"
+              className="inline-flex items-center justify-center gap-2 w-full py-3.5 px-6 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold rounded-2xl text-sm transition-all shadow-md active:scale-98"
             >
               <span>Neuen Link anfordern</span>
             </Link>
@@ -344,12 +344,12 @@ export default function ResetPassword() {
             {confirmPassword && (
               <div className="mt-2">
                 {password === confirmPassword ? (
-                  <div className="flex items-center gap-1.5 text-xs text-emerald-700 dark:text-emerald-400 font-medium">
+                  <div className="flex items-center gap-1.5 text-xs text-[#3F4F3F] dark:text-[#8A9A8A] font-medium">
                     <CheckCircle2 size={15} />
                     <span>Passwörter stimmen überein ✓</span>
                   </div>
                 ) : (
-                  <div className="flex items-center gap-1.5 text-xs text-amber-700 dark:text-amber-400 font-medium">
+                  <div className="flex items-center gap-1.5 text-xs text-[#3F4F3F] dark:text-[#8A9A8A] font-medium">
                     <AlertCircle size={15} />
                     <span>Passwörter stimmen noch nicht überein</span>
                   </div>
@@ -361,7 +361,7 @@ export default function ResetPassword() {
           <button
             type="submit"
             disabled={loading || password.length < 6 || password !== confirmPassword}
-            className="w-full py-4 flex items-center justify-center gap-2 bg-emerald-700 hover:bg-emerald-800 text-white rounded-full font-bold transition-all shadow-md active:scale-98 disabled:opacity-40 disabled:cursor-not-allowed mt-6 cursor-pointer"
+            className="w-full py-4 flex items-center justify-center gap-2 bg-[#3F4F3F] hover:bg-[#344034] text-white rounded-full font-bold transition-all shadow-md active:scale-98 disabled:opacity-40 disabled:cursor-not-allowed mt-6 cursor-pointer"
           >
             {loading ? (
               <>

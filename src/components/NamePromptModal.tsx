@@ -78,7 +78,7 @@ export function NamePromptModal() {
             </div>
 
             <h3 className="font-serif text-2xl font-bold text-[var(--text-main)] leading-tight">
-              Wie dürfen wir dich persönlich ansprechen? 🌸
+              Wie dürfen wir dich persönlich ansprechen?
             </h3>
 
             <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
@@ -90,7 +90,7 @@ export function NamePromptModal() {
           <div className="mt-6 space-y-3 pt-2">
             <button
               onClick={handleGoToSettings}
-              className="w-full py-3.5 px-5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold rounded-2xl text-sm transition-all shadow-md hover:shadow-lg active:scale-98 flex items-center justify-center gap-2 cursor-pointer"
+              className="w-full py-3.5 px-5 bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold rounded-2xl text-sm transition-all shadow-md hover:shadow-lg active:scale-98 flex items-center justify-center gap-2 cursor-pointer"
             >
               <span>Name in den Einstellungen eintragen</span>
               <ArrowRight size={16} />

@@ -45,8 +45,8 @@ export default function AboutUs() {
 
         {/* HERO SECTION */}
         <section className="text-center space-y-4 max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-950 border border-emerald-300 text-xs font-bold uppercase tracking-wider">
-            <Heart size={14} className="text-rose-600" />
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#EBEFE8] text-[#1F2A1F] border border-[#C9D1C6] text-xs font-bold uppercase tracking-wider">
+            <Heart size={14} className="text-[#4F614F]" />
             <span>Ein echtes Herzensprojekt</span>
           </div>
 
@@ -62,7 +62,7 @@ export default function AboutUs() {
         {/* DIE DREI ERSTELLER */}
         <section className="space-y-6">
           <div className="text-center space-y-1.5">
-            <span className="text-xs font-mono uppercase tracking-wider font-bold text-emerald-950 bg-emerald-100 px-3 py-1 rounded-full border border-emerald-300 inline-block">
+            <span className="text-xs font-mono uppercase tracking-wider font-bold text-[#1F2A1F] bg-[#EBEFE8] px-3 py-1 rounded-full border border-[#C9D1C6] inline-block">
               Das Team
             </span>
             <h2 className="font-serif font-bold text-2xl sm:text-3xl text-stone-950">
@@ -76,16 +76,16 @@ export default function AboutUs() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             
             {/* 1. Jacqueline */}
-            <div className="p-6 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md flex flex-col justify-between space-y-4 hover:border-emerald-600/40 transition">
+            <div className="p-6 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md flex flex-col justify-between space-y-4 hover:border-[#4F614F]/40 transition">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-amber-100 text-amber-950 flex items-center justify-center font-serif font-bold text-xl border border-amber-300 shadow-xs">
+                <div className="w-12 h-12 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center font-serif font-bold text-xl border border-[#C9D1C6] shadow-xs">
                   J
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-xl text-stone-950">
                     Jacqueline
                   </h3>
-                  <span className="text-xs font-bold text-emerald-800 block mt-0.5">
+                  <span className="text-xs font-bold text-[#344034] block mt-0.5">
                     Texte, Skripte und Konzeption
                   </span>
                 </div>
@@ -99,16 +99,16 @@ export default function AboutUs() {
             </div>
 
             {/* 2. Lisa */}
-            <div className="p-6 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md flex flex-col justify-between space-y-4 hover:border-emerald-600/40 transition">
+            <div className="p-6 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md flex flex-col justify-between space-y-4 hover:border-[#4F614F]/40 transition">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-rose-100 text-rose-950 flex items-center justify-center font-serif font-bold text-xl border border-rose-300 shadow-xs">
+                <div className="w-12 h-12 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center font-serif font-bold text-xl border border-[#C9D1C6] shadow-xs">
                   L
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-xl text-stone-950">
                     Lisa
                   </h3>
-                  <span className="text-xs font-bold text-emerald-800 block mt-0.5">
+                  <span className="text-xs font-bold text-[#344034] block mt-0.5">
                     Die Stimme und Stimmführung
                   </span>
                 </div>
@@ -122,16 +122,16 @@ export default function AboutUs() {
             </div>
 
             {/* 3. Dirk */}
-            <div className="p-6 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md flex flex-col justify-between space-y-4 hover:border-emerald-600/40 transition">
+            <div className="p-6 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md flex flex-col justify-between space-y-4 hover:border-[#4F614F]/40 transition">
               <div className="space-y-3">
-                <div className="w-12 h-12 rounded-2xl bg-sky-100 text-sky-950 flex items-center justify-center font-serif font-bold text-xl border border-sky-300 shadow-xs">
+                <div className="w-12 h-12 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center font-serif font-bold text-xl border border-[#C9D1C6] shadow-xs">
                   D
                 </div>
                 <div>
                   <h3 className="font-serif font-bold text-xl text-stone-950">
                     Dirk
                   </h3>
-                  <span className="text-xs font-bold text-emerald-800 block mt-0.5">
+                  <span className="text-xs font-bold text-[#344034] block mt-0.5">
                     Technik, Klangwelten und Plattform
                   </span>
                 </div>
@@ -162,7 +162,7 @@ export default function AboutUs() {
             
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
                 <span>1. Kein Abo-Zwang und kein Druck</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -172,7 +172,7 @@ export default function AboutUs() {
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
                 <span>2. Reine Selbsthypnose und Achtsamkeit</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -182,7 +182,7 @@ export default function AboutUs() {
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
                 <span>3. Höchste Text- und Stimmqualität</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -192,7 +192,7 @@ export default function AboutUs() {
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
                 <span>4. 100 % werbefreier Ruheraum</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -205,7 +205,7 @@ export default function AboutUs() {
 
         {/* SCHLUSS-AKTIONEN */}
         <section className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] text-center space-y-4 shadow-sm">
-          <Sparkles size={24} className="text-emerald-700 mx-auto" />
+          <Sparkles size={24} className="text-[#3F4F3F] mx-auto" />
           <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950">
             Erlebe Flow der Stille selbst
           </h3>
@@ -216,21 +216,21 @@ export default function AboutUs() {
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/hoerproben"
-              className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-stone-950 hover:border-emerald-600 transition cursor-pointer"
+              className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-stone-950 hover:border-[#4F614F] transition cursor-pointer"
             >
-              🎧 In Klangproben reinhören
+              In Klangproben reinhören
             </Link>
             <Link
               to="/ruhe-shop"
-              className="px-5 py-2.5 rounded-full bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 transition shadow-xs cursor-pointer"
+              className="px-5 py-2.5 rounded-full bg-[#3F4F3F] text-white text-xs sm:text-sm font-bold hover:bg-[#344034] transition shadow-xs cursor-pointer"
             >
               Zum Ruhe-Shop (ab 1,99&nbsp;€)
             </Link>
             <Link
               to="/blog/selbsthypnose-wirkung-anwendung-qualitaetsanspruch"
-              className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-emerald-900 hover:border-emerald-600 transition cursor-pointer"
+              className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-[#2A3429] hover:border-[#4F614F] transition cursor-pointer"
             >
-              📖 Blogbeitrag zur Selbsthypnose lesen
+              Blogbeitrag zur Selbsthypnose lesen
             </Link>
           </div>
         </section>

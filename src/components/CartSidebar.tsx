@@ -109,7 +109,7 @@ export default function CartSidebar() {
             <div className="flex-1 overflow-y-auto p-6">
               {success ? (
                 <div className="h-full flex flex-col items-center justify-center text-center">
-                  <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-4">
+                  <div className="w-16 h-16 bg-[#EBEFE8] text-[#4F614F] rounded-full flex items-center justify-center mb-4">
                     <ShoppingBag size={32} />
                   </div>
                   <h3 className="text-2xl font-serif text-[var(--color-text-main)] mb-2">Vielen Dank!</h3>
@@ -175,8 +175,8 @@ export default function CartSidebar() {
                     <input required type="tel" value={billing.phone} onChange={e => setBilling({...billing, phone: e.target.value})} className="w-full px-3 py-2 bg-[var(--color-bg-alt)] rounded-lg text-sm border-none focus:ring-2 focus:ring-[var(--color-accent-primary)] outline-none" />
                   </div>
                   
-                  <div className="mt-6 p-4 bg-emerald-50 rounded-xl border border-emerald-100">
-                     <p className="text-xs text-emerald-800 leading-relaxed">
+                  <div className="mt-6 p-4 bg-[#F4F6F2] rounded-xl border border-[#EBEFE8]">
+                     <p className="text-xs text-[#344034] leading-relaxed">
                         Wir benötigen Ihre vollständigen Daten zur korrekten Rechnungserstellung und Bereitstellung der digitalen Inhalte gemäß gesetzlicher Vorgaben.
                      </p>
                   </div>

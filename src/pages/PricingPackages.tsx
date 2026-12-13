@@ -54,8 +54,8 @@ export default function PricingPackages() {
 
       {/* 1. HERO HEADER: Plakativ & klar */}
       <section className="text-center space-y-4 max-w-3xl mx-auto pt-6">
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-100 text-emerald-950 text-xs font-bold uppercase tracking-wider border border-emerald-300">
-          <Sparkles size={14} className="text-emerald-700" />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EBEFE8] text-[#1F2A1F] text-xs font-bold uppercase tracking-wider border border-[#C9D1C6]">
+          <Sparkles size={14} className="text-[#3F4F3F]" />
           <span>Faire Modelle • Garantiert ohne Abonnement</span>
         </div>
 
@@ -100,10 +100,10 @@ export default function PricingPackages() {
         <section className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
           
           {/* PAKET 1: FREIER GAST-ZUGANG */}
-          <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md flex flex-col justify-between space-y-6 hover:border-emerald-500/40 transition-all">
+          <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md flex flex-col justify-between space-y-6 hover:border-[#5F6F5F]/40 transition-all">
             <div className="space-y-4">
               <div className="flex flex-col items-center justify-center gap-1.5 text-center">
-                <span className="text-xs font-mono uppercase tracking-wider font-bold text-emerald-950 bg-emerald-100 px-3 py-1 rounded-full border border-emerald-300 whitespace-nowrap">
+                <span className="text-xs font-mono uppercase tracking-wider font-bold text-[#1F2A1F] bg-[#EBEFE8] px-3 py-1 rounded-full border border-[#C9D1C6] whitespace-nowrap">
                   Freier Gast-Zugang
                 </span>
                 <span className="text-xs text-stone-600 font-semibold whitespace-nowrap">Ohne Registrierung</span>
@@ -123,7 +123,7 @@ export default function PricingPackages() {
                   <span className="text-3xl sm:text-4xl font-bold font-serif text-stone-950 tracking-tight whitespace-nowrap">0 €</span>
                   <span className="text-xs text-stone-600 font-semibold whitespace-nowrap">dauerhaft kostenfrei</span>
                 </div>
-                <span className="text-xs text-emerald-900 block mt-0.5 font-bold">
+                <span className="text-xs text-[#2A3429] block mt-0.5 font-bold">
                   Keine E-Mail • Keine Zahlungsdaten
                 </span>
               </div>
@@ -131,23 +131,23 @@ export default function PricingPackages() {
               {/* Feature List */}
               <ul className="space-y-3 text-xs sm:text-sm text-stone-700">
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Kapitel 1 beider Hörbücher:</strong> Über 28 Minuten gratis in voller Länge hören</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Geführte Atemübung und PMR:</strong> Sofortige Beruhigung des Nervensystems (nach Haftungsausschluss)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">100 % werbefrei</strong> im Web-Player</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <X size={16} className="text-rose-700 shrink-0 mt-0.5" />
+                  <X size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span className="text-stone-600">Kein geräteübergreifendes Merken des Hörfortschritts</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <X size={16} className="text-rose-700 shrink-0 mt-0.5" />
+                  <X size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span className="text-stone-600">Volle Selbsthypnosen und Meditationen nicht freigeschaltet</span>
                 </li>
               </ul>
@@ -158,7 +158,7 @@ export default function PricingPackages() {
                 to="/hoerbuecher"
                 className="w-full py-3.5 px-4 rounded-2xl bg-[var(--bg-alt)] hover:bg-[var(--border)] text-stone-950 font-bold text-xs sm:text-sm border border-[var(--border)] transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
               >
-                <Play size={15} className="fill-current text-emerald-700" />
+                <Play size={15} className="fill-current text-[#3F4F3F]" />
                 <span>Jetzt gratis reinhören</span>
               </Link>
               <p className="text-xs text-center text-stone-600">
@@ -168,19 +168,19 @@ export default function PricingPackages() {
           </div>
 
           {/* PAKET 2: KOSTENLOSES HÖRER-KONTO (0 €) -> MIT DEN 2 ECHTEN DATENBANK-PRODUKTEN */}
-          <div className="bg-gradient-to-b from-[var(--bg-card)] to-[var(--bg-alt)]/60 rounded-3xl p-6 sm:p-8 border-2 border-emerald-600 shadow-2xl flex flex-col justify-between space-y-6 relative transform lg:-translate-y-2">
+          <div className="bg-gradient-to-b from-[var(--bg-card)] to-[var(--bg-alt)]/60 rounded-3xl p-6 sm:p-8 border-2 border-[#4F614F] shadow-2xl flex flex-col justify-between space-y-6 relative transform lg:-translate-y-2">
             {/* Top Ribbon */}
-            <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-emerald-700 text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-md flex items-center gap-1.5 whitespace-nowrap">
+            <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-[#3F4F3F] text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow-md flex items-center gap-1.5 whitespace-nowrap">
               <Sparkles size={12} />
               <span>Beliebteste Wahl • 100 % Kostenfrei</span>
             </div>
 
             <div className="space-y-4 pt-1">
               <div className="flex flex-col items-center justify-center gap-1.5 text-center">
-                <span className="text-xs font-mono uppercase tracking-wider font-bold text-emerald-950 bg-emerald-100 px-3 py-1 rounded-full border border-emerald-300 whitespace-nowrap">
+                <span className="text-xs font-mono uppercase tracking-wider font-bold text-[#1F2A1F] bg-[#EBEFE8] px-3 py-1 rounded-full border border-[#C9D1C6] whitespace-nowrap">
                   Hörer-Konto
                 </span>
-                <span className="text-xs text-emerald-900 font-bold whitespace-nowrap">1-Klick-Aktivierung</span>
+                <span className="text-xs text-[#2A3429] font-bold whitespace-nowrap">1-Klick-Aktivierung</span>
               </div>
 
               <div>
@@ -197,34 +197,34 @@ export default function PricingPackages() {
                   <span className="text-3xl sm:text-4xl font-bold font-serif text-stone-950 tracking-tight whitespace-nowrap">0 €</span>
                   <span className="text-xs text-stone-600 font-semibold whitespace-nowrap">dauerhaft kostenfrei</span>
                 </div>
-                <span className="text-xs text-emerald-900 block mt-0.5 font-bold">
+                <span className="text-xs text-[#2A3429] block mt-0.5 font-bold">
                   Garantiert kein Abo • Keine Zahlungsdaten
                 </span>
               </div>
 
               {/* 2 Freigeschaltete Datenbank-Sessions */}
-              <div className="bg-emerald-50 border border-emerald-200 rounded-2xl p-3.5 space-y-2 text-xs">
+              <div className="bg-[#F4F6F2] border border-[#D9E0D5] rounded-2xl p-3.5 space-y-2 text-xs">
                 <span className="font-bold text-stone-950 block text-xs uppercase tracking-wider">
-                  🎁 Gratis nach 1-Klick-Registrierung freigeschaltet:
+                  Gratis nach 1-Klick-Registrierung freigeschaltet:
                 </span>
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 min-w-0">
-                      <Moon size={14} className="text-emerald-700 shrink-0" />
+                      <Moon size={14} className="text-[#3F4F3F] shrink-0" />
                       <span className="text-stone-950 font-bold truncate">
                         Selbsthypnose: Tiefer Schlaf
                       </span>
                     </div>
-                    <span className="text-[11px] font-mono text-emerald-950 bg-emerald-100 px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">12:54&nbsp;Min.</span>
+                    <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">12:54&nbsp;Min.</span>
                   </div>
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 min-w-0">
-                      <Heart size={14} className="text-rose-600 shrink-0" />
+                      <Heart size={14} className="text-[#4F614F] shrink-0" />
                       <span className="text-stone-950 font-bold truncate">
                         Meditation: Herzöffnung
                       </span>
                     </div>
-                    <span className="text-[11px] font-mono text-emerald-950 bg-emerald-100 px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">16:45&nbsp;Min.</span>
+                    <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">16:45&nbsp;Min.</span>
                   </div>
                 </div>
               </div>
@@ -232,23 +232,23 @@ export default function PricingPackages() {
               {/* Feature List */}
               <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700">
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">2 Voll-Sessions dauerhaft gratis:</strong> Schlaf-Selbsthypnose und Herz-Meditation in voller Länge streamen (Wert: 3,98&nbsp;€)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Persönlicher Ruhebereich:</strong> Tägliche Impulse reflektieren, Streaks (Serie an Tagen) und Reflexions-Historie speichern</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Interaktive Praxis:</strong> SOS-Atemübungen, interaktiver Atemraum, Morgen- und Abendrituale sowie Ernährungstipps</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Geräteübergreifendes Streaming:</strong> Im Web-Player und in der kostenlosen App für iPhone und Android nahtlos weiterhören</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">1-Klick-Anmeldung:</strong> Über Google, Meta (Facebook) oder E-Mail, garantiert 0&nbsp;€ und kein Abo</span>
                 </li>
               </ul>
@@ -256,14 +256,14 @@ export default function PricingPackages() {
 
             <div className="pt-4 space-y-2">
               {user ? (
-                <div className="p-3.5 rounded-2xl bg-emerald-100 border border-emerald-300 text-emerald-950 text-center text-xs font-bold flex items-center justify-center gap-2">
-                  <UserCheck size={16} className="text-emerald-700" />
+                <div className="p-3.5 rounded-2xl bg-[#EBEFE8] border border-[#C9D1C6] text-[#1F2A1F] text-center text-xs font-bold flex items-center justify-center gap-2">
+                  <UserCheck size={16} className="text-[#3F4F3F]" />
                   <span>Du bist eingeloggt. Deine 2 Gratis-Sessions stehen bereit!</span>
                 </div>
               ) : (
                 <Link
                   to="/registrieren"
-                  className="w-full py-3.5 px-6 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
+                  className="w-full py-3.5 px-6 rounded-2xl bg-[#3F4F3F] hover:bg-[#344034] text-white font-bold text-xs sm:text-sm shadow-md hover:shadow-lg active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
                 >
                   <Sparkles size={16} />
                   <span>Mit 1 Klick kostenlos aktivieren</span>
@@ -271,7 +271,7 @@ export default function PricingPackages() {
               )}
               <p className="text-xs text-center text-stone-600">
                 <span>Über Google, Meta (Facebook) oder E-Mail</span>
-                <span className="block mt-0.5 whitespace-nowrap font-medium text-emerald-900">
+                <span className="block mt-0.5 whitespace-nowrap font-medium text-[#2A3429]">
                   100&nbsp;% sicher und abofrei
                 </span>
               </p>
@@ -279,7 +279,7 @@ export default function PricingPackages() {
           </div>
 
           {/* PAKET 3: EINMALKAUF MIT MAGIC LINK (HÖRBUCH, MEDITATION, SELBSTHYPNOSE) */}
-          <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md flex flex-col justify-between space-y-6 hover:border-amber-500/40 transition-all">
+          <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md flex flex-col justify-between space-y-6 hover:border-[#5F6F5F]/40 transition-all">
             <div className="space-y-4">
               <div className="flex flex-col items-center justify-center gap-1.5 text-center">
                 <span className="text-xs font-mono uppercase tracking-wider font-bold text-stone-950 bg-stone-100 px-3 py-1 rounded-full border border-stone-300 whitespace-nowrap">
@@ -317,11 +317,11 @@ export default function PricingPackages() {
                 <div className="p-3 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                   <div className="flex items-center justify-between gap-2 font-bold text-stone-950">
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <BookOpen size={14} className="text-amber-800 shrink-0" />
+                      <BookOpen size={14} className="text-[#344034] shrink-0" />
                       <span className="truncate">Hörbücher</span>
-                      <span className="text-[11px] font-mono text-amber-950 bg-amber-100 px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">4,99&nbsp;€</span>
+                      <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">4,99&nbsp;€</span>
                     </span>
-                    <span className="text-[11px] font-mono text-emerald-950 bg-emerald-100 px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">58&nbsp;Min.</span>
+                    <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">58&nbsp;Min.</span>
                   </div>
                   <p className="text-xs text-stone-600 leading-relaxed font-normal">
                     Ganze Geschichten über Wandel, Loslassen und echtes Menschsein.
@@ -331,11 +331,11 @@ export default function PricingPackages() {
                 <div className="p-3 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                   <div className="flex items-center justify-between gap-2 font-bold text-stone-950">
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <Moon size={14} className="text-indigo-800 shrink-0" />
+                      <Moon size={14} className="text-[#344034] shrink-0" />
                       <span className="truncate">Gezielte Selbsthypnosen</span>
-                      <span className="text-[11px] font-mono text-indigo-950 bg-indigo-100 px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">1,99&nbsp;€</span>
+                      <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">1,99&nbsp;€</span>
                     </span>
-                    <span className="text-[11px] font-mono text-emerald-950 bg-emerald-100 px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">15&nbsp;Min.</span>
+                    <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">15&nbsp;Min.</span>
                   </div>
                   <p className="text-xs text-stone-600 leading-relaxed font-normal">
                     Gesunde Ernährung, Selbstbewusstsein, Fokus und Konzentration.
@@ -345,11 +345,11 @@ export default function PricingPackages() {
                 <div className="p-3 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                   <div className="flex items-center justify-between gap-2 font-bold text-stone-950">
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <Heart size={14} className="text-rose-700 shrink-0" />
+                      <Heart size={14} className="text-[#3F4F3F] shrink-0" />
                       <span className="truncate">Geführte Meditationen</span>
-                      <span className="text-[11px] font-mono text-rose-950 bg-rose-100 px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">1,99&nbsp;€</span>
+                      <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">1,99&nbsp;€</span>
                     </span>
-                    <span className="text-[11px] font-mono text-emerald-950 bg-emerald-100 px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">16–20&nbsp;Min.</span>
+                    <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-2 py-0.5 rounded-full font-bold shrink-0 whitespace-nowrap">16–20&nbsp;Min.</span>
                   </div>
                   <p className="text-xs text-stone-600 leading-relaxed font-normal">
                     Innere Ruhe und Erdung, Inneres Kind, Herzkompass.
@@ -360,11 +360,11 @@ export default function PricingPackages() {
               {/* Feature List */}
               <ul className="space-y-2 text-xs sm:text-sm text-stone-700 pt-1">
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Privater Magic Link per E-Mail:</strong> Direkt nach Kauf auf jedem Gerät öffnen und hören</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-emerald-700 shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Web- und App-Streaming inklusive:</strong> Direkt im Web-Player oder in der kostenlosen App für iPhone und Android streamen</span>
                 </li>
               </ul>
@@ -373,13 +373,13 @@ export default function PricingPackages() {
             <div className="pt-4 space-y-2">
               <Link
                 to="/ruhe-shop"
-                className="w-full py-3.5 px-4 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs sm:text-sm transition-all shadow-md active:scale-95 flex flex-col items-center justify-center gap-0.5 cursor-pointer text-center"
+                className="w-full py-3.5 px-4 rounded-2xl bg-[#3F4F3F] hover:bg-[#344034] text-white font-bold text-xs sm:text-sm transition-all shadow-md active:scale-95 flex flex-col items-center justify-center gap-0.5 cursor-pointer text-center"
               >
                 <div className="flex items-center justify-center gap-1.5">
                   <Gift size={15} className="shrink-0" />
                   <span>Zum Ruhe-Shop und Einmalkauf</span>
                 </div>
-                <span className="text-xs font-semibold text-emerald-100 whitespace-nowrap">
+                <span className="text-xs font-semibold text-[#EBEFE8] whitespace-nowrap">
                   (ab 1,99&nbsp;€)
                 </span>
               </Link>
@@ -410,7 +410,7 @@ export default function PricingPackages() {
                 <tr className="border-b border-[var(--border)] bg-[var(--bg-alt)] text-stone-900 dark:text-stone-100">
                   <th className="p-4 sm:p-5 font-bold whitespace-nowrap">Kriterium</th>
                   <th className="p-4 sm:p-5 font-bold text-center w-1/4 whitespace-nowrap">Freier Gast-Zugang</th>
-                  <th className="p-4 sm:p-5 font-bold text-center w-1/4 text-emerald-800 dark:text-emerald-300 bg-emerald-500/10 whitespace-nowrap">
+                  <th className="p-4 sm:p-5 font-bold text-center w-1/4 text-[#344034] dark:text-[#C9D1C6] bg-[#5F6F5F]/10 whitespace-nowrap">
                     Hörer-Konto (0 €)
                   </th>
                   <th className="p-4 sm:p-5 font-bold text-center w-1/4 whitespace-nowrap">Einmalkauf (ab 1,99 €)</th>
@@ -419,39 +419,39 @@ export default function PricingPackages() {
               <tbody className="divide-y divide-[var(--border)] text-stone-700 dark:text-stone-300">
                 <tr>
                   <td className="p-4 sm:p-5 font-bold text-stone-900 dark:text-stone-100 whitespace-nowrap">Kosten und Gebühren</td>
-                  <td className="p-4 sm:p-5 text-center font-bold text-emerald-800 dark:text-emerald-300 whitespace-nowrap">0 € dauerhaft</td>
-                  <td className="p-4 sm:p-5 text-center font-bold text-emerald-800 dark:text-emerald-300 bg-emerald-500/5 whitespace-nowrap">0 € (Kein Abo)</td>
-                  <td className="p-4 sm:p-5 text-center font-bold text-amber-800 dark:text-amber-300 whitespace-nowrap">Einmalig 1,99&nbsp;€ bis 4,99&nbsp;€</td>
+                  <td className="p-4 sm:p-5 text-center font-bold text-[#344034] dark:text-[#C9D1C6] whitespace-nowrap">0 € dauerhaft</td>
+                  <td className="p-4 sm:p-5 text-center font-bold text-[#344034] dark:text-[#C9D1C6] bg-[#5F6F5F]/5 whitespace-nowrap">0 € (Kein Abo)</td>
+                  <td className="p-4 sm:p-5 text-center font-bold text-[#344034] dark:text-[#C9D1C6] whitespace-nowrap">Einmalig 1,99&nbsp;€ bis 4,99&nbsp;€</td>
                 </tr>
                 <tr>
                   <td className="p-4 sm:p-5 font-semibold text-stone-900 dark:text-stone-100">Kapitel 1 und Schnupper-Übungen</td>
-                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center bg-emerald-500/5"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center bg-[#5F6F5F]/5"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
                 </tr>
                 <tr>
                   <td className="p-4 sm:p-5 font-semibold text-stone-900 dark:text-stone-100">2 Freigeschaltete Voll-Sessions (Schlaf und Herz)</td>
-                  <td className="p-4 sm:p-5 text-center"><X className="inline text-rose-700 dark:text-rose-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center bg-emerald-500/5 font-bold text-emerald-800 dark:text-emerald-300"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center font-bold text-emerald-800 dark:text-emerald-300"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><X className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center bg-[#5F6F5F]/5 font-bold text-[#344034] dark:text-[#C9D1C6]"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center font-bold text-[#344034] dark:text-[#C9D1C6]"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
                 </tr>
                 <tr>
                   <td className="p-4 sm:p-5 font-semibold text-stone-900 dark:text-stone-100">Hörfortschritt geräteübergreifend merken</td>
-                  <td className="p-4 sm:p-5 text-center"><X className="inline text-rose-700 dark:text-rose-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center bg-emerald-500/5"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><X className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center bg-[#5F6F5F]/5"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
                 </tr>
                 <tr>
                   <td className="p-4 sm:p-5 font-semibold text-stone-900 dark:text-stone-100">Zugang per privatem Magic Link</td>
                   <td className="p-4 sm:p-5 text-center font-medium text-stone-600 dark:text-stone-400">Nicht nötig</td>
-                  <td className="p-4 sm:p-5 text-center font-medium bg-emerald-500/5 text-stone-800 dark:text-stone-200">1-Klick Login</td>
-                  <td className="p-4 sm:p-5 text-center font-bold text-amber-800 dark:text-amber-300"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /> Per E-Mail nach Kauf</td>
+                  <td className="p-4 sm:p-5 text-center font-medium bg-[#5F6F5F]/5 text-stone-800 dark:text-stone-200">1-Klick Login</td>
+                  <td className="p-4 sm:p-5 text-center font-bold text-[#344034] dark:text-[#C9D1C6]"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /> Per E-Mail nach Kauf</td>
                 </tr>
                 <tr>
                   <td className="p-4 sm:p-5 font-semibold text-stone-900 dark:text-stone-100">Geräteübergreifendes Streaming (Web, iPhone und Android)</td>
-                  <td className="p-4 sm:p-5 text-center"><X className="inline text-rose-700 dark:text-rose-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center bg-emerald-500/5"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
-                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-emerald-700 dark:text-emerald-400" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><X className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center bg-[#5F6F5F]/5"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
+                  <td className="p-4 sm:p-5 text-center"><Check className="inline text-[#3F4F3F] dark:text-[#8A9A8A]" size={18} /></td>
                 </tr>
               </tbody>
             </table>
@@ -462,7 +462,7 @@ export default function PricingPackages() {
       {/* 4. MAGIC LINK FALLBACK & SICHERHEITS-BEREICH */}
       <section id="magic-link" className="bg-gradient-to-r from-[var(--bg-card)] to-[var(--bg-alt)] rounded-3xl p-6 sm:p-10 border border-[var(--border)] shadow-xl space-y-6">
         <div className="max-w-2xl mx-auto text-center space-y-2">
-          <div className="w-12 h-12 rounded-2xl bg-amber-100 text-amber-950 flex items-center justify-center mx-auto mb-2 border border-amber-300">
+          <div className="w-12 h-12 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center mx-auto mb-2 border border-[#C9D1C6]">
             <Key size={24} />
           </div>
           <h2 className="font-serif font-bold text-2xl sm:text-3xl text-stone-950">
@@ -476,17 +476,17 @@ export default function PricingPackages() {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto text-xs sm:text-sm">
           <div className="p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-1.5 text-center">
-            <span className="w-7 h-7 rounded-full bg-emerald-100 text-emerald-950 font-bold inline-flex items-center justify-center border border-emerald-300">1</span>
+            <span className="w-7 h-7 rounded-full bg-[#EBEFE8] text-[#1F2A1F] font-bold inline-flex items-center justify-center border border-[#C9D1C6]">1</span>
             <h4 className="font-bold text-stone-950">Sofort hören</h4>
             <p className="text-stone-600 font-normal">Nach dem Bezahlen öffnet sich der Player direkt im Browser oder in der App.</p>
           </div>
           <div className="p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-1.5 text-center">
-            <span className="w-7 h-7 rounded-full bg-emerald-100 text-emerald-950 font-bold inline-flex items-center justify-center border border-emerald-300">2</span>
+            <span className="w-7 h-7 rounded-full bg-[#EBEFE8] text-[#1F2A1F] font-bold inline-flex items-center justify-center border border-[#C9D1C6]">2</span>
             <h4 className="font-bold text-stone-950">Dauerhafter Link per Mail</h4>
             <p className="text-stone-600 font-normal">Dein persönlicher Zugangslink liegt in deinem Postfach für jedes deiner Geräte.</p>
           </div>
           <div className="p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-1.5 text-center">
-            <span className="w-7 h-7 rounded-full bg-emerald-100 text-emerald-950 font-bold inline-flex items-center justify-center border border-emerald-300">3</span>
+            <span className="w-7 h-7 rounded-full bg-[#EBEFE8] text-[#1F2A1F] font-bold inline-flex items-center justify-center border border-[#C9D1C6]">3</span>
             <h4 className="font-bold text-stone-950">Lokal gespeichert</h4>
             <p className="text-stone-600 font-normal">Dein Browser merkt sich den Kauf sicher im internen Speicher.</p>
           </div>
@@ -495,13 +495,13 @@ export default function PricingPackages() {
         {/* Fallback Box: Link erneut zusenden */}
         <div className="max-w-md mx-auto p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] shadow-sm space-y-3">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-stone-950">
-            <Mail size={16} className="text-emerald-700" />
+            <Mail size={16} className="text-[#3F4F3F]" />
             <span>Magic Link verlegt? Kein Problem:</span>
           </div>
 
           {recoverySent ? (
-            <div className="p-3.5 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-950 text-xs font-semibold flex items-center gap-2">
-              <CheckCircle2 size={16} className="text-emerald-700 shrink-0" />
+            <div className="p-3.5 rounded-xl bg-[#EBEFE8] border border-[#C9D1C6] text-[#1F2A1F] text-xs font-semibold flex items-center gap-2">
+              <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
               <span>Prüfe dein Postfach ({recoveryEmail}). Falls ein Kauf vorliegt, wurde dein Link erneut versendet!</span>
             </div>
           ) : (
@@ -512,12 +512,12 @@ export default function PricingPackages() {
                 value={recoveryEmail}
                 onChange={(e) => setRecoveryEmail(e.target.value)}
                 placeholder="Deine Kauf-E-Mail eingeben..."
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-alt)] text-xs sm:text-sm text-stone-950 focus:outline-hidden focus:border-emerald-700"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--bg-alt)] text-xs sm:text-sm text-stone-950 focus:outline-hidden focus:border-[#3F4F3F]"
               />
               <button
                 type="submit"
                 disabled={recoveryLoading}
-                className="w-full py-2.5 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition cursor-pointer active:scale-95 disabled:opacity-50 shadow-xs"
+                className="w-full py-2.5 px-4 rounded-xl bg-[#3F4F3F] hover:bg-[#344034] text-white text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition cursor-pointer active:scale-95 disabled:opacity-50 shadow-xs"
               >
                 {recoveryLoading ? (
                   <RefreshCw size={14} className="animate-spin" />
@@ -529,7 +529,7 @@ export default function PricingPackages() {
                 )}
               </button>
               {recoveryError && (
-                <span className="text-xs text-rose-700 block">{recoveryError}</span>
+                <span className="text-xs text-[#3F4F3F] block">{recoveryError}</span>
               )}
             </form>
           )}
@@ -595,7 +595,7 @@ export default function PricingPackages() {
           ].map((item, idx) => (
             <div key={idx} className="bg-[var(--bg-card)] rounded-2xl p-4 sm:p-5 border border-[var(--border)] shadow-xs space-y-1.5">
               <h4 className="font-bold text-xs sm:text-sm text-stone-950 flex items-center gap-2">
-                <HelpCircle size={15} className="text-emerald-700 shrink-0" />
+                <HelpCircle size={15} className="text-[#3F4F3F] shrink-0" />
                 <span>{item.q}</span>
               </h4>
               <p className="text-xs sm:text-sm text-stone-700 pl-6 leading-relaxed font-normal">
@@ -608,7 +608,7 @@ export default function PricingPackages() {
 
       {/* 7. ABSCHLUSS-BANNER */}
       <section className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] text-center space-y-4 shadow-md">
-        <Heart size={28} className="text-rose-600 mx-auto" />
+        <Heart size={28} className="text-[#4F614F] mx-auto" />
         <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950">
           Von Herzen für deinen inneren Frieden
         </h3>
@@ -618,13 +618,13 @@ export default function PricingPackages() {
         <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
           <Link
             to="/uebungen"
-            className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-stone-950 hover:border-emerald-600 transition cursor-pointer"
+            className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-stone-950 hover:border-[#4F614F] transition cursor-pointer"
           >
             Atemübungen und PMR testen
           </Link>
           <Link
             to="/ruhe-shop"
-            className="px-5 py-2.5 rounded-full bg-emerald-700 text-white text-xs sm:text-sm font-bold hover:bg-emerald-800 transition shadow-xs cursor-pointer"
+            className="px-5 py-2.5 rounded-full bg-[#3F4F3F] text-white text-xs sm:text-sm font-bold hover:bg-[#344034] transition shadow-xs cursor-pointer"
           >
             Ruhe-Shop öffnen
           </Link>

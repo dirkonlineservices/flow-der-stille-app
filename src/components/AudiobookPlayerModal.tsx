@@ -666,7 +666,7 @@ export function AudiobookPlayerModal({
                   className={`w-full h-2 rounded-lg appearance-none focus:outline-none ${
                     hasListenedDisclaimer 
                       ? 'bg-[var(--border)] cursor-pointer accent-[var(--accent)]' 
-                      : 'bg-amber-500/20 cursor-not-allowed accent-amber-500 opacity-80'
+                      : 'bg-[#5F6F5F]/20 cursor-not-allowed accent-[#5F6F5F] opacity-80'
                   }`}
                 />
               </div>
@@ -674,8 +674,8 @@ export function AudiobookPlayerModal({
               <div className="flex items-center justify-between text-xs font-mono font-medium text-[var(--text-muted)]">
                 <span className="text-stone-950 dark:text-stone-100 font-bold">{formatTime(currentTime)}</span>
                 {!hasListenedDisclaimer ? (
-                  <span className="text-stone-950 dark:text-amber-50 font-sans text-xs font-bold flex items-center gap-1.5 bg-amber-100 dark:bg-amber-900/60 px-2.5 py-1 rounded-lg border border-amber-300 dark:border-amber-700 shadow-2xs">
-                    <Lock size={12} className="text-amber-900 dark:text-amber-300" />
+                  <span className="text-stone-950 dark:text-[#F4F6F2] font-sans text-xs font-bold flex items-center gap-1.5 bg-[#EBEFE8] dark:bg-[#2A3429]/60 px-2.5 py-1 rounded-lg border border-[#C9D1C6] dark:border-[#3F4F3F] shadow-2xs">
+                    <Lock size={12} className="text-[#2A3429] dark:text-[#C9D1C6]" />
                     <span>Rechtlicher Hinweis aktiv (Spulen gesperrt bis {formatTime(DISCLAIMER_DURATION)})</span>
                   </span>
                 ) : (
@@ -688,14 +688,14 @@ export function AudiobookPlayerModal({
               {/* Einmaliger rechtlicher Hinweis – kontrastreich & gut lesbar */}
               {!hasListenedDisclaimer && (
                 <div className="text-xs bg-amber-50 dark:bg-amber-950/50 border-2 border-amber-300 dark:border-amber-700/70 rounded-2xl p-4 flex items-start gap-3 shadow-xs">
-                  <div className="w-8 h-8 rounded-xl bg-amber-200/80 dark:bg-amber-900/70 flex items-center justify-center shrink-0 text-amber-950 dark:text-amber-200 mt-0.5 shadow-2xs">
+                  <div className="w-8 h-8 rounded-xl bg-[#D9E0D5]/80 dark:bg-[#2A3429]/70 flex items-center justify-center shrink-0 text-[#1F2A1F] dark:text-[#D9E0D5] mt-0.5 shadow-2xs">
                     <Lock size={15} />
                   </div>
                   <div className="space-y-1">
                     <strong className="text-stone-950 dark:text-white font-bold block text-xs sm:text-sm">
                       Rechtlicher Hinweis erforderlich
                     </strong>
-                    <span className="text-xs text-stone-800 dark:text-amber-100 font-medium block leading-relaxed">
+                    <span className="text-xs text-stone-800 dark:text-[#EBEFE8] font-medium block leading-relaxed">
                       Bitte lausche der Einleitung einmalig bis {formatTime(DISCLAIMER_DURATION)} Min. Danach werden alle Kapitel und das freie Vor- und Zurückspulen automatisch für dich freigeschaltet.
                     </span>
                   </div>
@@ -713,8 +713,8 @@ export function AudiobookPlayerModal({
                   className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/50 border-2 border-amber-400 dark:border-amber-700/60 text-stone-950 dark:text-amber-50 text-xs flex items-start gap-2.5 shadow-sm"
                 >
                   <AlertCircle size={16} className="text-amber-800 dark:text-amber-400 shrink-0 mt-0.5" />
-                  <div className="flex-1 leading-relaxed text-stone-800 dark:text-amber-100 font-medium">
-                    <strong className="text-stone-950 dark:text-amber-50 font-bold">Hinweis:</strong> {disclaimerNotice}
+                  <div className="flex-1 leading-relaxed text-stone-800 dark:text-[#EBEFE8] font-medium">
+                    <strong className="text-stone-950 dark:text-[#F4F6F2] font-bold">Hinweis:</strong> {disclaimerNotice}
                   </div>
                 </motion.div>
               )}
@@ -730,7 +730,7 @@ export function AudiobookPlayerModal({
                     onClick={() => changeSpeed(spd)}
                     className={`px-2 py-1 rounded-lg text-[11px] font-semibold font-mono transition-colors cursor-pointer ${
                       playbackSpeed === spd
-                        ? 'bg-[var(--accent)] text-white'
+                        ? 'bg-[var(--accent)] text-[var(--on-accent)]'
                         : 'text-[var(--text-muted)] hover:text-[var(--text-main)]'
                     }`}
                   >
@@ -752,7 +752,7 @@ export function AudiobookPlayerModal({
                 <button
                   onClick={togglePlay}
                   disabled={isLoadingAudio}
-                  className="w-14 h-14 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white flex items-center justify-center shadow-lg transition-transform active:scale-95 cursor-pointer disabled:opacity-50"
+                  className="w-14 h-14 rounded-full bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] flex items-center justify-center shadow-lg transition-transform active:scale-95 cursor-pointer disabled:opacity-50"
                   aria-label={isPlaying ? 'Pause' : 'Wiedergabe starten'}
                 >
                   {isLoadingAudio ? (
@@ -811,7 +811,7 @@ export function AudiobookPlayerModal({
                         isActive
                           ? 'bg-[var(--accent)]/15 border-2 border-[var(--accent)] text-[var(--text-main)] shadow-sm cursor-pointer'
                           : isLocked
-                          ? 'bg-[var(--bg-alt)]/60 border-[var(--border)] text-[var(--text-muted)] opacity-85 cursor-not-allowed hover:border-amber-400/50'
+                          ? 'bg-[var(--bg-alt)]/60 border-[var(--border)] text-[var(--text-muted)] opacity-85 cursor-not-allowed hover:border-[#8A9A8A]/50'
                           : 'bg-[var(--bg-alt)] border-[var(--border)] text-[var(--text-muted)] hover:text-[var(--text-main)] hover:border-[var(--accent)]/40 cursor-pointer'
                       }`}
                     >
@@ -825,14 +825,14 @@ export function AudiobookPlayerModal({
                       </div>
 
                       {isLocked ? (
-                        <span className="px-2.5 py-1 rounded-lg text-[10px] font-bold font-mono bg-amber-100 dark:bg-amber-900/60 text-stone-950 dark:text-amber-100 border border-amber-300 dark:border-amber-700/60 flex items-center gap-1 shadow-2xs shrink-0">
-                          <Lock size={10} className="text-amber-900 dark:text-amber-300" />
+                        <span className="px-2.5 py-1 rounded-lg text-[10px] font-bold font-mono bg-[#EBEFE8] dark:bg-[#2A3429]/60 text-stone-950 dark:text-[#EBEFE8] border border-[#C9D1C6] dark:border-[#3F4F3F]/60 flex items-center gap-1 shadow-2xs shrink-0">
+                          <Lock size={10} className="text-[#2A3429] dark:text-[#C9D1C6]" />
                           <span>Gesperrt</span>
                         </span>
                       ) : (
                         <span className={`px-2.5 py-1 rounded-lg text-[10px] font-bold font-mono shrink-0 transition-all ${
                           isActive
-                            ? 'bg-[var(--accent)] text-white shadow-xs flex items-center gap-1.5'
+                            ? 'bg-[var(--accent)] text-[var(--on-accent)] shadow-xs flex items-center gap-1.5'
                             : 'bg-[var(--bg-card)] border border-[var(--border)] text-[var(--text-main)]'
                         }`}>
                           {isActive ? (
@@ -856,7 +856,7 @@ export function AudiobookPlayerModal({
           {/* Footer */}
           <div className="p-4 border-t border-[var(--border)] bg-[var(--bg-alt)]/50 text-center">
             <p className="text-xs text-stone-700 dark:text-stone-300 font-medium">
-              🔒 Geschützt im internen App-Speicher hinterlegt • Keine freie MP3-Datei im Dateisystem
+              Geschützt im internen App-Speicher hinterlegt • Keine freie MP3-Datei im Dateisystem
             </p>
           </div>
         </motion.div>

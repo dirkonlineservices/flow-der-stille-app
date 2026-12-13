@@ -379,15 +379,15 @@ export default function SoundSamplesLanding() {
           {/* Schnelle Vorteilsleiste */}
           <div className="pt-2 flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs text-[var(--text-muted)] font-medium">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-emerald-500 shrink-0" />
+              <CheckCircle2 size={15} className="text-[#4F614F] shrink-0" />
               <span>Sofort im Web abspielbar</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-emerald-500 shrink-0" />
+              <CheckCircle2 size={15} className="text-[#4F614F] shrink-0" />
               <span>Haftungsausschluss vorab übersprungen</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-emerald-500 shrink-0" />
+              <CheckCircle2 size={15} className="text-[#4F614F] shrink-0" />
               <span>100 % werbefrei und ohne Abo</span>
             </span>
           </div>
@@ -415,7 +415,7 @@ export default function SoundSamplesLanding() {
             {/* Box 1: Lisa & Jacqueline */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
-                <Mic size={16} className="text-rose-500 shrink-0" />
+                <Mic size={16} className="text-[#4F614F] shrink-0" />
                 <span>Menschliche Stimme und Herz</span>
               </div>
               <p className="text-[var(--text-muted)]">
@@ -426,7 +426,7 @@ export default function SoundSamplesLanding() {
             {/* Box 2: KI Hintergrundmusik */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
-                <Volume2 size={16} className="text-amber-500 shrink-0" />
+                <Volume2 size={16} className="text-[#4F614F] shrink-0" />
                 <span>Harmonisierende Frequenzen</span>
               </div>
               <p className="text-[var(--text-muted)]">
@@ -437,7 +437,7 @@ export default function SoundSamplesLanding() {
             {/* Box 3: Schnupperübungen */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
-                <Cpu size={16} className="text-teal-500 shrink-0" />
+                <Cpu size={16} className="text-[#4F614F] shrink-0" />
                 <span>Schnupper- und Sofort-Übungen</span>
               </div>
               <p className="text-[var(--text-muted)]">
@@ -463,7 +463,7 @@ export default function SoundSamplesLanding() {
               onClick={() => setSelectedCategory(tab.id)}
               className={`px-4 py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
                 selectedCategory === tab.id
-                  ? 'bg-[var(--accent)] text-white shadow-md scale-105'
+                  ? 'bg-[var(--accent)] text-[var(--on-accent)] shadow-md scale-105'
                   : 'bg-[var(--bg-card)] text-[var(--text-muted)] hover:text-[var(--text-main)] border border-[var(--border)] hover:bg-[var(--bg-alt)]'
               }`}
             >
@@ -512,7 +512,7 @@ export default function SoundSamplesLanding() {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                     {sample.isFree && (
-                      <div className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[9px] font-bold shadow-xs">
+                      <div className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-[#4F614F] text-white text-[9px] font-bold shadow-xs">
                         GRATIS
                       </div>
                     )}
@@ -557,7 +557,7 @@ export default function SoundSamplesLanding() {
                     <span>{sample.voiceInfo}</span>
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <Sparkles size={12} className="text-amber-500" />
+                    <Sparkles size={12} className="text-[#4F614F]" />
                     <span>{sample.musicInfo}</span>
                   </div>
                 </div>
@@ -584,7 +584,7 @@ export default function SoundSamplesLanding() {
 
                   <Link
                     to={sample.shopAnchor}
-                    className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-white text-[var(--text-main)] font-semibold border border-[var(--border)] transition-all flex items-center gap-1.5 ml-auto cursor-pointer"
+                    className="px-3 py-1.5 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--accent)] hover:text-[var(--on-accent)] text-[var(--text-main)] font-semibold border border-[var(--border)] transition-all flex items-center gap-1.5 ml-auto cursor-pointer"
                   >
                     <span>Im Shop ansehen</span>
                     <ArrowRight size={13} />
@@ -598,8 +598,8 @@ export default function SoundSamplesLanding() {
 
       {/* ─── HINWEIS ZUR VOLLVERSION & REGISTRIERUNG ─────────────────── */}
       <section className="px-4 sm:px-6 max-w-4xl mx-auto mb-16">
-        <div className="bg-gradient-to-r from-emerald-900/10 via-[var(--bg-card)] to-emerald-900/10 border border-emerald-500/30 rounded-3xl p-6 sm:p-8 text-center space-y-4 shadow-sm">
-          <div className="w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center mx-auto shadow-md">
+        <div className="bg-gradient-to-r from-[#2A3429]/10 via-[var(--bg-card)] to-[#2A3429]/10 border border-[#5F6F5F]/30 rounded-3xl p-6 sm:p-8 text-center space-y-4 shadow-sm">
+          <div className="w-12 h-12 rounded-2xl bg-[#4F614F] text-white flex items-center justify-center mx-auto shadow-md">
             <ShieldCheck size={24} />
           </div>
           <h3 className="font-serif font-bold text-xl sm:text-2xl text-[var(--text-main)]">
@@ -613,7 +613,7 @@ export default function SoundSamplesLanding() {
             {user ? (
               <Link
                 to="/ruhe-shop"
-                className="px-6 py-3 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-xs sm:text-sm transition-all shadow-md flex items-center gap-2"
+                className="px-6 py-3 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-xs sm:text-sm transition-all shadow-md flex items-center gap-2"
               >
                 <span>Zum Ruhe-Shop und zur Mediathek</span>
                 <ArrowRight size={16} />
@@ -622,7 +622,7 @@ export default function SoundSamplesLanding() {
               <>
                 <Link
                   to="/register"
-                  className="px-6 py-3 rounded-2xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-xs sm:text-sm transition-all shadow-md flex items-center gap-2"
+                  className="px-6 py-3 rounded-2xl bg-[#3F4F3F] hover:bg-[#344034] text-white font-semibold text-xs sm:text-sm transition-all shadow-md flex items-center gap-2"
                 >
                   <span>Kostenfrei und unverbindlich registrieren</span>
                   <ArrowRight size={16} />

@@ -178,10 +178,10 @@ export default function AtemChat() {
 
   // Starter Feelings / Prompt templates
   const starterFeelings = [
-    { label: "Überfordert von Aufgaben 💼", prompt: "Ich fühle mich gerade von meinen Aufgaben und Terminen völlig erdrückt und überfordert. Mein Kopf ist so voll." },
-    { label: "Gedankenkreisen im Kopf 🌀", prompt: "Ich stecke in einem Gedankenkarussell fest und brauche etwas Hilfe, um meine kreisenden Gedanken zu beruhigen." },
-    { label: "Innere Unruhe & Angst 🤍", prompt: "Ich spüre eine unbestimmte innere Unruhe und leichte Angst in meinem Körper. Kannst du mir helfen, mich zu erden?" },
-    { label: "Einfach nur erschöpft 🔋", prompt: "Der Tag heute hat mich all meine Energie gekostet. Ich bin einfach nur leer und erschöpft." },
+    { label: "Überfordert von Aufgaben", prompt: "Ich fühle mich gerade von meinen Aufgaben und Terminen völlig erdrückt und überfordert. Mein Kopf ist so voll." },
+    { label: "Gedankenkreisen im Kopf", prompt: "Ich stecke in einem Gedankenkarussell fest und brauche etwas Hilfe, um meine kreisenden Gedanken zu beruhigen." },
+    { label: "Innere Unruhe & Angst", prompt: "Ich spüre eine unbestimmte innere Unruhe und leichte Angst in meinem Körper. Kannst du mir helfen, mich zu erden?" },
+    { label: "Einfach nur erschöpft", prompt: "Der Tag heute hat mich all meine Energie gekostet. Ich bin einfach nur leer und erschöpft." },
   ];
 
   // Auto-scroll chat to latest message
@@ -376,7 +376,7 @@ export default function AtemChat() {
       <header id="quiet-header" className="sticky top-0 bg-[var(--color-bg-alt)]/90 backdrop-blur-md border-b border-[var(--color-border-main)] z-30 py-4 px-6 md:px-10 transition-all">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="flex items-center space-x-3">
-            <Link to="/" className="p-2 rounded-full hover:bg-[var(--color-bg-card)] text-[#808a82] hover:text-[var(--color-text-main)] transition-colors mr-2">
+            <Link to="/" className="p-2 rounded-full hover:bg-[var(--color-bg-card)] text-[#5F6F5F] hover:text-[var(--color-text-main)] transition-colors mr-2">
               <ArrowLeft className="w-5 h-5" />
             </Link>
             <div className="w-10 h-10 rounded-full bg-[var(--color-accent-primary)] flex items-center justify-center text-white float-slow">
@@ -396,7 +396,7 @@ export default function AtemChat() {
             <button
               id="btn-helpline"
               onClick={() => setShowHelpline(true)}
-              className="flex items-center space-x-2 px-3 py-1.5 rounded-full bg-[#fae1de] hover:bg-[#edd6d4] text-[#cc4c3d] text-xs font-medium cursor-pointer transition-colors"
+              className="flex items-center space-x-2 px-3 py-1.5 rounded-full bg-[#fae1de] hover:bg-[#edd6d4] text-[#9F2F22] text-xs font-medium cursor-pointer transition-colors"
               title="Notfall- und Beratungsnummern"
             >
               <ShieldAlert className="w-4 h-4" />
@@ -431,7 +431,7 @@ export default function AtemChat() {
                   </span>
                 </div>
                 <div className="flex items-center gap-2 mt-0.5">
-                  <div className="text-[10px] text-[#A09E94] uppercase tracking-widest font-semibold">Ganzheitlich begleitend • Ohne Urteile</div>
+                  <div className="text-[10px] text-[#706A60] uppercase tracking-widest font-semibold">Ganzheitlich begleitend • Ohne Urteile</div>
                   {user && !isPremium && (
                     <span className="text-[9px] uppercase font-bold tracking-widest text-[var(--color-text-muted)] bg-stone-200/50 px-2 py-0.5 rounded-full border border-stone-200">
                       {Math.max(0, 3 - dailyUsageCount)} Nachrichten übrig
@@ -442,7 +442,7 @@ export default function AtemChat() {
             </div>
 
             <span className="text-[10px] text-[var(--color-accent-primary)] uppercase tracking-wider font-semibold hidden sm:block flex items-center gap-1">
-              🔒 Deine Privatsphäre ist geschützt
+              Deine Privatsphäre ist geschützt
             </span>
           </div>
 
@@ -487,7 +487,7 @@ export default function AtemChat() {
                   )}
                 </div>
                 {/* Time Indicator */}
-                <span className="text-[10px] text-[#A09E94] mt-1.5 px-3 font-mono">{msg.timestamp}</span>
+                <span className="text-[10px] text-[#706A60] mt-1.5 px-3 font-mono">{msg.timestamp}</span>
               </div>
             ))}
 
@@ -532,22 +532,22 @@ export default function AtemChat() {
 
           {/* User Limits Info Banner */}
           {!user && (
-            <div className="bg-amber-50 border-t border-amber-200 p-4 text-center">
-              <p className="text-sm text-amber-800 font-medium">Melde dich kostenlos an, um 3 Freinachrichten pro Tag im Entspannungsassistenten zu nutzen.</p>
-              <Link to="/register" className="mt-2 inline-flex items-center justify-center px-4 py-2 bg-amber-600 text-white text-xs font-semibold rounded-full hover:bg-amber-700 transition">
+            <div className="bg-[#F4F6F2] border-t border-[#D9E0D5] p-4 text-center">
+              <p className="text-sm text-[#344034] font-medium">Melde dich kostenlos an, um 3 Freinachrichten pro Tag im Entspannungsassistenten zu nutzen.</p>
+              <Link to="/register" className="mt-2 inline-flex items-center justify-center px-4 py-2 bg-[#4F614F] text-white text-xs font-semibold rounded-full hover:bg-[#3F4F3F] transition">
                 Kostenlos registrieren
               </Link>
             </div>
           )}
 
           {user && !isPremium && reachedLimit && (
-            <div className="bg-amber-50 border-t border-amber-200 p-4 text-center">
-              <p className="text-sm text-amber-800 font-medium mb-2">Tägliches Limit von 3 Nachrichten erreicht.</p>
-              <p className="text-xs text-amber-700 mb-3">Schalte Premium frei, um unbegrenzt zu chatten (4,99 € / Monat).</p>
+            <div className="bg-[#F4F6F2] border-t border-[#D9E0D5] p-4 text-center">
+              <p className="text-sm text-[#344034] font-medium mb-2">Tägliches Limit von 3 Nachrichten erreicht.</p>
+              <p className="text-xs text-[#3F4F3F] mb-3">Schalte Premium frei, um unbegrenzt zu chatten (4,99 € / Monat).</p>
               <button onClick={() => {
                 const feature = PRODUCTS.find(p => p.id === 'premium_chat');
                 if (feature) addToCart(feature);
-              }} className="inline-flex items-center justify-center px-4 py-2 bg-amber-600 text-white text-xs font-semibold rounded-full hover:bg-amber-700 transition">
+              }} className="inline-flex items-center justify-center px-4 py-2 bg-[#4F614F] text-white text-xs font-semibold rounded-full hover:bg-[#3F4F3F] transition">
                 Premium freischalten
               </button>
             </div>
@@ -558,7 +558,7 @@ export default function AtemChat() {
             <div className="px-5 py-2.5 bg-[#EBF1EB] text-[#4A574A] border-b border-[var(--color-border-main)] text-xs flex items-center justify-between">
               <span className="flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-[#cc7a6d] animate-pulse" />
-                <span className="font-sans italic">Ich höre dir zu... Sprich ganz gelassen. 🌱</span>
+                <span className="font-sans italic">Ich höre dir zu... Sprich ganz gelassen.</span>
               </span>
               <button
                 type="button"
@@ -604,7 +604,7 @@ export default function AtemChat() {
                 disabled={isLoading || !user || reachedLimit}
                 className="w-full py-4 pl-6 pr-14 rounded-full bg-[var(--color-bg-card)] border border-[var(--color-border-main)] text-sm text-[var(--color-text-main)] focus:outline-none focus:ring-2 focus:ring-[var(--color-accent-primary)]/30 focus:border-[var(--color-accent-primary)] placeholder-[#C0BEB4] transition-all disabled:opacity-60 shadow-inner"
               />
-              <span className="absolute right-4.5 top-4 text-[10px] text-[#A09E94] font-mono tracking-widest uppercase hidden sm:inline select-none">
+              <span className="absolute right-4.5 top-4 text-[10px] text-[#706A60] font-mono tracking-widest uppercase hidden sm:inline select-none">
                 Send ↵
               </span>
             </div>
@@ -637,7 +637,7 @@ export default function AtemChat() {
           </form>
 
           {/* Embedded quiet metadata info */}
-          <div className="px-5 py-3 bg-[var(--color-bg-card)] border-t border-[var(--color-border-main)] text-[10px] text-[#A09E94] uppercase tracking-widest font-semibold flex items-center justify-between">
+          <div className="px-5 py-3 bg-[var(--color-bg-card)] border-t border-[var(--color-border-main)] text-[10px] text-[#706A60] uppercase tracking-widest font-semibold flex items-center justify-between">
             <span className="flex items-center gap-1.5">
               <Info className="w-3.5 h-3.5 text-[var(--color-accent-primary)]" /> Keine Daten werden dauerhaft gespeichert.
             </span>
@@ -739,10 +739,10 @@ export default function AtemChat() {
       </AnimatePresence>
 
       {/* Little warm footer */}
-      <footer className="py-6 px-6 border-t border-[var(--color-border-main)] bg-transparent text-center text-xs text-[#808a82]">
+      <footer className="py-6 px-6 border-t border-[var(--color-border-main)] bg-transparent text-center text-xs text-[#5F6F5F]">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="flex items-center justify-center gap-1">
-            Gestaltet für die App <span className="font-serif italic font-medium">Flow der Stille</span> • In Achtsamkeit gefertigt 🌱
+            Gestaltet für die App <span className="font-serif italic font-medium">Flow der Stille</span> • In Achtsamkeit gefertigt
           </p>
           <div className="flex items-center space-x-4">
             <button onClick={() => setShowHelpline(true)} className="hover:underline hover:text-[var(--color-accent-primary)] cursor-pointer">

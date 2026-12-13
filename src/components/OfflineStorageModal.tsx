@@ -93,12 +93,12 @@ export function OfflineStorageModal({
           {/* Header */}
           <div className="p-5 sm:p-6 border-b border-[var(--border)] flex items-start justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className={`p-2.5 rounded-2xl ${quotaExceededNotice ? 'bg-amber-500/15 text-amber-600' : 'bg-[var(--accent)]/15 text-[var(--accent)]'} shrink-0`}>
+              <div className={`p-2.5 rounded-2xl ${quotaExceededNotice ? 'bg-[#5F6F5F]/15 text-[#4F614F]' : 'bg-[var(--accent)]/15 text-[var(--accent)]'} shrink-0`}>
                 {quotaExceededNotice ? <AlertTriangle size={22} /> : <HardDrive size={22} />}
               </div>
               <div>
                 <h3 className="font-serif font-semibold text-lg text-[var(--text-main)] leading-snug">
-                  {quotaExceededNotice ? 'App-Speicher für Offline-Audios ist voll 💾' : 'App-Speicher für Flugmodus verwalten'}
+                  {quotaExceededNotice ? 'App-Speicher für Offline-Audios ist voll' : 'App-Speicher für Flugmodus verwalten'}
                 </h3>
                 <p className="text-xs text-[var(--text-muted)] mt-0.5">
                   Sicherer interner App-Speicher
@@ -226,7 +226,7 @@ export function OfflineStorageModal({
           <div className="p-5 border-t border-[var(--border)] bg-[var(--bg-alt)]/50">
             <button
               onClick={onClose}
-              className="w-full py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-white font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer shadow-xs"
+              className="w-full py-3 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all active:scale-[0.98] cursor-pointer shadow-xs"
             >
               Fertig
             </button>
