@@ -92,7 +92,7 @@ export default function Datenschutz() {
               <button
                 type="button"
                 onClick={() => openCookieConsentModal()}
-                className="px-4 py-2 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover,#788878)] text-white text-xs font-semibold rounded-xl transition-all shadow-xs"
+                className="px-4 py-2 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover,#788878)] text-[var(--on-accent)] text-xs font-semibold rounded-xl transition-all shadow-xs"
               >
                 Cookie-Einstellungen anpassen
               </button>

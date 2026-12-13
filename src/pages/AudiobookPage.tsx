@@ -660,7 +660,7 @@ export default function AudiobookPage() {
         {showPurchaseCelebration && (
           <div className="p-4 sm:p-5 rounded-2xl bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 text-[#2A3429] dark:text-[#D9E0D5] flex items-center justify-between gap-3 shadow-md">
             <div className="flex items-center gap-3">
-              <CheckCircle2 className="w-5 h-5 text-[#4F614F] shrink-0" />
+              <CheckCircle2 className="w-5 h-5 text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
               <div>
                 <span className="font-bold text-xs sm:text-sm block">Herzlichen Glückwunsch zum Kauf!</span>
                 <span className="text-[11px] sm:text-xs opacity-90 block">Dein Hörbuch wurde erfolgreich freigeschaltet. Der Player und alle Kapitel stehen dir ab sofort bereit.</span>
@@ -669,7 +669,7 @@ export default function AudiobookPage() {
             <button
               type="button"
               onClick={() => setShowPurchaseCelebration(false)}
-              className="text-[#3F4F3F] hover:text-[#2A3429] p-1.5 rounded-lg hover:bg-[#5F6F5F]/10 cursor-pointer transition-colors shrink-0"
+              className="text-[#3F4F3F] dark:text-[#C9D1C6] hover:text-[#2A3429] p-1.5 rounded-lg hover:bg-[#5F6F5F]/10 cursor-pointer transition-colors shrink-0"
               title="Meldung schließen"
             >
               <X size={16} />

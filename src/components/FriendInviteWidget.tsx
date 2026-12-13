@@ -193,7 +193,7 @@ export const FriendInviteWidget: React.FC = () => {
         <div className="flex items-center gap-4">
           <Link
             to="/login?redirectTo=/?scroll=freunde-werben"
-            className="py-3 px-6 rounded-xl bg-[var(--color-accent-primary)] text-white font-semibold text-sm shadow-sm hover:bg-[var(--color-accent-hover)] transition-all flex items-center justify-center gap-2"
+            className="py-3 px-6 rounded-xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] font-semibold text-sm shadow-sm hover:bg-[var(--color-accent-hover)] transition-all flex items-center justify-center gap-2"
           >
             Anmelden & Teilnehmen
           </Link>
@@ -248,7 +248,7 @@ export const FriendInviteWidget: React.FC = () => {
           />
           <button
             onClick={handleCopyLink}
-            className="px-5 py-3 rounded-xl bg-[var(--color-accent-primary)] text-white font-semibold text-xs shrink-0 hover:bg-[var(--color-accent-hover)] transition-all flex items-center justify-center gap-1.5 cursor-pointer shadow-sm active:scale-95"
+            className="px-5 py-3 rounded-xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] font-semibold text-xs shrink-0 hover:bg-[var(--color-accent-hover)] transition-all flex items-center justify-center gap-1.5 cursor-pointer shadow-sm active:scale-95"
           >
             {copiedLink ? <CheckCircle2 size={15} /> : <Copy size={15} />}
             <span>{copiedLink ? 'Kopiert!' : 'Link kopieren'}</span>
@@ -340,7 +340,7 @@ export const FriendInviteWidget: React.FC = () => {
       {/* Reel & Story Vorlage Section */}
       <div className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-3xl p-6 md:p-8 shadow-sm text-[var(--color-text-main)]">
         <div className="flex items-center gap-3 mb-3">
-          <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] flex items-center justify-center">
+          <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#C9D1C6] flex items-center justify-center">
             <Video size={20} />
           </div>
           <div>
@@ -369,7 +369,7 @@ export const FriendInviteWidget: React.FC = () => {
       {/* Recommendations Section */}
       <div className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-3xl p-6 md:p-8 shadow-sm text-[var(--color-text-main)]">
         <div className="flex items-center gap-3 mb-4">
-          <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] flex items-center justify-center">
+          <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#C9D1C6] flex items-center justify-center">
             <Heart size={20} />
           </div>
           <h3 className="text-lg font-serif font-medium">

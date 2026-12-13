@@ -42,7 +42,7 @@ export default function Shop() {
 
       <section>
         <h2 className="text-2xl font-serif text-[var(--color-text-main)] mb-6 flex items-center gap-2">
-          <ShieldCheck className="text-[#4F614F]" /> Geführte Meditationen
+          <ShieldCheck className="text-[#4F614F] dark:text-[#C9D1C6]" /> Geführte Meditationen
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {PRODUCTS.filter(p => p.category === 'meditation').map(product => (
@@ -90,7 +90,7 @@ function ProductCard({ product, isPurchased, onAddToCart }: { product: any, isPu
       ) : (
         <button 
           onClick={onAddToCart}
-          className="w-full py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white text-sm font-medium rounded-xl transition-all shadow-sm active:scale-95"
+          className="w-full py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] text-sm font-medium rounded-xl transition-all shadow-sm active:scale-95"
         >
           In den Warenkorb
         </button>

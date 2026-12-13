@@ -300,7 +300,7 @@ export default function CookieBanner() {
         {step === 1 && (
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-[var(--bg-main)] text-[#344034] shrink-0 border border-[var(--border)]">
+              <div className="w-12 h-12 rounded-full flex items-center justify-center bg-[var(--bg-main)] text-[#344034] dark:text-[#C9D1C6] shrink-0 border border-[var(--border)]">
                 <Wind size={22} />
               </div>
               <div>
@@ -313,7 +313,7 @@ export default function CookieBanner() {
 
             <p className="text-sm leading-relaxed mb-5 text-stone-700">
               Damit Meditationen und Selbsthypnosen abspielen, dein Konto angemeldet bleibt und Käufe freigeschaltet werden, braucht die Seite ein paar notwendige Cookies. Alles andere entscheidest du in Ruhe. Ändern kannst du deine Wahl jederzeit unten rechts unter „Cookie-Einstellungen“. Mehr dazu in der{' '}
-              <Link to="/datenschutz" className="underline hover:opacity-80 font-medium text-[#344034]">
+              <Link to="/datenschutz" className="underline hover:opacity-80 font-medium text-[#344034] dark:text-[#C9D1C6]">
                 Datenschutzerklärung
               </Link>.
             </p>
@@ -325,7 +325,7 @@ export default function CookieBanner() {
                 className="w-full flex items-center justify-between p-4 text-left font-medium text-sm transition-colors hover:opacity-80 text-stone-950 cursor-pointer"
               >
                 <span className="flex items-center gap-2">
-                  <Info size={16} className="text-[#344034]" />
+                  <Info size={16} className="text-[#344034] dark:text-[#C9D1C6]" />
                   <span>Wofür wir Cookies nutzen</span>
                 </span>
                 {showAccordion ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
@@ -363,11 +363,11 @@ export default function CookieBanner() {
             </div>
 
             <div className="flex items-center justify-center gap-3 text-xs pt-4 border-t mt-5 border-[var(--border)] text-stone-700 font-medium">
-              <Link to="/datenschutz" className="hover:underline text-[#344034]">
+              <Link to="/datenschutz" className="hover:underline text-[#344034] dark:text-[#C9D1C6]">
                 Datenschutz
               </Link>
               <span>·</span>
-              <Link to="/impressum" className="hover:underline text-[#344034]">
+              <Link to="/impressum" className="hover:underline text-[#344034] dark:text-[#C9D1C6]">
                 Impressum
               </Link>
             </div>

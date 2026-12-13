@@ -505,7 +505,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
               <div className="px-6 py-5 space-y-4">
 
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
-                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0 mt-0.5">
+                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0 mt-0.5">
                     <Users size={18} />
                   </div>
                   <div>
@@ -517,7 +517,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
                 </div>
 
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
-                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0 mt-0.5">
+                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0 mt-0.5">
                     <CreditCard size={18} />
                   </div>
                   <div>
@@ -529,7 +529,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
                 </div>
 
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
-                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0 mt-0.5">
+                  <div className="p-2 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0 mt-0.5">
                     <Building2 size={18} />
                   </div>
                   <div>

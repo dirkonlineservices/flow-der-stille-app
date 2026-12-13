@@ -168,7 +168,7 @@ export default function ResetPassword() {
           animate={{ opacity: 1, scale: 1 }}
           className="w-full max-w-md bg-[var(--bg-card)] p-8 md:p-10 rounded-3xl shadow-md border border-[var(--border)] text-center"
         >
-          <div className="w-16 h-16 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#4F614F] rounded-full flex items-center justify-center mx-auto mb-6 border border-[#D9E0D5] dark:border-[#344034]/40 shadow-sm">
+          <div className="w-16 h-16 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#4F614F] dark:text-[#C9D1C6] rounded-full flex items-center justify-center mx-auto mb-6 border border-[#D9E0D5] dark:border-[#344034]/40 shadow-sm">
             <CheckCircle2 size={32} />
           </div>
           <h2 className="text-2xl font-serif font-bold text-[var(--text-main)] mb-3">Passwort erfolgreich geändert!</h2>
@@ -196,7 +196,7 @@ export default function ResetPassword() {
           animate={{ opacity: 1, y: 0 }}
           className="w-full max-w-md bg-[var(--bg-card)] p-8 md:p-10 rounded-3xl shadow-md border border-[var(--border)] text-center"
         >
-          <div className="w-16 h-16 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#4F614F] rounded-full flex items-center justify-center mx-auto mb-6 border border-[#D9E0D5] dark:border-[#344034]/40 shadow-sm">
+          <div className="w-16 h-16 bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 text-[#4F614F] dark:text-[#C9D1C6] rounded-full flex items-center justify-center mx-auto mb-6 border border-[#D9E0D5] dark:border-[#344034]/40 shadow-sm">
             <AlertCircle size={32} />
           </div>
           <h2 className="text-2xl font-serif font-bold text-[var(--text-main)] mb-3">Link abgelaufen oder ungültig</h2>

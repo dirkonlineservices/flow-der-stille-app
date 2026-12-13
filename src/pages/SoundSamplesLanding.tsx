@@ -379,15 +379,15 @@ export default function SoundSamplesLanding() {
           {/* Schnelle Vorteilsleiste */}
           <div className="pt-2 flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs text-[var(--text-muted)] font-medium">
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-[#4F614F] shrink-0" />
+              <CheckCircle2 size={15} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
               <span>Sofort im Web abspielbar</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-[#4F614F] shrink-0" />
+              <CheckCircle2 size={15} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
               <span>Haftungsausschluss vorab übersprungen</span>
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={15} className="text-[#4F614F] shrink-0" />
+              <CheckCircle2 size={15} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
               <span>100 % werbefrei und ohne Abo</span>
             </span>
           </div>
@@ -415,7 +415,7 @@ export default function SoundSamplesLanding() {
             {/* Box 1: Lisa & Jacqueline */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
-                <Mic size={16} className="text-[#4F614F] shrink-0" />
+                <Mic size={16} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
                 <span>Menschliche Stimme und Herz</span>
               </div>
               <p className="text-[var(--text-muted)]">
@@ -426,7 +426,7 @@ export default function SoundSamplesLanding() {
             {/* Box 2: KI Hintergrundmusik */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
-                <Volume2 size={16} className="text-[#4F614F] shrink-0" />
+                <Volume2 size={16} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
                 <span>Harmonisierende Frequenzen</span>
               </div>
               <p className="text-[var(--text-muted)]">
@@ -437,7 +437,7 @@ export default function SoundSamplesLanding() {
             {/* Box 3: Schnupperübungen */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
-                <Cpu size={16} className="text-[#4F614F] shrink-0" />
+                <Cpu size={16} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
                 <span>Schnupper- und Sofort-Übungen</span>
               </div>
               <p className="text-[var(--text-muted)]">
@@ -469,7 +469,7 @@ export default function SoundSamplesLanding() {
             >
               <span>{tab.label}</span>
               <span className={`px-1.5 py-0.2 rounded-full text-[10px] ${
-                selectedCategory === tab.id ? 'bg-white/25 text-white' : 'bg-[var(--bg-alt)] text-[var(--text-muted)]'
+                selectedCategory === tab.id ? 'bg-black/10 text-[var(--on-accent)]' : 'bg-[var(--bg-alt)] text-[var(--text-muted)]'
               }`}>
                 {tab.count}
               </span>
@@ -557,7 +557,7 @@ export default function SoundSamplesLanding() {
                     <span>{sample.voiceInfo}</span>
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <Sparkles size={12} className="text-[#4F614F]" />
+                    <Sparkles size={12} className="text-[#4F614F] dark:text-[#C9D1C6]" />
                     <span>{sample.musicInfo}</span>
                   </div>
                 </div>

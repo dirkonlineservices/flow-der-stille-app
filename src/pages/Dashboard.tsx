@@ -229,7 +229,7 @@ export default function Dashboard() {
               <div className="flex items-center justify-between gap-3 mb-2.5">
                 <div className="flex items-center gap-2">
                   <span className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#8A9A8A] text-xs font-bold uppercase tracking-wider">
-                    <Sparkles size={13} className="text-[#4F614F]" />
+                    <Sparkles size={13} className="text-[#4F614F] dark:text-[#C9D1C6]" />
                     Dein Start in den Tag
                   </span>
                   <span className="text-xs text-[var(--color-text-muted)] hidden sm:inline">• Tägliche Weisheit</span>
@@ -262,7 +262,7 @@ export default function Dashboard() {
                 className={`flex items-center gap-2 px-5 py-3 rounded-2xl text-sm font-semibold transition-all ${
                   isCompleted 
                     ? 'bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 text-[#4F614F] dark:text-[#8A9A8A] cursor-default shadow-sm' 
-                    : 'bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white shadow-sm active:scale-95 cursor-pointer'
+                    : 'bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] shadow-sm active:scale-95 cursor-pointer'
                 }`}
               >
                 {isCompleted ? <CheckCircle size={16} className="text-[#4F614F] dark:text-[#8A9A8A]" /> : <Circle size={16} />}
@@ -334,7 +334,7 @@ export default function Dashboard() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-[var(--color-border-main)]">
               <div>
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-[var(--color-accent-primary)] text-white flex items-center gap-1.5">
+                  <span className="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-[var(--color-accent-primary)] text-[var(--on-accent)] flex items-center gap-1.5">
                     <Headphones size={13} />
                     Klangproben
                   </span>
@@ -348,7 +348,7 @@ export default function Dashboard() {
               </div>
               <Link
                 to="/klangproben"
-                className="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white text-xs font-semibold shadow-xs transition-all shrink-0 cursor-pointer active:scale-95"
+                className="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] text-xs font-semibold shadow-xs transition-all shrink-0 cursor-pointer active:scale-95"
               >
                 <Headphones size={14} />
                 <span>In alle Klangproben reinhören →</span>
@@ -372,7 +372,7 @@ export default function Dashboard() {
                   }}
                   className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all cursor-pointer ${
                     klangprobeFilter === cat.id
-                      ? 'bg-[var(--color-accent-primary)] text-white shadow-xs'
+                      ? 'bg-[var(--color-accent-primary)] text-[var(--on-accent)] shadow-xs'
                       : 'bg-[var(--color-bg-alt)] text-[var(--color-text-muted)] hover:text-[var(--color-text-main)] border border-[var(--color-border-main)]'
                   }`}
                 >
@@ -430,7 +430,7 @@ export default function Dashboard() {
           <QuickActionCard 
             title={t('home.card.morning.title')} 
             description={t('home.card.morning.desc')}
-            icon={<Sun className="text-[#4F614F]" />}
+            icon={<Sun className="text-[#4F614F] dark:text-[#C9D1C6]" />}
             to="/morgenritual"
           />
           <QuickActionCard 
@@ -442,7 +442,7 @@ export default function Dashboard() {
           <QuickActionCard 
             title={t('home.card.meal.title')} 
             description={t('home.card.meal.desc')}
-            icon={<Coffee className="text-[#4F614F]" />}
+            icon={<Coffee className="text-[#4F614F] dark:text-[#C9D1C6]" />}
             to="/recipes"
           />
           <QuickActionCard 
@@ -477,7 +477,7 @@ export default function Dashboard() {
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-bg-card)] text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--color-accent-primary)]"
               title="Folge uns auf WhatsApp"
             >
-              <MessageCircle size={15} className="text-[#4F614F]" />
+              <MessageCircle size={15} className="text-[#4F614F] dark:text-[#C9D1C6]" />
               <span>WhatsApp</span>
             </a>
 
@@ -488,7 +488,7 @@ export default function Dashboard() {
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-bg-card)] text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--color-accent-primary)]"
               title="Folge uns auf Instagram"
             >
-              <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#4F614F]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#4F614F] dark:text-[#C9D1C6]" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
                 <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
@@ -503,7 +503,7 @@ export default function Dashboard() {
               className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-bg-card)] text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs sm:text-sm font-medium transition shadow-2xs hover:border-[var(--color-accent-primary)]"
               title="Folge uns auf Facebook"
             >
-              <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#4F614F]" fill="currentColor">
+              <svg viewBox="0 0 24 24" className="w-4 h-4 text-[#4F614F] dark:text-[#C9D1C6]" fill="currentColor">
                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
               </svg>
               <span>Facebook</span>
@@ -511,7 +511,7 @@ export default function Dashboard() {
 
             <button
               onClick={handleShareApp}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white text-xs sm:text-sm font-semibold transition shadow-2xs cursor-pointer active:scale-95"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shadow-2xs cursor-pointer active:scale-95"
               title="Flow der Stille mit Freunden teilen"
             >
               <Share2 size={15} />

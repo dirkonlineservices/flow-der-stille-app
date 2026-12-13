@@ -175,8 +175,8 @@ export default function QuickSocialUnlockBox({
   return (
     <div className={`w-full rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] shadow-xs transition-all ${compact ? 'p-3.5 sm:p-4' : 'p-4 sm:p-6'}`}>
       <div className="space-y-1 mb-3 text-left">
-        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#2A3429]">
-          <Sparkles size={14} className="shrink-0 text-[#344034]" />
+        <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#2A3429] dark:text-[#C9D1C6]">
+          <Sparkles size={14} className="shrink-0 text-[#344034] dark:text-[#C9D1C6]" />
           <span>{displayTitle}</span>
         </div>
         {displaySubtitle && (
@@ -246,12 +246,12 @@ export default function QuickSocialUnlockBox({
       {/* Transparenter Haftungsausschluss & Kenntnisnahme bei der 1-Klick-Registrierung */}
       <div className="mt-3 p-2.5 rounded-xl bg-[var(--bg-alt)]/70 border border-[var(--border)] text-[11px] text-[var(--text-muted)] space-y-1 text-left">
         <div className="flex items-center gap-1.5 font-semibold text-[var(--text-main)]">
-          <ShieldCheck size={14} className="text-[#344034] shrink-0" />
+          <ShieldCheck size={14} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
           <span>Haftungsausschluss und Nutzungsbedingungen:</span>
         </div>
         <p className="leading-relaxed">
           Mit Klick auf Apple, Google oder Facebook bestätigst du, dass du unseren{' '}
-          <Link to="/rechtliches#haftungsausschluss" target="_blank" className="text-[#344034] underline font-bold hover:opacity-80">
+          <Link to="/rechtliches#haftungsausschluss" target="_blank" className="text-[#344034] dark:text-[#C9D1C6] underline font-bold hover:opacity-80">
             Haftungsausschluss
           </Link>{' '}
           (Entspannungsanwendung, kein Heilversprechen, niemals beim Autofahren hören) sowie unsere{' '}
@@ -275,7 +275,7 @@ export default function QuickSocialUnlockBox({
         {showAppPush && (
           <Link
             to="/app"
-            className="text-[10px] font-mono text-[#344034] hover:underline inline-flex items-center gap-1 font-semibold"
+            className="text-[10px] font-mono text-[#344034] dark:text-[#C9D1C6] hover:underline inline-flex items-center gap-1 font-semibold"
           >
             <Smartphone size={11} />
             <span>App für iPhone und Android</span>

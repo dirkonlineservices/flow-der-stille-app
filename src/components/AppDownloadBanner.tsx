@@ -19,10 +19,10 @@ export function AppDownloadBanner() {
         {/* Left side: text and info */}
         <div className="flex-1 text-center sm:text-left min-w-0">
           <div className="flex items-center justify-center sm:justify-start gap-1.5 mb-1.5">
-            <span className="w-6 h-6 rounded-full bg-[#344034]/10 text-[#2A3429] group-hover:bg-black group-hover:text-white transition-colors flex items-center justify-center shrink-0">
+            <span className="w-6 h-6 rounded-full bg-[#344034]/10 text-[#2A3429] dark:text-[#C9D1C6] group-hover:bg-black group-hover:text-white transition-colors flex items-center justify-center shrink-0">
               <Smartphone size={13} />
             </span>
-            <span className="text-xs font-bold uppercase tracking-wider text-[#2A3429] transition-colors">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#2A3429] dark:text-[#C9D1C6] transition-colors">
               Jetzt für iPhone und Android
             </span>
           </div>
@@ -34,7 +34,7 @@ export function AppDownloadBanner() {
           </p>
           <Link
             to="/app"
-            className="text-xs font-semibold text-[#2A3429] hover:underline inline-flex items-center gap-1 transition-colors"
+            className="text-xs font-semibold text-[#2A3429] dark:text-[#C9D1C6] hover:underline inline-flex items-center gap-1 transition-colors"
           >
             Alle App-Features und Details ansehen →
           </Link>

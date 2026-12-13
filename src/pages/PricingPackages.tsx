@@ -55,7 +55,7 @@ export default function PricingPackages() {
       {/* 1. HERO HEADER: Plakativ & klar */}
       <section className="text-center space-y-4 max-w-3xl mx-auto pt-6">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EBEFE8] text-[#1F2A1F] text-xs font-bold uppercase tracking-wider border border-[#C9D1C6]">
-          <Sparkles size={14} className="text-[#3F4F3F]" />
+          <Sparkles size={14} className="text-[#3F4F3F] dark:text-[#C9D1C6]" />
           <span>Faire Modelle • Garantiert ohne Abonnement</span>
         </div>
 
@@ -123,7 +123,7 @@ export default function PricingPackages() {
                   <span className="text-3xl sm:text-4xl font-bold font-serif text-stone-950 tracking-tight whitespace-nowrap">0 €</span>
                   <span className="text-xs text-stone-600 font-semibold whitespace-nowrap">dauerhaft kostenfrei</span>
                 </div>
-                <span className="text-xs text-[#2A3429] block mt-0.5 font-bold">
+                <span className="text-xs text-[#2A3429] dark:text-[#C9D1C6] block mt-0.5 font-bold">
                   Keine E-Mail • Keine Zahlungsdaten
                 </span>
               </div>
@@ -131,23 +131,23 @@ export default function PricingPackages() {
               {/* Feature List */}
               <ul className="space-y-3 text-xs sm:text-sm text-stone-700">
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Kapitel 1 beider Hörbücher:</strong> Über 28 Minuten gratis in voller Länge hören</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Geführte Atemübung und PMR:</strong> Sofortige Beruhigung des Nervensystems (nach Haftungsausschluss)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">100 % werbefrei</strong> im Web-Player</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <X size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <X size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span className="text-stone-600">Kein geräteübergreifendes Merken des Hörfortschritts</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <X size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <X size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span className="text-stone-600">Volle Selbsthypnosen und Meditationen nicht freigeschaltet</span>
                 </li>
               </ul>
@@ -158,7 +158,7 @@ export default function PricingPackages() {
                 to="/hoerbuecher"
                 className="w-full py-3.5 px-4 rounded-2xl bg-[var(--bg-alt)] hover:bg-[var(--border)] text-stone-950 font-bold text-xs sm:text-sm border border-[var(--border)] transition-all flex items-center justify-center gap-2 cursor-pointer text-center"
               >
-                <Play size={15} className="fill-current text-[#3F4F3F]" />
+                <Play size={15} className="fill-current text-[#3F4F3F] dark:text-[#C9D1C6]" />
                 <span>Jetzt gratis reinhören</span>
               </Link>
               <p className="text-xs text-center text-stone-600">
@@ -180,7 +180,7 @@ export default function PricingPackages() {
                 <span className="text-xs font-mono uppercase tracking-wider font-bold text-[#1F2A1F] bg-[#EBEFE8] px-3 py-1 rounded-full border border-[#C9D1C6] whitespace-nowrap">
                   Hörer-Konto
                 </span>
-                <span className="text-xs text-[#2A3429] font-bold whitespace-nowrap">1-Klick-Aktivierung</span>
+                <span className="text-xs text-[#2A3429] dark:text-[#C9D1C6] font-bold whitespace-nowrap">1-Klick-Aktivierung</span>
               </div>
 
               <div>
@@ -197,7 +197,7 @@ export default function PricingPackages() {
                   <span className="text-3xl sm:text-4xl font-bold font-serif text-stone-950 tracking-tight whitespace-nowrap">0 €</span>
                   <span className="text-xs text-stone-600 font-semibold whitespace-nowrap">dauerhaft kostenfrei</span>
                 </div>
-                <span className="text-xs text-[#2A3429] block mt-0.5 font-bold">
+                <span className="text-xs text-[#2A3429] dark:text-[#C9D1C6] block mt-0.5 font-bold">
                   Garantiert kein Abo • Keine Zahlungsdaten
                 </span>
               </div>
@@ -210,7 +210,7 @@ export default function PricingPackages() {
                 <div className="space-y-1.5">
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 min-w-0">
-                      <Moon size={14} className="text-[#3F4F3F] shrink-0" />
+                      <Moon size={14} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                       <span className="text-stone-950 font-bold truncate">
                         Selbsthypnose: Tiefer Schlaf
                       </span>
@@ -219,7 +219,7 @@ export default function PricingPackages() {
                   </div>
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2 min-w-0">
-                      <Heart size={14} className="text-[#4F614F] shrink-0" />
+                      <Heart size={14} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
                       <span className="text-stone-950 font-bold truncate">
                         Meditation: Herzöffnung
                       </span>
@@ -232,23 +232,23 @@ export default function PricingPackages() {
               {/* Feature List */}
               <ul className="space-y-2.5 text-xs sm:text-sm text-stone-700">
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">2 Voll-Sessions dauerhaft gratis:</strong> Schlaf-Selbsthypnose und Herz-Meditation in voller Länge streamen (Wert: 3,98&nbsp;€)</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Persönlicher Ruhebereich:</strong> Tägliche Impulse reflektieren, Streaks (Serie an Tagen) und Reflexions-Historie speichern</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Interaktive Praxis:</strong> SOS-Atemübungen, interaktiver Atemraum, Morgen- und Abendrituale sowie Ernährungstipps</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Geräteübergreifendes Streaming:</strong> Im Web-Player und in der kostenlosen App für iPhone und Android nahtlos weiterhören</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">1-Klick-Anmeldung:</strong> Über Google, Meta (Facebook) oder E-Mail, garantiert 0&nbsp;€ und kein Abo</span>
                 </li>
               </ul>
@@ -257,7 +257,7 @@ export default function PricingPackages() {
             <div className="pt-4 space-y-2">
               {user ? (
                 <div className="p-3.5 rounded-2xl bg-[#EBEFE8] border border-[#C9D1C6] text-[#1F2A1F] text-center text-xs font-bold flex items-center justify-center gap-2">
-                  <UserCheck size={16} className="text-[#3F4F3F]" />
+                  <UserCheck size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6]" />
                   <span>Du bist eingeloggt. Deine 2 Gratis-Sessions stehen bereit!</span>
                 </div>
               ) : (
@@ -271,7 +271,7 @@ export default function PricingPackages() {
               )}
               <p className="text-xs text-center text-stone-600">
                 <span>Über Google, Meta (Facebook) oder E-Mail</span>
-                <span className="block mt-0.5 whitespace-nowrap font-medium text-[#2A3429]">
+                <span className="block mt-0.5 whitespace-nowrap font-medium text-[#2A3429] dark:text-[#C9D1C6]">
                   100&nbsp;% sicher und abofrei
                 </span>
               </p>
@@ -317,7 +317,7 @@ export default function PricingPackages() {
                 <div className="p-3 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                   <div className="flex items-center justify-between gap-2 font-bold text-stone-950">
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <BookOpen size={14} className="text-[#344034] shrink-0" />
+                      <BookOpen size={14} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                       <span className="truncate">Hörbücher</span>
                       <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">4,99&nbsp;€</span>
                     </span>
@@ -331,7 +331,7 @@ export default function PricingPackages() {
                 <div className="p-3 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                   <div className="flex items-center justify-between gap-2 font-bold text-stone-950">
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <Moon size={14} className="text-[#344034] shrink-0" />
+                      <Moon size={14} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                       <span className="truncate">Gezielte Selbsthypnosen</span>
                       <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">1,99&nbsp;€</span>
                     </span>
@@ -345,7 +345,7 @@ export default function PricingPackages() {
                 <div className="p-3 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-1">
                   <div className="flex items-center justify-between gap-2 font-bold text-stone-950">
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <Heart size={14} className="text-[#3F4F3F] shrink-0" />
+                      <Heart size={14} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                       <span className="truncate">Geführte Meditationen</span>
                       <span className="text-[11px] font-mono text-[#1F2A1F] bg-[#EBEFE8] px-1.5 py-0.5 rounded-md whitespace-nowrap shrink-0">1,99&nbsp;€</span>
                     </span>
@@ -360,11 +360,11 @@ export default function PricingPackages() {
               {/* Feature List */}
               <ul className="space-y-2 text-xs sm:text-sm text-stone-700 pt-1">
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Privater Magic Link per E-Mail:</strong> Direkt nach Kauf auf jedem Gerät öffnen und hören</span>
                 </li>
                 <li className="flex items-start gap-2.5">
-                  <Check size={16} className="text-[#3F4F3F] shrink-0 mt-0.5" />
+                  <Check size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0 mt-0.5" />
                   <span><strong className="text-stone-950">Web- und App-Streaming inklusive:</strong> Direkt im Web-Player oder in der kostenlosen App für iPhone und Android streamen</span>
                 </li>
               </ul>
@@ -495,13 +495,13 @@ export default function PricingPackages() {
         {/* Fallback Box: Link erneut zusenden */}
         <div className="max-w-md mx-auto p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] shadow-sm space-y-3">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-stone-950">
-            <Mail size={16} className="text-[#3F4F3F]" />
+            <Mail size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6]" />
             <span>Magic Link verlegt? Kein Problem:</span>
           </div>
 
           {recoverySent ? (
             <div className="p-3.5 rounded-xl bg-[#EBEFE8] border border-[#C9D1C6] text-[#1F2A1F] text-xs font-semibold flex items-center gap-2">
-              <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
+              <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
               <span>Prüfe dein Postfach ({recoveryEmail}). Falls ein Kauf vorliegt, wurde dein Link erneut versendet!</span>
             </div>
           ) : (
@@ -529,7 +529,7 @@ export default function PricingPackages() {
                 )}
               </button>
               {recoveryError && (
-                <span className="text-xs text-[#3F4F3F] block">{recoveryError}</span>
+                <span className="text-xs text-[#3F4F3F] dark:text-[#C9D1C6] block">{recoveryError}</span>
               )}
             </form>
           )}
@@ -595,7 +595,7 @@ export default function PricingPackages() {
           ].map((item, idx) => (
             <div key={idx} className="bg-[var(--bg-card)] rounded-2xl p-4 sm:p-5 border border-[var(--border)] shadow-xs space-y-1.5">
               <h4 className="font-bold text-xs sm:text-sm text-stone-950 flex items-center gap-2">
-                <HelpCircle size={15} className="text-[#3F4F3F] shrink-0" />
+                <HelpCircle size={15} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                 <span>{item.q}</span>
               </h4>
               <p className="text-xs sm:text-sm text-stone-700 pl-6 leading-relaxed font-normal">
@@ -608,7 +608,7 @@ export default function PricingPackages() {
 
       {/* 7. ABSCHLUSS-BANNER */}
       <section className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] text-center space-y-4 shadow-md">
-        <Heart size={28} className="text-[#4F614F] mx-auto" />
+        <Heart size={28} className="text-[#4F614F] dark:text-[#C9D1C6] mx-auto" />
         <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950">
           Von Herzen für deinen inneren Frieden
         </h3>

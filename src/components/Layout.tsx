@@ -148,7 +148,7 @@ export default function Layout() {
             className="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-full bg-[var(--bg-card)]/90 backdrop-blur-md border border-[var(--border)] text-[var(--text-main)] text-xs font-semibold hover:border-[var(--accent)] hover:bg-[var(--bg-alt)] transition-all shadow-xs cursor-pointer"
             title="Flow der Stille App für iPhone und Android"
           >
-            <Smartphone size={15} className="shrink-0 text-[#2A3429]" />
+            <Smartphone size={15} className="shrink-0 text-[#2A3429] dark:text-[#C9D1C6]" />
             <span className="font-medium">App</span>
           </Link>
         )}
@@ -177,7 +177,7 @@ export default function Layout() {
               className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-stone-100 border border-stone-300 text-stone-900 text-xs font-semibold cursor-pointer"
               title="Mein Bereich"
             >
-              <User size={13} className="text-[#344034]" />
+              <User size={13} className="text-[#344034] dark:text-[#C9D1C6]" />
               <span className="text-[11px]">Bereich</span>
             </Link>
           )}
@@ -388,7 +388,7 @@ export default function Layout() {
                     onClick={() => handleMenuClick('Klangproben')}
                     className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[#8A9A8A] transition-all text-left shadow-xs group"
                   >
-                    <div className="w-11 h-11 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
+                    <div className="w-11 h-11 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
                       <Headphones size={22} />
                     </div>
                     <div>

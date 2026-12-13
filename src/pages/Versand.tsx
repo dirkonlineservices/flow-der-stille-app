@@ -40,7 +40,7 @@ export default function Versand() {
 
       <header>
         <div className="flex items-center gap-2 mb-2">
-          <span className="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-[var(--color-accent-primary)] text-white">
+          <span className="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-md bg-[var(--color-accent-primary)] text-[var(--on-accent)]">
             Informationen
           </span>
           <span className="text-xs text-[var(--color-text-muted)]">Transparenz und Sicherheit</span>

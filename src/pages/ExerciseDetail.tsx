@@ -281,7 +281,7 @@ export default function ExerciseDetail() {
                         className={`px-6 py-3 rounded-full font-medium text-sm transition-all shadow-sm ${
                           progressSaved 
                             ? 'bg-[#F4F6F2] text-[#344034] border border-[#EBEFE8] cursor-default' 
-                            : 'bg-[var(--color-accent-primary)] text-white hover:bg-[var(--color-accent-hover)] active:scale-95'
+                            : 'bg-[var(--color-accent-primary)] text-[var(--on-accent)] hover:bg-[var(--color-accent-hover)] active:scale-95'
                         }`}
                       >
                         {progressSaved 
@@ -321,7 +321,7 @@ export default function ExerciseDetail() {
                 <button 
                   id="btn-exercise-play-pause"
                   onClick={handlePauseToggle}
-                  className="w-14 h-14 rounded-full bg-[var(--color-accent-primary)] text-white hover:bg-[var(--color-accent-hover)] active:scale-95 flex items-center justify-center shadow-md transition-all"
+                  className="w-14 h-14 rounded-full bg-[var(--color-accent-primary)] text-[var(--on-accent)] hover:bg-[var(--color-accent-hover)] active:scale-95 flex items-center justify-center shadow-md transition-all"
                 >
                   {isPaused ? <Play size={24} className="ml-0.5" /> : <Pause size={24} />}
                 </button>
@@ -447,7 +447,7 @@ export default function ExerciseDetail() {
                       <div className="flex flex-wrap gap-3">
                         <Link 
                           to="/register" 
-                          className="px-4 py-2 bg-[var(--color-accent-primary)] text-white text-xs sm:text-sm font-semibold rounded-xl hover:opacity-90 transition shadow-sm"
+                          className="px-4 py-2 bg-[var(--color-accent-primary)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold rounded-xl hover:opacity-90 transition shadow-sm"
                         >
                           Jetzt kostenlos registrieren
                         </Link>

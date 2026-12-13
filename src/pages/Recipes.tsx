@@ -34,11 +34,11 @@ export default function Recipes() {
 
   const getIcon = (type: string) => {
     switch (type) {
-      case 'Coffee': return <Coffee className="text-[#4F614F]" />;
-      case 'Leaf': return <Leaf className="text-[#4F614F]" />;
-      case 'Utensils': return <Utensils className="text-[#4F614F]" />;
-      case 'Droplets': return <Droplets className="text-[#4F614F]" />;
-      case 'Flame': return <Flame className="text-[#4F614F]" />;
+      case 'Coffee': return <Coffee className="text-[#4F614F] dark:text-[#C9D1C6]" />;
+      case 'Leaf': return <Leaf className="text-[#4F614F] dark:text-[#C9D1C6]" />;
+      case 'Utensils': return <Utensils className="text-[#4F614F] dark:text-[#C9D1C6]" />;
+      case 'Droplets': return <Droplets className="text-[#4F614F] dark:text-[#C9D1C6]" />;
+      case 'Flame': return <Flame className="text-[#4F614F] dark:text-[#C9D1C6]" />;
       default: return <Utensils className="text-[var(--color-text-muted)]" />;
     }
   };
@@ -71,7 +71,7 @@ export default function Recipes() {
               <Leaf size={100} />
             </div>
             <div className="relative z-10 flex flex-col md:flex-row gap-6 items-start">
-              <div className="w-12 h-12 rounded-full bg-[var(--color-accent-primary)] text-white flex items-center justify-center shrink-0">
+              <div className="w-12 h-12 rounded-full bg-[var(--color-accent-primary)] text-[var(--on-accent)] flex items-center justify-center shrink-0">
                 <Info size={24} />
               </div>
               <div>
@@ -91,7 +91,7 @@ export default function Recipes() {
             <p className="text-sm text-[var(--color-text-muted)] max-w-md mb-6 leading-relaxed">
               Melde dich kostenlos an, um deinen persönlichen wöchentlichen Ernährungsimpuls zu erhalten. Die anderen Funktionen kommen dann erst später.
             </p>
-            <AuthLink to="/register" className="inline-flex items-center justify-center px-6 py-2.5 bg-[var(--color-accent-primary)] text-white text-sm font-medium rounded-full hover:bg-[var(--color-accent-hover)] transition-colors shadow-sm">
+            <AuthLink to="/register" className="inline-flex items-center justify-center px-6 py-2.5 bg-[var(--color-accent-primary)] text-[var(--on-accent)] text-sm font-medium rounded-full hover:bg-[var(--color-accent-hover)] transition-colors shadow-sm">
               Kostenlos registrieren
             </AuthLink>
           </div>
@@ -175,7 +175,7 @@ function RecipeCard({ id, title, category, ingredients, quantity, description, i
         <p className="text-[var(--color-text-muted)] text-sm mb-4 leading-relaxed">{description}</p>
         <div className="flex flex-wrap gap-2">
           {ingredients.map((ing, i) => (
-            <span key={i} className="text-[11px] px-2.5 py-1 bg-[var(--color-bg-alt)] border border-[var(--color-border-main)] rounded-md text-[#4f5651]">
+            <span key={i} className="text-[11px] px-2.5 py-1 bg-[var(--color-bg-alt)] border border-[var(--color-border-main)] rounded-md text-[var(--text-muted)]">
               {ing}
             </span>
           ))}

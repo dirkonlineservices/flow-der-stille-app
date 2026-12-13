@@ -56,7 +56,7 @@ export default function SmartAppBanner() {
             <span className="text-[10px] bg-[#4F614F]/15 text-[#3F4F3F] dark:text-[#8A9A8A] font-semibold px-2 py-0.5 rounded-full hidden sm:inline">{isIOS ? 'iPhone App' : 'App'}</span>
           </div>
           <div className="flex flex-wrap items-center gap-1.5 text-[10px] sm:text-xs text-[var(--text-muted)] mt-0.5">
-            <div className="flex items-center text-[#4F614F] shrink-0">
+            <div className="flex items-center text-[#4F614F] dark:text-[#C9D1C6] shrink-0">
               <Star size={11} className="fill-amber-400 text-amber-400" />
               <span className="ml-0.5 font-bold text-[10px]">5.0</span>
             </div>

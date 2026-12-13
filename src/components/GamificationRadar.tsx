@@ -278,7 +278,7 @@ export function GamificationRadar() {
               onClick={() => setSelectedWeek(w)}
               className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition cursor-pointer ${
                 selectedWeek === w
-                  ? 'bg-[var(--color-accent-primary)] text-white shadow-xs'
+                  ? 'bg-[var(--color-accent-primary)] text-[var(--on-accent)] shadow-xs'
                   : 'bg-[var(--color-bg-card)] hover:bg-[var(--color-bg-border)] text-[var(--color-text-main)] border border-[var(--color-border-main)]'
               }`}
             >

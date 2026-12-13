@@ -125,9 +125,9 @@ export const AdventTopBanner: React.FC = () => {
   return (
     <aside
       aria-label="Weihnachtskalender Vorankündigung"
-      className="relative z-20 w-full bg-gradient-to-r from-[#8A9A8A]/20 via-[#F5F5F0] to-[#C8A96E]/20 border-b border-[#E3E1D9] text-[#3D3B35] transition-all duration-300"
+      className="relative z-20 w-full bg-[#F5F5F0] bg-gradient-to-r from-[#8A9A8A]/20 via-[#F5F5F0] to-[#C8A96E]/20 border-b border-[#E3E1D9] text-[#3D3B35] transition-all duration-300"
     >
-      <div className="w-full max-w-7xl mx-auto px-4 sm:px-8 md:pr-56 py-2.5 sm:py-3 relative flex flex-col md:flex-row items-center justify-center gap-2 sm:gap-3 md:gap-4 text-center">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-8 md:pr-56 py-2.5 sm:py-3 relative flex flex-col md:flex-row md:flex-wrap xl:flex-nowrap items-center justify-center gap-2 sm:gap-3 md:gap-4 text-center">
         {/* Größeres, harmonisches Salbeigrün-Badge mit deutlichem Kostenfrei-Hinweis - immer zentriert & frei stehend */}
         <div className="w-full md:w-auto flex justify-center py-0.5 shrink-0">
           <Link
@@ -152,7 +152,7 @@ export const AdventTopBanner: React.FC = () => {
 
         {/* Text-Botschaft / Persönliche Ansprache */}
         {user ? (
-          <div className="text-xs sm:text-sm text-stone-800 font-medium leading-normal flex items-center gap-1.5 flex-wrap justify-center">
+          <div className="text-xs sm:text-sm text-stone-800 font-medium leading-normal flex items-center gap-1.5 flex-wrap justify-center md:flex-1 md:min-w-[16rem]">
             <span>Hallo <strong className="font-bold text-stone-950">{userName}</strong>!</span>
             {isSubscribed ? (
               <span className="inline-flex items-center gap-1 text-[#344034] font-semibold bg-[#EBEFE8]/90 px-2.5 py-0.5 rounded-full text-xs shadow-2xs">
@@ -166,7 +166,7 @@ export const AdventTopBanner: React.FC = () => {
             )}
           </div>
         ) : (
-          <div className="text-xs sm:text-sm text-stone-800 font-medium leading-normal max-w-xl">
+          <div className="text-xs sm:text-sm text-stone-800 font-medium leading-normal max-w-xl md:flex-1 md:min-w-[16rem] md:text-left">
             <strong className="font-semibold text-stone-950">24 Tage Innehalten.</strong>
             <span className="text-stone-600"> Täglich kostenfreie Meditationen und Hörbuch-Gewinnspiele ab 1. Dezember.</span>
           </div>

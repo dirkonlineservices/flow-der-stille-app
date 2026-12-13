@@ -46,7 +46,7 @@ export default function AboutUs() {
         {/* HERO SECTION */}
         <section className="text-center space-y-4 max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#EBEFE8] text-[#1F2A1F] border border-[#C9D1C6] text-xs font-bold uppercase tracking-wider">
-            <Heart size={14} className="text-[#4F614F]" />
+            <Heart size={14} className="text-[#4F614F] dark:text-[#C9D1C6]" />
             <span>Ein echtes Herzensprojekt</span>
           </div>
 
@@ -85,7 +85,7 @@ export default function AboutUs() {
                   <h3 className="font-serif font-bold text-xl text-stone-950">
                     Jacqueline
                   </h3>
-                  <span className="text-xs font-bold text-[#344034] block mt-0.5">
+                  <span className="text-xs font-bold text-[#344034] dark:text-[#C9D1C6] block mt-0.5">
                     Texte, Skripte und Konzeption
                   </span>
                 </div>
@@ -108,7 +108,7 @@ export default function AboutUs() {
                   <h3 className="font-serif font-bold text-xl text-stone-950">
                     Lisa
                   </h3>
-                  <span className="text-xs font-bold text-[#344034] block mt-0.5">
+                  <span className="text-xs font-bold text-[#344034] dark:text-[#C9D1C6] block mt-0.5">
                     Die Stimme und Stimmführung
                   </span>
                 </div>
@@ -131,7 +131,7 @@ export default function AboutUs() {
                   <h3 className="font-serif font-bold text-xl text-stone-950">
                     Dirk
                   </h3>
-                  <span className="text-xs font-bold text-[#344034] block mt-0.5">
+                  <span className="text-xs font-bold text-[#344034] dark:text-[#C9D1C6] block mt-0.5">
                     Technik, Klangwelten und Plattform
                   </span>
                 </div>
@@ -162,7 +162,7 @@ export default function AboutUs() {
             
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                 <span>1. Kein Abo-Zwang und kein Druck</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -172,7 +172,7 @@ export default function AboutUs() {
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                 <span>2. Reine Selbsthypnose und Achtsamkeit</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -182,7 +182,7 @@ export default function AboutUs() {
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                 <span>3. Höchste Text- und Stimmqualität</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -192,7 +192,7 @@ export default function AboutUs() {
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] space-y-2 shadow-xs">
               <div className="flex items-center gap-2 font-bold text-stone-950 text-sm">
-                <CheckCircle2 size={16} className="text-[#3F4F3F] shrink-0" />
+                <CheckCircle2 size={16} className="text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                 <span>4. 100 % werbefreier Ruheraum</span>
               </div>
               <p className="text-stone-700 leading-relaxed font-normal">
@@ -205,7 +205,7 @@ export default function AboutUs() {
 
         {/* SCHLUSS-AKTIONEN */}
         <section className="p-6 sm:p-8 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] text-center space-y-4 shadow-sm">
-          <Sparkles size={24} className="text-[#3F4F3F] mx-auto" />
+          <Sparkles size={24} className="text-[#3F4F3F] dark:text-[#C9D1C6] mx-auto" />
           <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950">
             Erlebe Flow der Stille selbst
           </h3>
@@ -228,7 +228,7 @@ export default function AboutUs() {
             </Link>
             <Link
               to="/blog/selbsthypnose-wirkung-anwendung-qualitaetsanspruch"
-              className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-[#2A3429] hover:border-[#4F614F] transition cursor-pointer"
+              className="px-5 py-2.5 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs sm:text-sm font-bold text-[#2A3429] dark:text-[#C9D1C6] hover:border-[#4F614F] transition cursor-pointer"
             >
               Blogbeitrag zur Selbsthypnose lesen
             </Link>

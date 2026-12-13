@@ -145,8 +145,8 @@ export const ContactForm: React.FC = () => {
           type="submit"
           disabled={status === 'loading'}
           style={{
-            backgroundColor: 'var(--accent, #3b82f6)',
-            color: '#fff',
+            backgroundColor: 'var(--accent, #4F614F)',
+            color: 'var(--on-accent, #fff)',
             border: 'none',
             padding: '0.875rem',
             borderRadius: '8px',

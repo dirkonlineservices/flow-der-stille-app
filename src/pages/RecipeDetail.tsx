@@ -21,11 +21,11 @@ export default function RecipeDetail() {
 
   const getIcon = (type: string) => {
     switch (type) {
-      case 'Coffee': return <Coffee className="text-[#4F614F]" size={32} />;
-      case 'Leaf': return <Leaf className="text-[#4F614F]" size={32} />;
-      case 'Utensils': return <Utensils className="text-[#4F614F]" size={32} />;
-      case 'Droplets': return <Droplets className="text-[#4F614F]" size={32} />;
-      case 'Flame': return <Flame className="text-[#4F614F]" size={32} />;
+      case 'Coffee': return <Coffee className="text-[#4F614F] dark:text-[#C9D1C6]" size={32} />;
+      case 'Leaf': return <Leaf className="text-[#4F614F] dark:text-[#C9D1C6]" size={32} />;
+      case 'Utensils': return <Utensils className="text-[#4F614F] dark:text-[#C9D1C6]" size={32} />;
+      case 'Droplets': return <Droplets className="text-[#4F614F] dark:text-[#C9D1C6]" size={32} />;
+      case 'Flame': return <Flame className="text-[#4F614F] dark:text-[#C9D1C6]" size={32} />;
       default: return <Utensils className="text-[var(--color-text-muted)]" size={32} />;
     }
   };
@@ -56,7 +56,7 @@ export default function RecipeDetail() {
             <p className="text-sm text-[var(--color-text-muted)] mb-6 max-w-sm">
               Dieses Rezept und viele weitere Ernährungstipps sind exklusiv für registrierte Mitglieder verfügbar.
             </p>
-            <AuthLink to="/register" className="px-8 py-3 bg-[var(--color-accent-primary)] text-white rounded-full font-bold uppercase tracking-widest text-xs hover:bg-[var(--color-accent-hover)] transition-colors">
+            <AuthLink to="/register" className="px-8 py-3 bg-[var(--color-accent-primary)] text-[var(--on-accent)] rounded-full font-bold uppercase tracking-widest text-xs hover:bg-[var(--color-accent-hover)] transition-colors">
               Jetzt kostenlos registrieren
             </AuthLink>
           </div>

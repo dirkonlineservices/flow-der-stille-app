@@ -30,7 +30,7 @@ export default function AppDownload() {
       />
 
       <header className="text-center space-y-3">
-        <span className="px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-full bg-[#344034]/10 text-[#2A3429] inline-flex items-center gap-1.5">
+        <span className="px-3 py-1 text-xs font-bold uppercase tracking-wider rounded-full bg-[#344034]/10 text-[#2A3429] dark:text-[#C9D1C6] inline-flex items-center gap-1.5">
           <Smartphone size={14} /> Neu im Apple App Store
         </span>
         <h1 className="text-3xl sm:text-5xl font-serif font-semibold text-stone-950">
@@ -71,7 +71,7 @@ export default function AppDownload() {
       {/* Vorteile der App */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] flex items-start gap-3.5">
-          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0">
+          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0">
             <ShieldCheck size={20} />
           </div>
           <div>
@@ -81,7 +81,7 @@ export default function AppDownload() {
         </div>
 
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] flex items-start gap-3.5">
-          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0">
+          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0">
             <Zap size={20} />
           </div>
           <div>
@@ -91,7 +91,7 @@ export default function AppDownload() {
         </div>
 
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] flex items-start gap-3.5">
-          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0">
+          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0">
             <Headphones size={20} />
           </div>
           <div>
@@ -101,7 +101,7 @@ export default function AppDownload() {
         </div>
 
         <div className="p-5 bg-[var(--color-bg-card)] rounded-2xl border border-[var(--color-border-main)] flex items-start gap-3.5">
-          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] shrink-0">
+          <div className="p-2.5 rounded-xl bg-[#5F6F5F]/10 text-[#4F614F] dark:text-[#C9D1C6] shrink-0">
             <Sparkles size={20} />
           </div>
           <div>

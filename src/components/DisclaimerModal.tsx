@@ -34,7 +34,7 @@ export default function DisclaimerModal({ isOpen, onAccepted }: DisclaimerModalP
 
         <div className="flex items-center gap-3 mb-6">
           <div className="w-12 h-12 rounded-xl bg-[#F4F6F2] border border-[#D9E0D5] flex items-center justify-center shrink-0">
-            <ShieldAlert className="w-6 h-6 text-[#344034]" />
+            <ShieldAlert className="w-6 h-6 text-[#344034] dark:text-[#C9D1C6]" />
           </div>
           <div>
             <h2 className="text-2xl sm:text-3xl font-serif font-bold tracking-tight text-stone-950" style={{ fontFamily: "'Cormorant Garamond', serif" }}>

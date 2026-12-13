@@ -566,7 +566,7 @@ export default function RauhnaechtePreviewPage() {
 
             {newsStatus === 'success' ? (
               <div className="p-4 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/30 text-[#344034] dark:text-[#C9D1C6] flex items-start gap-3">
-                <CheckCircle2 size={20} className="shrink-0 mt-0.5 text-[#4F614F]" />
+                <CheckCircle2 size={20} className="shrink-0 mt-0.5 text-[#4F614F] dark:text-[#C9D1C6]" />
                 <div className="text-xs sm:text-sm space-y-1">
                   <div className="font-bold">Herzlichen Dank für deine Eintragung!</div>
                   <p className="opacity-90">
@@ -703,7 +703,7 @@ export default function RauhnaechtePreviewPage() {
                     </div>
 
                     <div className="p-3 rounded-xl bg-[var(--bg-card)]/80 border border-[var(--border)]/60 text-[11px] text-[var(--text-muted)] flex items-center gap-2">
-                      <Leaf size={14} className="text-[#4F614F] shrink-0" />
+                      <Leaf size={14} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
                       <span><strong>Fokus:</strong> {station.focus}</span>
                     </div>
                   </div>

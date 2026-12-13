@@ -175,7 +175,7 @@ export default function FAQ() {
             }}
             className={`px-4 py-2 rounded-full text-xs md:text-sm font-medium transition-all cursor-pointer ${
               activeCategory === cat
-                ? 'bg-[var(--color-accent-primary)] text-white shadow-sm'
+                ? 'bg-[var(--color-accent-primary)] text-[var(--on-accent)] shadow-sm'
                 : 'bg-[var(--color-bg-card)] border border-[var(--color-border-main)] text-[var(--color-text-muted)] hover:border-[var(--color-accent-primary)]'
             }`}
           >
@@ -229,7 +229,7 @@ export default function FAQ() {
 
       {/* Hilfe & Kontakt Banner */}
       <div className="p-6 md:p-8 rounded-3xl bg-[var(--color-bg-card)] border border-[var(--color-border-main)] text-center space-y-4 mt-12 shadow-sm">
-        <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] flex items-center justify-center mx-auto">
+        <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#C9D1C6] flex items-center justify-center mx-auto">
           <MessageCircle size={20} />
         </div>
         <h3 className="text-xl font-serif text-[var(--color-text-main)] font-medium">
@@ -241,7 +241,7 @@ export default function FAQ() {
         <div>
           <Link
             to="/contact"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[var(--color-accent-primary)] text-white font-semibold text-sm shadow-sm hover:bg-[var(--color-accent-hover)] transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] font-semibold text-sm shadow-sm hover:bg-[var(--color-accent-hover)] transition-all cursor-pointer"
           >
             <span>Kontakt aufnehmen</span>
           </Link>

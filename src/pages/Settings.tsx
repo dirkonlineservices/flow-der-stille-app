@@ -508,7 +508,7 @@ export default function Settings() {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <AuthLink 
               to="/login" 
-              className="px-6 py-2.5 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white font-medium rounded-xl transition-all"
+              className="px-6 py-2.5 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] font-medium rounded-xl transition-all"
             >
               Einloggen
             </AuthLink>
@@ -526,7 +526,7 @@ export default function Settings() {
           {/* 1. Quick Profile Overview & Dashboard Navigation Banner */}
           <div className="p-5 sm:p-6 rounded-3xl bg-[var(--color-bg-card)] border border-[var(--color-border-main)] shadow-xs flex flex-col md:flex-row items-center justify-between gap-5">
             <div className="flex items-center gap-4 w-full md:w-auto">
-              <div className="w-16 h-16 rounded-2xl bg-[var(--color-accent-primary)] text-white flex items-center justify-center text-2xl font-serif font-bold shrink-0 shadow-xs">
+              <div className="w-16 h-16 rounded-2xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] flex items-center justify-center text-2xl font-serif font-bold shrink-0 shadow-xs">
                 {(user.first_name || user.username || user.email || 'U').charAt(0).toUpperCase()}
               </div>
               <div>
@@ -550,7 +550,7 @@ export default function Settings() {
             <div className="flex flex-wrap items-center gap-3 w-full md:w-auto justify-end">
               <Link
                 to="/dashboard"
-                className="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white text-xs sm:text-sm font-bold shadow-xs active:scale-95 transition flex items-center justify-center gap-2"
+                className="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-bold shadow-xs active:scale-95 transition flex items-center justify-center gap-2"
               >
                 <span>Zum persönlichen Dashboard</span>
                 <ArrowRight size={14} />
@@ -709,7 +709,7 @@ export default function Settings() {
 
               {profileSuccess && (
                 <div className="mb-6 p-4 bg-[#F4F6F2] text-[#344034] rounded-xl flex items-center gap-2 text-sm border border-[#EBEFE8]">
-                  <CheckCircle2 size={18} className="shrink-0 text-[#4F614F]" />
+                  <CheckCircle2 size={18} className="shrink-0 text-[#4F614F] dark:text-[#C9D1C6]" />
                   <span>{profileSuccess}</span>
                 </div>
               )}
@@ -798,7 +798,7 @@ export default function Settings() {
                   <button
                     type="submit"
                     disabled={profileLoading}
-                    className="px-6 py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white font-medium rounded-xl text-sm transition-all shadow-sm disabled:opacity-50"
+                    className="px-6 py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] font-medium rounded-xl text-sm transition-all shadow-sm disabled:opacity-50"
                   >
                     {profileLoading ? 'Aktualisiere...' : 'Profil speichern'}
                   </button>
@@ -815,7 +815,7 @@ export default function Settings() {
 
               {passwordSuccess && (
                 <div className="mb-6 p-4 bg-[#F4F6F2] text-[#344034] rounded-xl flex items-center gap-2 text-sm border border-[#EBEFE8]">
-                  <CheckCircle2 size={18} className="shrink-0 text-[#4F614F]" />
+                  <CheckCircle2 size={18} className="shrink-0 text-[#4F614F] dark:text-[#C9D1C6]" />
                   <span>{passwordSuccess}</span>
                 </div>
               )}
@@ -857,7 +857,7 @@ export default function Settings() {
                   <button
                     type="submit"
                     disabled={passwordLoading}
-                    className="px-6 py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white font-medium rounded-xl text-sm transition-all shadow-sm disabled:opacity-50"
+                    className="px-6 py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] font-medium rounded-xl text-sm transition-all shadow-sm disabled:opacity-50"
                   >
                     {passwordLoading ? 'Speichere...' : 'Sicher ändern'}
                   </button>
@@ -1073,7 +1073,7 @@ export default function Settings() {
                             ) : (
                               <Link 
                                 to={`/premium-dashboard#product-${targetHoerbuchId}`}
-                                className="w-full sm:w-auto px-4 py-2 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white text-xs font-semibold rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-xs"
+                                className="w-full sm:w-auto px-4 py-2 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] text-xs font-semibold rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-xs"
                               >
                                 <Eye size={14} />
                                 <span>Anhören / Zum Inhalt</span>

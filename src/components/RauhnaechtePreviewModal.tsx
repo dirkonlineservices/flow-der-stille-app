@@ -65,17 +65,17 @@ export function RauhnaechtePreviewModal() {
             <h3 className="font-serif font-bold text-xl sm:text-2xl text-stone-950 leading-tight">
               Yggdrasils Atem
             </h3>
-            <p className="text-xs sm:text-sm text-[#2A3429] font-semibold">
+            <p className="text-xs sm:text-sm text-[#2A3429] dark:text-[#C9D1C6] font-semibold">
               12 Rauhnächte auf der Schwelle
             </p>
             <div className="flex flex-wrap gap-2 justify-center sm:justify-start pt-1 text-[11px] text-stone-600">
               <span className="inline-flex items-center gap-1 font-medium">
-                <Moon size={11} className="text-[#3F4F3F]" />
+                <Moon size={11} className="text-[#3F4F3F] dark:text-[#C9D1C6]" />
                 <span>Auftakt: 21. Dezember</span>
               </span>
               <span>•</span>
               <span className="inline-flex items-center gap-1 font-medium">
-                <BookOpen size={11} className="text-[#3F4F3F]" />
+                <BookOpen size={11} className="text-[#3F4F3F] dark:text-[#C9D1C6]" />
                 <span>13 Meditationen</span>
               </span>
             </div>

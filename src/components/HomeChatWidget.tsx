@@ -87,7 +87,7 @@ export default function HomeChatWidget({ onClose }: { onClose?: () => void }) {
           <div key={idx} className={`flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}>
             <div className={`max-w-[85%] rounded-2xl px-4 py-3 text-sm break-words ${
               m.role === 'user' 
-                ? 'bg-[var(--color-accent-primary)] text-white rounded-br-sm' 
+                ? 'bg-[var(--color-accent-primary)] text-[var(--on-accent)] rounded-br-sm' 
                 : 'bg-[var(--color-bg-alt)] text-[var(--color-text-main)] border border-[var(--color-border-main)] rounded-tl-sm'
             }`}>
               {m.content}
@@ -103,7 +103,7 @@ export default function HomeChatWidget({ onClose }: { onClose?: () => void }) {
             </p>
             <button 
               onClick={handleUpgrade}
-              className="bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white font-medium text-xs px-6 py-3 rounded-full transition-colors w-full flex items-center justify-center gap-2"
+              className="bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] font-medium text-xs px-6 py-3 rounded-full transition-colors w-full flex items-center justify-center gap-2"
             >
               <Star size={14} /> Premium freischalten
             </button>
@@ -124,7 +124,7 @@ export default function HomeChatWidget({ onClose }: { onClose?: () => void }) {
           <button 
             type="submit"
             disabled={!input.trim() || reachedLimit}
-            className="absolute right-2 top-1.5 p-2 bg-[var(--color-accent-primary)] text-white rounded-full hover:bg-[var(--color-accent-hover)] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            className="absolute right-2 top-1.5 p-2 bg-[var(--color-accent-primary)] text-[var(--on-accent)] rounded-full hover:bg-[var(--color-accent-hover)] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <Send size={16} />
           </button>

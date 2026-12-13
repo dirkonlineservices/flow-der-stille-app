@@ -93,7 +93,7 @@ export function OfflineStorageModal({
           {/* Header */}
           <div className="p-5 sm:p-6 border-b border-[var(--border)] flex items-start justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className={`p-2.5 rounded-2xl ${quotaExceededNotice ? 'bg-[#5F6F5F]/15 text-[#4F614F]' : 'bg-[var(--accent)]/15 text-[var(--accent)]'} shrink-0`}>
+              <div className={`p-2.5 rounded-2xl ${quotaExceededNotice ? 'bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#C9D1C6]' : 'bg-[var(--accent)]/15 text-[var(--accent)]'} shrink-0`}>
                 {quotaExceededNotice ? <AlertTriangle size={22} /> : <HardDrive size={22} />}
               </div>
               <div>

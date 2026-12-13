@@ -128,7 +128,7 @@ export function AudioPlayerButton({ produkt }: { produkt: any }) {
         </button>
 
         {offlineAlert && (
-          <div className="mt-3 px-3 py-2 bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 rounded-xl text-[11px] text-[#2A3429] text-center leading-snug">
+          <div className="mt-3 px-3 py-2 bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 rounded-xl text-[11px] text-[#2A3429] dark:text-[#C9D1C6] text-center leading-snug">
             {offlineAlert}
           </div>
         )}

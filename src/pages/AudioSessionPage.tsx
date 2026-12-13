@@ -225,7 +225,7 @@ export default function AudioSessionPage() {
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             />
             <div className="absolute top-3 left-3 flex flex-wrap gap-2">
-              <span className={`px-2.5 py-1 text-[10px] font-bold tracking-wider rounded-lg uppercase shadow-md ${isFreeProduct ? 'bg-[#3F4F3F] text-[var(--on-accent)]' : 'bg-[var(--accent)] text-[var(--on-accent)]'}`}>
+              <span className={`px-2.5 py-1 text-[10px] font-bold tracking-wider rounded-lg uppercase shadow-md ${isFreeProduct ? 'bg-[#3F4F3F] text-white' : 'bg-[var(--accent)] text-[var(--on-accent)]'}`}>
                 {isFreeProduct ? '100% Kostenfrei (Wert: 1,99 €)' : priceDisplay}
               </span>
             </div>
@@ -399,7 +399,7 @@ export default function AudioSessionPage() {
                 <div className="pt-2 p-4 sm:p-5 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 flex flex-col sm:flex-row items-center justify-between gap-4 text-left">
                   <div className="space-y-1">
                     <div className="flex items-center gap-1.5 font-bold text-sm text-stone-950">
-                      <Key size={15} className="text-[#344034] shrink-0" />
+                      <Key size={15} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                       <span className="text-stone-950 font-bold">Express-Kauf mit Magic Link ({priceDisplay})</span>
                     </div>
                     <span className="text-xs text-[var(--text-muted)] block leading-relaxed">

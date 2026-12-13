@@ -176,7 +176,7 @@ export default function CartSidebar() {
                   </div>
                   
                   <div className="mt-6 p-4 bg-[#F4F6F2] rounded-xl border border-[#EBEFE8]">
-                     <p className="text-xs text-[#344034] leading-relaxed">
+                     <p className="text-xs text-[#344034] dark:text-[#C9D1C6] leading-relaxed">
                         Wir benötigen Ihre vollständigen Daten zur korrekten Rechnungserstellung und Bereitstellung der digitalen Inhalte gemäß gesetzlicher Vorgaben.
                      </p>
                   </div>
@@ -210,7 +210,7 @@ export default function CartSidebar() {
                         type="submit"
                         form="checkoutForm"
                         disabled={isCheckingOut}
-                        className="flex-1 py-4 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white rounded-full font-medium transition-all shadow-md active:scale-95 flex items-center justify-center gap-2 disabled:opacity-50"
+                        className="flex-1 py-4 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] rounded-full font-medium transition-all shadow-md active:scale-95 flex items-center justify-center gap-2 disabled:opacity-50"
                       >
                         {isCheckingOut ? 'Wird verarbeitet...' : (
                           <>

@@ -26,7 +26,7 @@ export default function Evening() {
         <EveningCard
           title="Schaffe die richtige Atmosphäre"
           desc="Zünde eine Kerze an, dimm das Licht und schalte Bildschirme mindestens eine Stunde vor dem Schlafengehen aus. Das sanfte Licht signalisiert dem Gehirn, dass es Zeit für Ruhe ist."
-          icon={<Flame className="w-6 h-6 text-[#4F614F]" />}
+          icon={<Flame className="w-6 h-6 text-[#4F614F] dark:text-[#C9D1C6]" />}
           delay={0.1}
         />
         <EveningCard
@@ -57,15 +57,15 @@ export default function Evening() {
             Unser Gehirn verarbeitet im Schlaf die Eindrücke des Tages. Wenn wir den Tag mit Stress und Sorgen beenden, nehmen wir diese in unsere Traumphasen mit. Ein bewusster "Reset" vor dem Einschlafen ist daher essenziell. 
           </p>
           <ul className="space-y-4">
-             <li className="flex items-start gap-3 text-[#4f5651]">
+             <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
                 <span><strong>Das Dankbarkeitstagebuch:</strong> Schreibe drei Dinge auf, für die du heute dankbar bist. Das lenkt den Fokus auf das Positive.</span>
              </li>
-             <li className="flex items-start gap-3 text-[#4f5651]">
+             <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
                 <span><strong>Gedanken aufschreiben:</strong> Wenn dein Kopf noch voller To-Dos ist, schreibe sie auf einen Zettel. Damit parkst du sie sicher für den nächsten Tag.</span>
              </li>
-             <li className="flex items-start gap-3 text-[#4f5651]">
+             <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
                 <span><strong> Progressive Muskelentspannung (PMR):</strong> Spanne beim Liegen im Bett nacheinander verschiedene Muskelgruppen kurz an und lass sie dann bewusst los.</span>
              </li>

@@ -541,7 +541,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               >
                 <span>{tab.label}</span>
                 <span className={`text-[10px] px-1.5 py-0.2 rounded-full ${
-                  activeSampleHighlight === tab.key ? 'bg-white/20 text-white' : 'bg-[var(--bg-alt)] text-[var(--text-muted)]'
+                  activeSampleHighlight === tab.key ? 'bg-black/10 text-[var(--on-accent)]' : 'bg-[var(--bg-alt)] text-[var(--text-muted)]'
                 }`}>
                   {tab.sub}
                 </span>

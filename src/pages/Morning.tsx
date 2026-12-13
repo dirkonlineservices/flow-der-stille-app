@@ -33,7 +33,7 @@ export default function Morning() {
           Zurück zur Startseite
         </Link>
         <h1 className="text-4xl md:text-5xl font-serif text-[var(--color-accent-primary)] mb-4 flex items-center gap-3">
-          <Sun className="w-10 h-10 text-[#4F614F]" />
+          <Sun className="w-10 h-10 text-[#4F614F] dark:text-[#C9D1C6]" />
           Dein Morgenritual für mehr Klarheit
         </h1>
         <p className="text-[var(--color-text-muted)] text-lg max-w-2xl leading-relaxed">
@@ -53,7 +53,7 @@ export default function Morning() {
         <MorningCard
           title="Tages-Intention setzen"
           desc="Nimm dir beim ersten Glas Wasser einen Moment Zeit: Welches Gefühl soll deinen heutigen Tag leiten? Setze deinen Fokus vor der ersten E-Mail."
-          icon={<Sparkles className="w-6 h-6 text-[#4F614F]" />}
+          icon={<Sparkles className="w-6 h-6 text-[#4F614F] dark:text-[#C9D1C6]" />}
           linkTo="/premium?filter=Selbsthypnose"
           linkText="Fokus-Audio anhören"
           delay={0.2}
@@ -61,7 +61,7 @@ export default function Morning() {
         <MorningCard
           title="Geführte Morgen-Meditation"
           desc="Erlebe 5 Minuten geführte Aufmerksamkeit, um Gedanken zu ordnen und mit positiver Energie in den Tag zu starten."
-          icon={<Headphones className="w-6 h-6 text-[#4F614F]" />}
+          icon={<Headphones className="w-6 h-6 text-[#4F614F] dark:text-[#C9D1C6]" />}
           linkTo="/premium?filter=Meditation"
           linkText="Morgen-Meditation starten"
           delay={0.3}
@@ -78,15 +78,15 @@ export default function Morning() {
             Wie wir die ersten 30 Minuten unseres Tages verbringen, bestimmt den Ton für das gesamte Nervensystem.
           </p>
           <ul className="space-y-4">
-             <li className="flex items-start gap-3 text-[#4f5651]">
+             <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
                 <span><strong>Licht & Rehydrierung:</strong> Trinke direkt nach dem Aufstehen ein großes Glas lauwarmes Wasser und schaue für 2 Minuten ins Tageslicht.</span>
              </li>
-             <li className="flex items-start gap-3 text-[#4f5651]">
+             <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
                 <span><strong>Digital Detox am Morgen:</strong> Vermeide Smartphones und Nachrichten in den ersten 15–30 Minuten, um kein Cortisol auszuschütten.</span>
              </li>
-             <li className="flex items-start gap-3 text-[#4f5651]">
+             <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
                 <span><strong>Atemimpuls:</strong> Starte mit 10 tiefen Atemzügen in den Bauchraum – tief durch die Nase ein, langsam durch den Mund aus.</span>
              </li>

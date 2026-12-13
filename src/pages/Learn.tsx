@@ -75,7 +75,7 @@ export default function Learn() {
         </div>
         <Link
           to="/faq"
-          className="px-6 py-3 rounded-xl bg-[var(--color-accent-primary)] text-white font-semibold text-sm hover:bg-[var(--color-accent-hover)] transition-all shrink-0 cursor-pointer shadow-sm"
+          className="px-6 py-3 rounded-xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] font-semibold text-sm hover:bg-[var(--color-accent-hover)] transition-all shrink-0 cursor-pointer shadow-sm"
         >
           Zum FAQ-Bereich →
         </Link>

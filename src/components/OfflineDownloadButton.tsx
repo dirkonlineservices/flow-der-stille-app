@@ -163,7 +163,7 @@ export function OfflineDownloadButton({
         <div className="flex flex-col gap-1.5">
           <div className="flex items-center justify-between gap-2 p-2.5 sm:p-3 rounded-xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/30 text-[#3F4F3F] dark:text-[#C9D1C6]">
             <div className="flex items-center gap-2 text-xs font-medium">
-              <CheckCircle2 size={16} className="text-[#4F614F] shrink-0" />
+              <CheckCircle2 size={16} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
               <div>
                 <span className="font-semibold block">Offline verfügbar (Flugmodus-bereit)</span>
                 <span className="text-[11px] opacity-80 flex items-center gap-1 mt-0.5">

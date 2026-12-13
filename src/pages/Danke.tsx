@@ -36,7 +36,7 @@ export default function Danke() {
         
         <Link 
           to="/" 
-          className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white rounded-full font-medium transition-all"
+          className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] rounded-full font-medium transition-all"
         >
           <ArrowLeft size={18} /> Zurück zur App
         </Link>

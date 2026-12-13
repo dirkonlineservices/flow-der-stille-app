@@ -32,7 +32,7 @@ export class ErrorBoundary extends Component<Props, State> {
       return (
         <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] flex items-center justify-center p-4 sm:p-6">
           <div className="max-w-md w-full bg-[var(--bg-card)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-xl text-center space-y-5">
-            <div className="w-14 h-14 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] mx-auto flex items-center justify-center">
+            <div className="w-14 h-14 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#C9D1C6] mx-auto flex items-center justify-center">
               <AlertCircle size={28} />
             </div>
 

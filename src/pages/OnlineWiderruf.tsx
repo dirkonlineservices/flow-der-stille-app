@@ -68,7 +68,7 @@ export default function OnlineWiderruf() {
                     <label className="block text-sm font-medium text-[var(--color-text-main)] mb-1">Vertrags-Identifikation (Bestellnummer)</label>
                     <input type="text" required value={formData.order_id} onChange={(e) => setFormData({...formData, order_id: e.target.value})} className="w-full p-3 bg-[var(--color-bg-alt)] rounded-xl border border-[var(--color-border-main)] focus:ring-2 focus:ring-[var(--color-accent-primary)] outline-none" />
                 </div>
-                <button type="submit" className="w-full py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white rounded-xl font-medium transition-all">Widerruf einreichen</button>
+                <button type="submit" className="w-full py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] rounded-xl font-medium transition-all">Widerruf einreichen</button>
             </form>
         )}
         {step === 2 && (
@@ -79,7 +79,7 @@ export default function OnlineWiderruf() {
                     <p><strong>E-Mail:</strong> {formData.email}</p>
                     <p><strong>Bestellnummer:</strong> {formData.order_id}</p>
                 </div>
-                <button onClick={handleConfirm} disabled={loading} className="w-full py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-white rounded-xl font-medium transition-all disabled:opacity-50">Widerruf bestätigen</button>
+                <button onClick={handleConfirm} disabled={loading} className="w-full py-3 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] rounded-xl font-medium transition-all disabled:opacity-50">Widerruf bestätigen</button>
                 <button onClick={() => setStep(1)} className="w-full text-center text-sm text-[var(--color-text-muted)] hover:underline">Zurück zur Eingabe</button>
             </div>
         )}

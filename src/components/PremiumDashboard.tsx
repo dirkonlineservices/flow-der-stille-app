@@ -647,7 +647,7 @@ export default function PremiumShopDashboard() {
         {activeFilter === 'Gekaufte Produkte' && (
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-3.5 rounded-2xl bg-[#F4F6F2] dark:bg-[#1F2A1F]/40 border border-[#C9D1C6] dark:border-[#344034] text-[#2A3429] dark:text-[#D9E0D5] text-xs sm:text-sm shadow-xs">
             <div className="flex items-center gap-2">
-              <CheckCircle2 size={18} className="text-[#4F614F] shrink-0" />
+              <CheckCircle2 size={18} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
               <span>
                 Aktiver Filter: <strong>Gekaufte Produkte ({filteredProdukte.length} freigeschaltet)</strong>
               </span>
@@ -817,7 +817,7 @@ export default function PremiumShopDashboard() {
         {/* Leerer Zustand wenn der Filter "Gekaufte Produkte" aktiv ist aber keine da sind */}
         {activeFilter === 'Gekaufte Produkte' && sortedProdukte.length === 0 && !loading && (
           <div className="text-center p-10 border border-dashed border-[#C9D1C6] dark:border-[#344034] rounded-2xl bg-[var(--bg-card)]">
-            <CheckCircle2 size={32} className="mx-auto text-[#4F614F] mb-3 opacity-80" />
+            <CheckCircle2 size={32} className="mx-auto text-[#4F614F] dark:text-[#C9D1C6] mb-3 opacity-80" />
             <h3 className="text-lg font-medium text-[var(--text-main)] mb-1">Keine gekauften Produkte gefunden</h3>
             <p className="text-xs text-[var(--text-muted)] mb-4">Du hast aktuell noch keine bezahlten Inhalte freigeschaltet.</p>
             <button
@@ -1020,7 +1020,7 @@ export default function PremiumShopDashboard() {
                     )}
                     {!hatZugriff && istKostenlos && (
                         <div className="flex flex-wrap items-center gap-2 mb-3">
-                          <span className="text-xl sm:text-2xl font-bold font-serif text-[#344034]">
+                          <span className="text-xl sm:text-2xl font-bold font-serif text-[#344034] dark:text-[#C9D1C6]">
                             100 % Kostenfrei
                           </span>
                           <span className="text-xs font-mono line-through text-[var(--text-muted)]">
@@ -1055,7 +1055,7 @@ export default function PremiumShopDashboard() {
                     <div className="mt-3.5 p-3.5 bg-[var(--bg-alt)] border border-[var(--border)] rounded-2xl text-xs text-[var(--text-muted)] space-y-1.5 shadow-2xs">
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                         <div className="flex items-center gap-1.5 font-bold text-[var(--text-main)]">
-                          <Sparkles className="w-4 h-4 text-[#3F4F3F] shrink-0" />
+                          <Sparkles className="w-4 h-4 text-[#3F4F3F] dark:text-[#C9D1C6] shrink-0" />
                           <span>Text: Jacqueline Schmetzer • Stimme: Lisa Ragusa</span>
                         </div>
                         <Link 
@@ -1122,7 +1122,7 @@ export default function PremiumShopDashboard() {
                             {!user && !isNativeApp && (
                               <div className="p-4 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 text-xs text-left space-y-2.5 shadow-2xs">
                                 <div className="flex items-center gap-1.5 font-bold text-stone-950">
-                                  <Key size={15} className="text-[#344034] shrink-0" />
+                                  <Key size={15} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                                   <span className="text-stone-950 font-bold">Express-Gastkauf mit Magic Link</span>
                                 </div>
                                 <p className="text-xs text-stone-700 leading-relaxed">
@@ -1148,7 +1148,7 @@ export default function PremiumShopDashboard() {
                                   {/* Direkt vor Ort integrierte Magic-Link Erklärung */}
                                   <div className="mt-2 p-2.5 rounded-xl bg-[#5F6F5F]/15 border border-[#5F6F5F]/30 text-[11px] space-y-1">
                                     <div className="flex items-center gap-1.5 font-bold text-stone-950">
-                                      <Sparkles size={12} className="text-[#344034] shrink-0" />
+                                      <Sparkles size={12} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                                       <span className="text-stone-950 font-bold">Wie funktioniert der Magic Link?</span>
                                     </div>
                                     <p className="text-stone-700 leading-relaxed font-normal">
@@ -1177,7 +1177,7 @@ export default function PremiumShopDashboard() {
                               <div className="p-3.5 rounded-2xl bg-[#5F6F5F]/10 border border-[#5F6F5F]/25 text-xs text-left space-y-2 shadow-2xs">
                                 <div className="flex items-center justify-between gap-1.5 font-bold text-stone-950">
                                   <div className="flex items-center gap-1.5">
-                                    <Key size={14} className="text-[#344034] shrink-0" />
+                                    <Key size={14} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                                     <span className="text-stone-950 font-bold">Express-Kauf mit Magic Link</span>
                                   </div>
                                   <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#5F6F5F]/20 text-stone-950 border border-[#4F614F]/30">
@@ -1317,7 +1317,7 @@ export default function PremiumShopDashboard() {
                       to={`/registrieren?redirectTo=${encodeURIComponent(location.pathname + `#product-${produkt.id}`)}`}
                       className="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#EBEFE8] hover:bg-[#D9E0D5] text-[#2A3429] border border-[#C9D1C6] font-bold transition shadow-2xs active:scale-95 cursor-pointer text-center"
                     >
-                      <Sparkles size={14} className="text-[#344034] shrink-0" />
+                      <Sparkles size={14} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />
                       <span>Lieber erst kostenlos testen? 1-Klick Hörer-Konto (0&nbsp;€) anlegen →</span>
                     </Link>
                   )}
