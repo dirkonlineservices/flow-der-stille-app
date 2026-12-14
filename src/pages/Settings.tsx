@@ -200,12 +200,14 @@ export default function Settings() {
         }
       });
 
-      // Auch offline freigeschaltete Produkte einbeziehen, falls sie noch nicht in kaeufe gelistet waren
-      offlinePurchasedIds.forEach((offId) => {
+      // Offline-Freischaltungen nur zeigen, wenn die Datenbank nicht erreichbar war.
+      // Sonst ist kaeufe die einzige Quelle (verhindert falsche oder doppelte Einträge).
+      (error || !kaeufe ? offlinePurchasedIds : []).forEach((offId) => {
         if (!seenProdIds.has(offId)) {
           const prod = offlineProducts.find(p => p.id === offId || p.play_store_id === offId) || getOfflineProductById(offId);
-          if (prod) {
+          if (prod && !seenProdIds.has(prod.id)) {
             seenProdIds.add(offId);
+            seenProdIds.add(prod.id);
             mergedPurchases.push({
               id: `offline_${offId}`,
               user_id: user.id,

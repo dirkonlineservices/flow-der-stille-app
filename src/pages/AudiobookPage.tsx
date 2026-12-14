@@ -451,8 +451,10 @@ export default function AudiobookPage() {
               const isAdmin = isKnownAdminEmail(user.email);
               const hasPurchased = !!purchaseData || isOfflineOwned || isAdmin || isFreeProduct;
               setIsOwned(hasPurchased);
-              if (hasPurchased) {
-                offlineManager.savePurchasedProducts([ownershipProductId, 'schmetterling', 'fds_schmetterling', 'rauhnaechte', 'fds_rauhnaechte']);
+              // Only a real purchase (or admin) is cached locally, and only for this product.
+              // Free products must not unlock anything else offline.
+              if (purchaseData || isAdmin) {
+                offlineManager.savePurchasedProducts([ownershipProductId]);
               }
               if (hasPurchased && shouldAutoPlay) {
                 setIsPlayerOpen(true);

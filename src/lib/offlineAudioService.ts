@@ -40,6 +40,18 @@ export const offlineManager = {
   },
 
   /**
+   * Ersetzt den lokalen Kaufstatus durch den Stand aus der Datenbank.
+   * So verschwinden alte oder falsch gesetzte Einträge, sobald online geprüft wurde.
+   */
+  replacePurchasedProducts(productIds: string[]): void {
+    try {
+      localStorage.setItem(OFFLINE_PURCHASES_KEY, JSON.stringify(Array.from(new Set(productIds))));
+    } catch (e) {
+      console.warn('[offlineManager] Could not replace offline purchases:', e);
+    }
+  },
+
+  /**
    * Prüft, ob ein Produkt als gekauft im lokalen Cache liegt.
    * Erlaubt Freischaltung des Players auch ohne Netzwerkverbindung.
    */

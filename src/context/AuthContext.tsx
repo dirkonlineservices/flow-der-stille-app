@@ -307,6 +307,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     try {
       localStorage.removeItem('flow_cached_user');
       localStorage.removeItem('flow-der-stille-auth');
+      // Lokale Kaufdaten gehören zum abgemeldeten Konto
+      localStorage.removeItem('flow_offline_purchases');
+      localStorage.removeItem('flow_offline_my_purchases_cache');
     } catch (e) {}
     // Sicherer Logout über Supabase
     await supabase.auth.signOut().catch(() => {});

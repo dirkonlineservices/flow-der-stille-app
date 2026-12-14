@@ -326,6 +326,8 @@ export default function PremiumShopDashboard() {
           ]);
 
           if (!kaufRes?.error && kaufRes?.data) {
+            // Online check succeeded: drop locally cached IDs and use the database state only
+            gekaufteSet = new Set();
             kaufRes.data.forEach((k: any) => {
               const rawId = k.produkt_id;
               if (rawId) {
@@ -338,9 +340,9 @@ export default function PremiumShopDashboard() {
             });
           }
 
-          // Nach erfolgreicher Prüfung den Stand lokal sichern
-          if (gekaufteSet.size > 0) {
-            offlineManager.savePurchasedProducts(Array.from(gekaufteSet));
+          // Nach erfolgreicher Prüfung den Stand lokal sichern (ersetzt alte Einträge)
+          if (!kaufRes?.error && kaufRes?.data) {
+            offlineManager.replacePurchasedProducts(Array.from(gekaufteSet));
           }
 
           if (!vipRes?.error && vipRes?.data) {
