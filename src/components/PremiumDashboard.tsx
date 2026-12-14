@@ -845,8 +845,14 @@ export default function PremiumShopDashboard() {
             return `${coverNotice} | Klick für KI-Transparenzhinweis`;
           };
 
-          const isSchmetterling = (produkt.id && produkt.id.includes('schmetterling')) || (produkt.titel && produkt.titel.toLowerCase().includes('schmetterling'));
-          const showKIBadge = !isSchmetterling;
+          // Both butterfly audiobook covers (Teil 1 and Teil 2) were made with Canva, not with AI,
+          // so they get no "Digitalart" badge.
+          const pid = String(produkt.id || '').toLowerCase();
+          const ptitel = String(produkt.titel || '').toLowerCase();
+          const isCanvaCover =
+            pid.includes('schmetterling') || ptitel.includes('schmetterling') ||
+            pid.includes('seele_wind') || pid.includes('seele_den_wind') || pid.includes('seele-wind') || ptitel.includes('seele den wind');
+          const showKIBadge = !isCanvaCover;
 
           // ─── Eingeklappte Compact-Ansicht für gekaufte Produkte mit kräftigem Kontrast ──────────
           const isExpanded = expandedProducts.has(produkt.id);
