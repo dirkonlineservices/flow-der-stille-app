@@ -17,8 +17,6 @@ import {
 import { Link } from "react-router-dom";
 import SEO from "../components/SEO";
 import { useAuth } from "../context/AuthContext";
-import { useCart } from "../context/CartContext";
-import { PRODUCTS } from "../data/store";
 
 // Hilfsfunktion: Spielt einen sanften Gong/Klangschalen-Ton
 const playPhaseSound = (phase: "ein" | "halten" | "aus") => {
@@ -71,7 +69,6 @@ interface Message {
 
 export default function AtemChat() {
   const { user } = useAuth();
-  const { addToCart } = useCart();
 
   // Track daily usage
   const today = new Date().toISOString().split('T')[0];
@@ -543,13 +540,7 @@ export default function AtemChat() {
           {user && !isPremium && reachedLimit && (
             <div className="bg-[#F4F6F2] dark:bg-[#1F2A1F] border-t border-[#D9E0D5] dark:border-[#3F4F3F] p-4 text-center">
               <p className="text-sm text-[#344034] dark:text-[#C9D1C6] font-medium mb-2">Tägliches Limit von 3 Nachrichten erreicht.</p>
-              <p className="text-xs text-[#3F4F3F] dark:text-[#C9D1C6] mb-3">Schalte Premium frei, um unbegrenzt zu chatten (4,99 € / Monat).</p>
-              <button onClick={() => {
-                const feature = PRODUCTS.find(p => p.id === 'premium_chat');
-                if (feature) addToCart(feature);
-              }} className="inline-flex items-center justify-center px-4 py-2 bg-[#4F614F] text-white text-xs font-semibold rounded-full hover:bg-[#3F4F3F] transition">
-                Premium freischalten
-              </button>
+              <p className="text-xs text-[#3F4F3F] dark:text-[#C9D1C6]">Morgen hast du wieder 3 Nachrichten frei.</p>
             </div>
           )}
 

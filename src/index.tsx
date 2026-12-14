@@ -54,8 +54,6 @@ import AuthCallback from './pages/AuthCallback';
 import { LanguageProvider } from './context/LanguageContext';
 import { AuthProvider, useAuth } from './context/AuthContext'; 
 import { ThemeProvider } from './context/ThemeContext';
-import { CartProvider } from './context/CartContext';
-import CartSidebar from './components/CartSidebar';
 import ScrollToTop from './components/ScrollToTop';
 import { TransactionErrorOverlay } from './components/TransactionErrorOverlay';
 import CookieBanner from './components/CookieBanner';
@@ -120,12 +118,10 @@ export default function App() {
   return (
     <ThemeProvider>
       <AuthProvider>
-        <CartProvider>
           <LanguageProvider>
             <BrowserRouter>
               <ScrollToTop />
               <ReferralCapture />
-              <CartSidebar />
               <TransactionErrorOverlay />
               <CookieBanner />
               <ErrorBoundary>
@@ -260,7 +256,6 @@ export default function App() {
               </ErrorBoundary>
             </BrowserRouter>
           </LanguageProvider>
-        </CartProvider>
       </AuthProvider>
     </ThemeProvider>
   );

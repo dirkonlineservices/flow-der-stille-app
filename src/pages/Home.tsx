@@ -6,7 +6,6 @@ import { useLanguage } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import NewsletterBanner from '../components/NewsletterBanner';
 import WeeklyChallenge from '../components/WeeklyChallenge';
-import HomeChatWidget from '../components/HomeChatWidget';
 import { FriendInviteWidget } from '../components/FriendInviteWidget';
 import SEO from '../components/SEO';
 import { AuthLink } from '../components/CookieBanner';
