@@ -78,7 +78,7 @@ Ohne diese Variablen gelten die Standardwerte aus `src/config/audio.ts`.
 1. **CORS am Worker (vor dem nächsten App-Build):** Der Worker erlaubt bisher nur `https://flow-der-stille.de`. Die Apps laufen intern unter `https://localhost` (Android) und `capacitor://localhost` (iOS). Ohne diese Freigabe funktionieren in den Apps weder Streaming noch Offline-Download.
 2. **Hörproben umziehen (vor dem Abschalten von r2.dev):** Die beiden öffentlichen Hörproben (Herzöffnung, Besser Schlafen) liegen noch auf r2.dev. Sie brauchen einen neuen öffentlichen Ort. Danach `VITE_HOERPROBEN_BASE_URL` bzw. die Standardadresse in `src/config/audio.ts` und `produkte.hoerprobe_url` in Supabase anpassen.
 3. **Hörproben für Bezahlprodukte:** Bezahlprodukte haben keine eigene Hörproben-Datei. Ihre Klangproben fehlen deshalb auf den Landingpages oder verlangen Login und Kauf. Wenn du sie zurück willst, brauchst du eigene Hörproben-Dateien.
-4. **Prerender-Skript:** `npm run build:web` bricht ab, weil in `public/.htaccess` die PRERENDER-Markierungen fehlen.
+4. **Prerender-Skript:** erledigt am 17.12.2026. `npm run build:web` schreibt nach `prerender-data/`, die Seiten entstehen beim Build (siehe CLAUDE.md, Abschnitt 10).
 5. **Erst ganz am Ende:** die öffentliche r2.dev-URL abschalten und `audio_path` in Supabase für App-Nutzer sperren.
 
 Die Apps bekommen den neuen Stand erst mit dem nächsten manuellen Build in Xcode Cloud bzw. Android Studio, und zwar erst nach Punkt 1.

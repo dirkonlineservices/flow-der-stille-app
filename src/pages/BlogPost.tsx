@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { BlogPost } from '../lib/blog';
+import type { BlogPost } from '../data/blogPosts';
 import { ArrowLeft, Clock, Calendar } from 'lucide-react';
 import SEO from '../components/SEO';
 import ReactMarkdown from 'react-markdown';
@@ -14,20 +14,20 @@ export default function BlogPostDetail() {
 
   useEffect(() => {
     if (!slug) return;
-    fetch(`/api/blog/${slug}`)
-      .then((res) => {
-        if (!res.ok) throw new Error('Not found');
-        return res.json();
-      })
-      .then((data) => {
-        setPost(data);
-        setLoading(false);
+    setLoading(true);
+    setError(false);
+    // Beiträge liegen im Projekt (src/data/blogPosts.ts) und werden als eigener Baustein nachgeladen
+    import('../data/blogPosts')
+      .then((mod) => {
+        const found = mod.getBlogPostBySlug(slug);
+        if (found) setPost(found);
+        else setError(true);
       })
       .catch((err) => {
         console.error(err);
         setError(true);
-        setLoading(false);
-      });
+      })
+      .finally(() => setLoading(false));
   }, [slug]);
 
   if (loading) {
@@ -74,8 +74,9 @@ export default function BlogPostDetail() {
           </h1>
         </header>
 
-        <div className="prose prose-stone dark:prose-invert max-w-none text-[var(--text-main)] leading-relaxed text-base sm:text-lg">
-          <ReactMarkdown>{post.content}</ReactMarkdown>
+        <div className="prose prose-stone max-w-none text-[var(--text-main)] leading-relaxed text-base sm:text-lg">
+          {/* Der Titel steht schon als h1 im Kopf: doppelte erste Überschrift entfernen, weitere h1 werden h2 */}
+          <ReactMarkdown components={{ h1: 'h2' }}>{post.content.replace(/^\s*#\s+.+\n/, '')}</ReactMarkdown>
         </div>
 
         {/* CTA Box für die App / Herzkompass */}

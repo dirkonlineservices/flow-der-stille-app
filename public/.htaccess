@@ -31,6 +31,11 @@ ErrorDocument 404 /app.html
 
   RewriteRule ^index\.html$ - [L]
   RewriteRule ^app\.html$ - [L]
+  RewriteRule ^prerender/ - [L]
+
+  # Vorgerenderte Seiten (Titel, Beschreibung und Text ohne JavaScript lesbar).
+  # Die Regeln schreibt scripts/agent-ready.mjs beim Build aus prerender-data/ (nur in dist/.htaccess).
+  # __PRERENDER_RULES__
 
   # SPA: nur bekannte Routen aus src/index.tsx liefern die App mit Status 200.
   # Die Liste schreibt scripts/agent-ready.mjs beim Build (nur in dist/.htaccess).

@@ -36,4 +36,44 @@ const ht = fs.readFileSync(htPath, 'utf8');
 if (!ht.includes('__SPA_ROUTES__')) throw new Error('dist/.htaccess: __SPA_ROUTES__ placeholder missing');
 fs.writeFileSync(htPath, ht.replace('__SPA_ROUTES__', escaped.join('|')));
 
-console.log(`agent-ready: dist/app.html written, ${segments.size} SPA routes in dist/.htaccess`);
+// 3. Prerendered pages: put every snapshot from prerender-data/ (written by scripts/prerender.mjs)
+//    into the current app shell, so crawlers get title, description, canonical and text without
+//    JavaScript. main.tsx removes the [data-static-home] tags on start, React replaces #root.
+const DATA = path.join(ROOT, 'prerender-data');
+const OUT = path.join(DIST, 'prerender');
+fs.rmSync(OUT, { recursive: true, force: true });
+const snapshots = [];
+const walk = (dir) => {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full);
+    else if (entry.name.endsWith('.json')) snapshots.push(JSON.parse(fs.readFileSync(full, 'utf8')));
+  }
+};
+walk(DATA);
+
+const escapeHtml = (v) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const rules = [];
+for (const snap of snapshots) {
+  if (!/^\/[a-z0-9_\-/]+$/i.test(snap.path) || !segments.has(snap.path.split('/')[1])) {
+    console.warn(`agent-ready: snapshot ${snap.path} skipped (no matching route)`);
+    continue;
+  }
+  const headTags = snap.head
+    .map((tag) => '    ' + tag.replace(/^<(meta|link|script)\b/, '<$1 data-static-home'))
+    .join('\n');
+  let html = appHtml.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${escapeHtml(snap.title)}</title>\n${headTags}`);
+  html = html.replace('<div id="root"></div>', () => `<div id="root">${snap.root}</div>`);
+  if (html === appHtml || !html.includes(headTags)) throw new Error(`agent-ready: could not compose ${snap.path}`);
+  const target = path.join(OUT, `${snap.path}.html`);
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, html);
+  const pattern = snap.path.slice(1).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  rules.push(`  RewriteRule ^${pattern}/?$ /prerender${snap.path}.html [L]`);
+}
+const htNow = fs.readFileSync(htPath, 'utf8');
+if (!htNow.includes('  # __PRERENDER_RULES__')) throw new Error('dist/.htaccess: __PRERENDER_RULES__ placeholder missing');
+fs.writeFileSync(htPath, htNow.replace('  # __PRERENDER_RULES__', () => rules.sort().join('\n')));
+
+console.log(`agent-ready: dist/app.html written, ${segments.size} SPA routes and ${rules.length} prerendered pages in dist/.htaccess`);

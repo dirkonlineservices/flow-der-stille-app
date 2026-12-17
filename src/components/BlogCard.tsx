@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BlogPost } from '../lib/blog';
+import type { BlogPost } from '../data/blogPosts';
 import { trackBlogClick } from '../lib/analytics';
 
 export function BlogCard({ post }: { post: BlogPost }) {

@@ -1,17 +1,20 @@
 // =============================================================================
-// FLOW DER STILLE – Vorrendern (Prerendering) für Google & KI-Crawler
+// FLOW DER STILLE – Vorrendern (Prerendering) für Google und KI-Crawler
 // -----------------------------------------------------------------------------
-// Rendert jede Adresse aus dist/sitemap.xml in einem lokalen Chrome und speichert
-// das fertige HTML nach public/prerender/<pfad>.html. Für jede erfolgreich gerenderte
-// Seite schreibt es eine feste Rewrite-Regel in public/.htaccess, die diese
-// Dateien ausliefert, sodass Google Titel, Beschreibung, Canonical UND Text sofort im
-// ersten HTML sieht (statt einer leeren <div id="root">).
+// Rendert jede Adresse aus dist/sitemap.xml (außer der Startseite, die hat ihren
+// eigenen statischen Inhalt in index.html) in einem lokalen Chrome und speichert
+// pro Seite einen Baustein nach prerender-data/<pfad>.json:
+//   { title, head: [Helmet-Tags], root: Inhalt von <div id="root"> }
 //
-// Warum public/ und nicht dist/? Hostinger baut nach jedem Push selbst neu
-// („npm run build“) und verwirft das mitgeschickte dist/. Alles in public/ kopiert
-// Vite bei jedem Build mit – auch bei Hostinger. Darum: Ergebnis IMMER committen.
+// Die fertigen HTML-Seiten entstehen erst beim Build: scripts/agent-ready.mjs setzt
+// jeden Baustein in die aktuelle App-Hülle (dist/app.html) ein und schreibt die
+// Rewrite-Regeln in dist/.htaccess. Dadurch passen Skript- und CSS-Dateinamen immer
+// zum aktuellen Build, auch wenn Hostinger nach dem Push selbst neu baut.
 //
-// Aufruf:   npm run build:web     (= npm run build + dieses Skript)
+// Wann neu ausführen? Immer wenn sich sichtbare Inhalte ändern (Texte, Preise,
+// neue Produkte, neue Blogartikel, neue Seiten in der Sitemap). Ergebnis committen.
+//
+// Aufruf:   npm run build:web     (= npm run build + dieses Skript + npm run build)
 // Chrome:   wird automatisch gesucht, sonst CHROME_PATH=/pfad/zu/chrome setzen
 // =============================================================================
 import http from 'node:http';
@@ -23,24 +26,9 @@ import puppeteer from 'puppeteer-core';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.resolve(__dirname, '..', 'dist');
-const PUBLIC = path.resolve(__dirname, '..', 'public');
-const OUT = path.join(PUBLIC, 'prerender');
+const OUT = path.resolve(__dirname, '..', 'prerender-data');
 const DIST_OUT = path.join(DIST, 'prerender');
 
-// Feste Rewrite-Regeln (eine pro Seite) zwischen die Marker in .htaccess schreiben.
-// Bewusst ohne Dateisystem-Prüfungen (-f / DOCUMENT_ROOT), die sich bei Hostinger/LiteSpeed anders verhalten.
-function writeHtaccessRules(htaccessPath, renderedPaths) {
-  const escape = (p) => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const rules = renderedPaths.map((p) =>
-    p === '/'
-      ? '  RewriteRule ^$ /prerender/index.html [L]'
-      : `  RewriteRule ^${escape(p.slice(1))}$ /prerender${p}.html [L]`,
-  );
-  const htaccess = fs.readFileSync(htaccessPath, 'utf8');
-  const block = /(  # >>> PRERENDER-START\n)[\s\S]*?(  # <<< PRERENDER-END)/;
-  if (!block.test(htaccess)) throw new Error(`PRERENDER-Marker in ${htaccessPath} fehlen.`);
-  fs.writeFileSync(htaccessPath, htaccess.replace(block, (_, start, end) => `${start}${rules.map((r) => r + '\n').join('')}${end}`));
-}
 const SITE = 'https://flow-der-stille.de';
 
 // Externe Dienste beim Vorrendern blockieren (keine Tracking-Hits, keine fremden Skripte im HTML)
@@ -71,7 +59,7 @@ function findChrome() {
 
 // Mini-Server: liefert dist/ aus, unbekannte Pfade bekommen die App-Hülle (dist/index.html)
 function startServer() {
-  const shell = fs.readFileSync(path.join(DIST, 'index.html'));
+  const shell = fs.readFileSync(path.join(DIST, 'app.html'));
   const server = http.createServer((req, res) => {
     const urlPath = decodeURIComponent(new URL(req.url, 'http://x').pathname);
     const file = path.join(DIST, urlPath);
@@ -94,7 +82,8 @@ function readSitemapPaths() {
   return [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
     .map((m) => m[1].trim().replace(/&amp;/g, '&'))
     .filter((loc) => loc.startsWith(SITE))
-    .map((loc) => loc.slice(SITE.length) || '/');
+    .map((loc) => loc.slice(SITE.length) || '/')
+    .filter((p) => p !== '/');
 }
 
 async function renderPage(browser, origin, urlPath) {
@@ -109,48 +98,50 @@ async function renderPage(browser, origin, urlPath) {
       () => document.querySelector('link[rel="canonical"]') && document.querySelector('#root')?.children.length,
       { timeout: 15000 },
     );
-    await new Promise((r) => setTimeout(r, 800)); // Animationen & späte Helmet-Updates abwarten
+    await new Promise((r) => setTimeout(r, 1500)); // Animationen und späte Helmet-Updates abwarten
 
     const result = await page.evaluate(async () => {
-      // Alles aus der Hülle (dist/index.html) bleibt unverändert; nur von React erzeugte
-      // Head-Tags werden markiert, damit main.tsx sie beim Start entfernt (keine Duplikate).
-      const shellHtml = await (await fetch('/index.html')).text();
+      // Nur von React (Helmet) erzeugte Head-Tags übernehmen, nicht die der Hülle
+      const shellHtml = await (await fetch('/app.html')).text();
       const shellHead = new DOMParser().parseFromString(shellHtml, 'text/html').head;
       const shellTags = new Set([...shellHead.children].map((n) => n.outerHTML));
-      // Genau ein <title>: Hüllen-Titel raus, sobald die Seite einen eigenen setzt
-      const titles = [...document.head.querySelectorAll('title')];
-      if (titles.length > 1) titles.filter((t) => shellTags.has(t.outerHTML)).forEach((t) => t.remove());
-      document.head
-        .querySelectorAll('title, meta, link[rel="canonical"], script[type="application/ld+json"]')
-        .forEach((n) => { if (!shellTags.has(n.outerHTML)) n.setAttribute('data-prerender', ''); });
+      const head = [...document.head.querySelectorAll('meta, link[rel="canonical"], script[type="application/ld+json"]')]
+        .filter((n) => !shellTags.has(n.outerHTML))
+        .map((n) => { n.removeAttribute('data-rh'); return n.outerHTML; });
 
-      // Von Drittanbietern nachgeladene Skripte nicht ins HTML übernehmen
-      document.querySelectorAll('script[src]').forEach((s) => {
-        if (!s.getAttribute('src').startsWith('/')) s.remove();
-      });
+      const root = document.querySelector('#root');
+      // Cookie-Abfrage, Pop-ups und andere bildschirmfüllende Überlagerungen gehören nicht in den Seiteninhalt
+      root.querySelectorAll('.fixed.inset-0, [role="dialog"]').forEach((n) => n.remove());
+      // Strukturierte Daten (JSON-LD) der Seite stehen bei React 19 im Inhalt und bleiben erhalten
+      root.querySelectorAll('script:not([type="application/ld+json"]), noscript, iframe').forEach((n) => n.remove());
 
-      // Sicherheitsnetz: Erzeugt ein späterer Build (z. B. bei Hostinger) andere Datei-Hashes,
-      // fehlen JS/CSS dieses Snapshots → dann sofort die aktuelle App-Hülle laden statt einer kaputten Seite.
-      const fallback = "window.__fdsShell||(window.__fdsShell=1,fetch('/index.html',{cache:'no-store'}).then(function(r){return r.text()}).then(function(h){document.open();document.write(h);document.close()}))";
-      document.querySelectorAll('script[type="module"][src^="/assets/"], link[rel="stylesheet"][href^="/assets/"]')
-        .forEach((n) => n.setAttribute('onerror', fallback));
-
-      const notFound = /existiert leider nicht/.test(document.body.innerText);
-      const robots = document.querySelector('meta[name="robots"][data-prerender]')?.content || '';
-      return { html: '<!doctype html>\n' + document.documentElement.outerHTML, notFound, robots };
+      const text = root.innerText;
+      const notFound = /existiert leider nicht/.test(text);
+      const robots = document.querySelector('meta[name="robots"]')?.content || '';
+      return {
+        title: document.title,
+        head,
+        root: root.innerHTML,
+        words: text.split(/\s+/).filter(Boolean).length,
+        h1: root.querySelectorAll('h1').length,
+        notFound,
+        robots,
+      };
     });
 
     const permanent = (msg) => Object.assign(new Error(msg), { permanent: true });
     if (result.notFound) throw permanent('App zeigt die 404-Seite');
     if (/noindex/.test(result.robots)) throw permanent('Seite ist noindex – gehört nicht in die Sitemap');
-    return result.html.split(origin).join(SITE);
+    if (result.words < 40) throw new Error(`nur ${result.words} Wörter, Seite war vermutlich noch nicht fertig geladen`);
+    const clean = (v) => v.split(origin).join(SITE);
+    return { title: result.title, head: result.head.map(clean), root: clean(result.root), words: result.words, h1: result.h1 };
   } finally {
     await page.close().catch(() => {}); // Tab ist nach einem Absturz evtl. schon weg
   }
 }
 
 async function main() {
-  if (!fs.existsSync(path.join(DIST, 'index.html'))) throw new Error('dist/index.html fehlt – zuerst "npm run build" ausführen.');
+  if (!fs.existsSync(path.join(DIST, 'app.html'))) throw new Error('dist/app.html fehlt. Zuerst "npm run build" ausführen.');
 
   // Erst in einen Temp-Ordner rendern, am Ende austauschen → nie halbe Ergebnisse in public/
   const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'fds-prerender-'));
@@ -178,9 +169,9 @@ async function main() {
         const watchdog = new Promise((_, reject) => {
           timer = setTimeout(() => reject(new Error('Zeitüberschreitung (90 s)')), 90000);
         });
-        let html;
+        let snap;
         try {
-          html = await Promise.race([renderPage(browser, origin, urlPath), watchdog]);
+          snap = await Promise.race([renderPage(browser, origin, urlPath), watchdog]);
         } catch (err) {
           if (!err.permanent) {
             browser.process()?.kill('SIGKILL');
@@ -190,12 +181,12 @@ async function main() {
         } finally {
           clearTimeout(timer);
         }
-        const target = path.join(TMP, urlPath === '/' ? 'index.html' : `${urlPath}.html`);
+        const target = path.join(TMP, `${urlPath}.json`);
         fs.mkdirSync(path.dirname(target), { recursive: true });
-        fs.writeFileSync(target, html);
+        fs.writeFileSync(target, JSON.stringify({ path: urlPath, title: snap.title, head: snap.head, root: snap.root }));
         ok++;
         rendered.push(urlPath);
-        console.log(`  ✓ ${urlPath} (${new Date().toLocaleTimeString("de-DE")})`);
+        console.log(`  ✓ ${urlPath} (${snap.words} Wörter, ${snap.h1} h1)`);
         break;
       } catch (err) {
         const retry = attempt < 3 && !err.permanent;
@@ -210,12 +201,7 @@ async function main() {
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.cpSync(TMP, OUT, { recursive: true });
   fs.rmSync(TMP, { recursive: true, force: true });
-  writeHtaccessRules(path.join(PUBLIC, '.htaccess'), rendered);
-  // Gleicher Stand sofort auch in dist/ (für lokales Testen & die App)
-  fs.rmSync(DIST_OUT, { recursive: true, force: true });
-  fs.cpSync(OUT, DIST_OUT, { recursive: true });
-  fs.copyFileSync(path.join(PUBLIC, '.htaccess'), path.join(DIST, '.htaccess'));
-  console.log(`\nVorgerendert: ${ok}/${paths.length} Seiten → public/prerender/ (+ Regeln in public/.htaccess) – bitte committen`);
+  console.log(`\nVorgerendert: ${ok}/${paths.length} Seiten nach prerender-data/. Jetzt "npm run build" ausführen und beides committen.`);
   if (failed.length) {
     console.warn(`Nicht vorgerendert (werden wie bisher als normale App ausgeliefert): ${failed.join(', ')}`);
     process.exitCode = 1;

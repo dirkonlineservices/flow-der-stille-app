@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist && rm -f server.js server.js.map",
     "lint": "tsc --noEmit",
-    "build:web": "npm run build && node scripts/prerender.mjs",
+    "build:web": "npm run build && node scripts/prerender.mjs && npm run build",
     "prerender": "node scripts/prerender.mjs",
     "mcp:build": "tsx scripts/build-mcp-articles.ts && esbuild workers/mcp/worker.ts --bundle --format=esm --platform=neutral --target=es2022 --minify --define:__VERSION__=\\\"$npm_package_version\\\" --outfile=workers/mcp/dist/worker.js"
   },

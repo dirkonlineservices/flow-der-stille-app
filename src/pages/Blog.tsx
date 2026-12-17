@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { BlogPost } from '../lib/blog';
+import type { BlogPost } from '../data/blogPosts';
 import { BlogCard } from '../components/BlogCard';
 import SEO from '../components/SEO';
 
@@ -8,41 +8,29 @@ export default function Blog() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch('/api/blog')
-      .then((res) => {
-        if (!res.ok) {
-          throw new Error(`HTTP error! status: ${res.status}`);
-        }
-        return res.json();
-      })
-      .then((data) => {
-        if (Array.isArray(data)) {
-          setPosts(data);
-        }
-        setLoading(false);
-      })
-      .catch((err) => {
-        console.error('Failed to fetch blog posts:', err);
-        setLoading(false);
-      });
+    // Beiträge liegen im Projekt (src/data/blogPosts.ts) und werden als eigener Baustein nachgeladen
+    import('../data/blogPosts')
+      .then((mod) => setPosts(mod.BLOG_POSTS))
+      .catch((err) => console.error('Failed to load blog posts:', err))
+      .finally(() => setLoading(false));
   }, []);
 
   return (
     <main className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] py-12 px-4 sm:px-6 lg:px-8">
       <SEO 
-        title="Blog & Impulse | Flow der Stille" 
+        title="Blog und Impulse | Flow der Stille" 
         description="Inspirationen, geführte Meditationen und Wege zu mehr innerer Ruhe." 
       />
       <div className="max-w-5xl mx-auto">
         <header className="mb-16 text-center">
           <span className="text-xs uppercase tracking-widest text-[var(--accent)] font-semibold">
-            Innehalten & Reflektieren
+            Innehalten und Reflektieren
           </span>
           <h1 className="text-4xl sm:text-5xl font-light tracking-tight mt-2 mb-4">
             Impulse der Stille
           </h1>
           <p className="text-base sm:text-lg text-[var(--text-muted)] max-w-xl mx-auto">
-            Kurze Beiträge für deinen Alltag – damit dein Herzschlag wieder seinen eigenen Rhythmus findet.
+            Kurze Beiträge für deinen Alltag, damit dein Herzschlag wieder seinen eigenen Rhythmus findet.
           </p>
         </header>
 
