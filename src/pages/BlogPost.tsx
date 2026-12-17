@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import type { BlogPost } from '../data/blogPosts';
+import { getBlogPostBySlug, type BlogPost } from '../data/blogPosts';
 import { ArrowLeft, Clock, Calendar } from 'lucide-react';
 import SEO from '../components/SEO';
 import ReactMarkdown from 'react-markdown';
@@ -8,27 +8,10 @@ import { BlogCta } from '../components/BlogCta';
 
 export default function BlogPostDetail() {
   const { slug } = useParams<{ slug: string }>();
-  const [post, setPost] = useState<BlogPost | null>(null);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(false);
-
-  useEffect(() => {
-    if (!slug) return;
-    setLoading(true);
-    setError(false);
-    // Beiträge liegen im Projekt (src/data/blogPosts.ts) und werden als eigener Baustein nachgeladen
-    import('../data/blogPosts')
-      .then((mod) => {
-        const found = mod.getBlogPostBySlug(slug);
-        if (found) setPost(found);
-        else setError(true);
-      })
-      .catch((err) => {
-        console.error(err);
-        setError(true);
-      })
-      .finally(() => setLoading(false));
-  }, [slug]);
+  // Beiträge liegen im Projekt (src/data/blogPosts.ts) und kommen zusammen mit dieser Seite
+  const post: BlogPost | null = (slug && getBlogPostBySlug(slug)) || null;
+  const loading = false;
+  const error = !post;
 
   if (loading) {
     return (

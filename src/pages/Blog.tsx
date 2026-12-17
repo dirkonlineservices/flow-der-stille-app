@@ -1,19 +1,12 @@
-import React, { useEffect, useState } from 'react';
-import type { BlogPost } from '../data/blogPosts';
+import React from 'react';
+import { BLOG_POSTS, type BlogPost } from '../data/blogPosts';
 import { BlogCard } from '../components/BlogCard';
 import SEO from '../components/SEO';
 
 export default function Blog() {
-  const [posts, setPosts] = useState<BlogPost[]>([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    // Beiträge liegen im Projekt (src/data/blogPosts.ts) und werden als eigener Baustein nachgeladen
-    import('../data/blogPosts')
-      .then((mod) => setPosts(mod.BLOG_POSTS))
-      .catch((err) => console.error('Failed to load blog posts:', err))
-      .finally(() => setLoading(false));
-  }, []);
+  // Beiträge liegen im Projekt (src/data/blogPosts.ts) und kommen zusammen mit dieser Seite
+  const posts: BlogPost[] = BLOG_POSTS;
+  const loading = false;
 
   return (
     <main className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] py-12 px-4 sm:px-6 lg:px-8">
