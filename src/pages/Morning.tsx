@@ -8,7 +8,7 @@ export default function Morning() {
   return (
     <div className="space-y-12">
       <SEO 
-        title="Morgenritual & Morgenmeditation – Vagusnerv-Aktivierung" 
+        title="Morgenritual und Morgenmeditation | Vagusnerv-Aktivierung" 
         description="Starte gestärkt in den Tag mit deinem persönlichen Morgenritual: Vagusnerv-Aktivierung, sanfte Atemarbeit und geführte Morgenmeditation von Jacqueline Schmetzer." 
         keywords="Morgenritual, Morgenmeditation, Vagusnerv aktivieren, Atemübung Morgen, Achtsamkeit Tagesstart, Stressreduktion, Flow der Stille"
         schemaJson={{

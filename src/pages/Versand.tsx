@@ -25,7 +25,7 @@ export default function Versand() {
   return (
     <div className="w-full max-w-4xl lg:max-w-5xl mx-auto space-y-8 pb-12">
       <SEO 
-        title="Versand & digitale Bereitstellung" 
+        title="Versand und digitale Bereitstellung" 
         description="Informationen zu Versandkosten und Lieferung unserer digitalen Produkte: 0,00 € Versandkosten, sofortiger digitaler Zugriff."
         schemaJson={shippingSchema}
       />

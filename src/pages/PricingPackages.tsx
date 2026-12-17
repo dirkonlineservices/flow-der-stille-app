@@ -46,7 +46,7 @@ export default function PricingPackages() {
   return (
     <div className="min-h-screen pt-16 sm:pt-20 pb-20 px-4 sm:px-6 max-w-6xl mx-auto space-y-12 sm:space-y-16 animate-fade-in">
       <SEO
-        title="Modelle & Einmalkauf | Flow der Stille | 100 % Transparent & Ohne Abo"
+        title="Modelle und Einmalkauf | Flow der Stille | 100 % Transparent und Ohne Abo"
         description="Finde deinen Ruhe-Weg: Vom freien Gast-Zugang über das kostenlose Hörer-Konto mit 2 Gratis-Sessions bis zum fairen Einmalkauf mit privatem Magic Link ab 1,99 €. Kein Abo."
         canonicalUrl="https://flow-der-stille.de/pakete"
         keywords="Flow der Stille Preise, Meditation ohne Abo, Selbsthypnose Einmalkauf, Hörbuch Magic Link, Kostenlose Meditation Schlaf, Entspannung ohne Abo"

@@ -40,7 +40,7 @@ export default function Community() {
   return (
     <>
       <SEO 
-        title="Geschützte Community & Social Media | Flow der Stille"
+        title="Geschützte Community und Social Media | Flow der Stille"
         description="Die geschützte Ruhe-Community für registrierte Hörerinnen und Hörer. Folge uns außerdem auf unserer offiziellen Facebook-Seite und auf Instagram."
         schemaJson={communitySchema}
       />

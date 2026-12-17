@@ -141,7 +141,7 @@ export default function FAQ() {
   return (
     <div className="space-y-8 w-full max-w-4xl lg:max-w-5xl mx-auto">
       <SEO 
-        title="Häufige Fragen (FAQ) | Meditation, Selbsthypnose & Vagusnerv" 
+        title="Häufige Fragen (FAQ) | Meditation, Selbsthypnose und Vagusnerv" 
         description="Antworten auf häufige Fragen zu Meditation, Selbsthypnose, Affirmationen, Vagusnerv-Aktivierung, App-Nutzung und Käufen bei Flow der Stille." 
         keywords="FAQ Flow der Stille, Häufige Fragen Meditation, Unterschied Meditation Selbsthypnose Affirmationen, Vagusnerv Aktivierung, Google Play Kauf, PayPal Kauf"
         schemaJson={faqSchema}

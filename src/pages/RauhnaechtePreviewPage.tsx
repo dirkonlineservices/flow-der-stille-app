@@ -318,7 +318,7 @@ export default function RauhnaechtePreviewPage() {
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] transition-colors duration-200 pb-20">
       <SEO 
         title="Yggdrasils Atem | 12 Rauhnächte auf der Schwelle | Flow der Stille"
-        description="13 geführte schamanische Meditationen & Seelenreisen zur Wintersonnenwende und den 12 heiligen Rauhnächten. Jetzt vorab sichern und anhören, wann immer es für dich stimmig ist."
+        description="13 geführte schamanische Meditationen und Seelenreisen zur Wintersonnenwende und den 12 heiligen Rauhnächten. Jetzt vorab sichern und anhören, wann immer es für dich stimmig ist."
       />
 
       {previewStream.modals}

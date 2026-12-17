@@ -255,7 +255,9 @@ export default function Layout() {
               exit={{ opacity: 0, y: -15 }}
               transition={{ duration: 0.25 }}
             >
-              <Outlet />
+              <React.Suspense fallback={<div className="min-h-[60vh]" />}>
+                <Outlet />
+              </React.Suspense>
             </motion.div>
           </AnimatePresence>
         </main>

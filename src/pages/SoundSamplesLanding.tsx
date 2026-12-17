@@ -335,8 +335,8 @@ export default function SoundSamplesLanding() {
   return (
     <div className="min-h-screen text-[var(--text-main)] transition-colors duration-300">
       <SEO
-        title="Kostenlose Klangproben & Hörproben | Meditation, Selbsthypnose & Hörbücher"
-        description="Höre kostenlos & ohne Anmeldung in unsere Meditationen, Selbsthypnosen und Hörbücher rein. Geschrieben von Jacqueline Schmetzer, gesprochen von Lisa Ragusa."
+        title="Kostenlose Klangproben und Hörproben | Meditation, Selbsthypnose und Hörbücher"
+        description="Höre kostenlos und ohne Anmeldung in unsere Meditationen, Selbsthypnosen und Hörbücher rein. Geschrieben von Jacqueline Schmetzer, gesprochen von Lisa Ragusa."
         keywords="Klangproben Meditation, Hörproben Selbsthypnose, Hörprobe Hörbuch, Meditation kostenlos reinhören, Lisa Ragusa Sprecherin, Jacqueline Schmetzer, Flow der Stille Audio, PMR kostenlos, Entspannungsübung Probe hören"
         image="/images/products/cover_herzoeffnung.jpg"
         schemaJson={schemaJson}

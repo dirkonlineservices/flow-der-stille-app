@@ -4,7 +4,8 @@
  */
 
 import React from 'react';
-import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation, createRoutesFromElements, matchRoutes } from 'react-router-dom';
+import { lazyPage } from './lib/lazyPage';
 
 // Leitet alte Shop-Adressen (/premium, /shop, /premium-dashboard) auf /ruhe-shop um
 // und behält dabei ?filter=… und #product-… bei, damit Kauf-Buttons beim richtigen Produkt landen.
@@ -13,44 +14,43 @@ function ShopRedirect() {
   return <Navigate to={{ pathname: '/ruhe-shop', search, hash }} replace />;
 }
 import Layout from './components/Layout';
-import PremiumDashboard from './components/PremiumDashboard';
-import NotFound from './components/NotFound';
-import Home from './pages/Home';
-import Dashboard from './pages/Dashboard';
-import Exercises from './pages/Exercises';
-import ExerciseDetail from './pages/ExerciseDetail';
-import Recipes from './pages/Recipes';
-import Learn from './pages/Learn';
-import Evening from './pages/Evening';
-import Morning from './pages/Morning';
-import FAQ from './pages/FAQ';
-import Settings from './pages/Settings';
-import AtemChat from './pages/atemchat';
-import AppDownload from './pages/AppDownload'; 
+const NotFound = lazyPage(() => import('./components/NotFound'));
+const Home = lazyPage(() => import('./pages/Home'));
+const Dashboard = lazyPage(() => import('./pages/Dashboard'));
+const Exercises = lazyPage(() => import('./pages/Exercises'));
+const ExerciseDetail = lazyPage(() => import('./pages/ExerciseDetail'));
+const Recipes = lazyPage(() => import('./pages/Recipes'));
+const Learn = lazyPage(() => import('./pages/Learn'));
+const Evening = lazyPage(() => import('./pages/Evening'));
+const Morning = lazyPage(() => import('./pages/Morning'));
+const FAQ = lazyPage(() => import('./pages/FAQ'));
+const Settings = lazyPage(() => import('./pages/Settings'));
+const AtemChat = lazyPage(() => import('./pages/atemchat'));
+const AppDownload = lazyPage(() => import('./pages/AppDownload'));
 
-import Login from './pages/Login';
-import Register from './pages/Register';
-import AGB from './pages/AGB';
-import Rechtliches from './pages/Rechtliches';
-import ForgotPassword from './pages/ForgotPassword';
-import ResetPassword from './pages/ResetPassword';
-import UpdatePassword from './pages/UpdatePassword';
-import NewsletterConfirmation from './pages/NewsletterConfirmation';
-import OnlineWiderruf from './pages/OnlineWiderruf';
-import Premium from './pages/Premium';
-import Contact from './pages/Contact';                
-import Datenschutz from './pages/Datenschutz';
-import DataDeletion from './pages/DataDeletion';
-import Impressum from './pages/Impressum';
-import Rueckgaberichtlinie from './pages/Rueckgaberichtlinie';
-import Versand from './pages/Versand';
-import Danke from './pages/Danke';
-import RecipeDetail from './pages/RecipeDetail';
-import Blog from './pages/Blog';
-import BlogPostDetail from './pages/BlogPost';
-import BlogEditor from './pages/BlogEditor';
-import AdminUnlock from './pages/AdminUnlock';
-import AuthCallback from './pages/AuthCallback';
+const Login = lazyPage(() => import('./pages/Login'));
+const Register = lazyPage(() => import('./pages/Register'));
+const AGB = lazyPage(() => import('./pages/AGB'));
+const Rechtliches = lazyPage(() => import('./pages/Rechtliches'));
+const ForgotPassword = lazyPage(() => import('./pages/ForgotPassword'));
+const ResetPassword = lazyPage(() => import('./pages/ResetPassword'));
+const UpdatePassword = lazyPage(() => import('./pages/UpdatePassword'));
+const NewsletterConfirmation = lazyPage(() => import('./pages/NewsletterConfirmation'));
+const OnlineWiderruf = lazyPage(() => import('./pages/OnlineWiderruf'));
+const Premium = lazyPage(() => import('./pages/Premium'));
+const Contact = lazyPage(() => import('./pages/Contact'));
+const Datenschutz = lazyPage(() => import('./pages/Datenschutz'));
+const DataDeletion = lazyPage(() => import('./pages/DataDeletion'));
+const Impressum = lazyPage(() => import('./pages/Impressum'));
+const Rueckgaberichtlinie = lazyPage(() => import('./pages/Rueckgaberichtlinie'));
+const Versand = lazyPage(() => import('./pages/Versand'));
+const Danke = lazyPage(() => import('./pages/Danke'));
+const RecipeDetail = lazyPage(() => import('./pages/RecipeDetail'));
+const Blog = lazyPage(() => import('./pages/Blog'));
+const BlogPostDetail = lazyPage(() => import('./pages/BlogPost'));
+const BlogEditor = lazyPage(() => import('./pages/BlogEditor'));
+const AdminUnlock = lazyPage(() => import('./pages/AdminUnlock'));
+const AuthCallback = lazyPage(() => import('./pages/AuthCallback'));
 import { LanguageProvider } from './context/LanguageContext';
 import { AuthProvider, useAuth } from './context/AuthContext'; 
 import { ThemeProvider } from './context/ThemeContext';
@@ -101,31 +101,21 @@ function ReferralCapture() {
   return null;
 }
 
-import AudiobookPage from './pages/AudiobookPage';
-import AudiobooksHub from './pages/AudiobooksHub';
-import RauhnaechtePreviewPage from './pages/RauhnaechtePreviewPage';
-import AdventskalenderPage from './pages/AdventskalenderPage';
-import MeditationLanding from './pages/MeditationLanding';
-import HypnosisLanding from './pages/HypnosisLanding';
-import SoundSamplesLanding from './pages/SoundSamplesLanding';
-import AudioSessionPage from './pages/AudioSessionPage';
-import PricingPackages from './pages/PricingPackages';
-import Community from './pages/Community';
-import AboutUs from './pages/AboutUs';
+const AudiobookPage = lazyPage(() => import('./pages/AudiobookPage'));
+const AudiobooksHub = lazyPage(() => import('./pages/AudiobooksHub'));
+const RauhnaechtePreviewPage = lazyPage(() => import('./pages/RauhnaechtePreviewPage'));
+const AdventskalenderPage = lazyPage(() => import('./pages/AdventskalenderPage'));
+const MeditationLanding = lazyPage(() => import('./pages/MeditationLanding'));
+const HypnosisLanding = lazyPage(() => import('./pages/HypnosisLanding'));
+const SoundSamplesLanding = lazyPage(() => import('./pages/SoundSamplesLanding'));
+const AudioSessionPage = lazyPage(() => import('./pages/AudioSessionPage'));
+const PricingPackages = lazyPage(() => import('./pages/PricingPackages'));
+const Community = lazyPage(() => import('./pages/Community'));
+const AboutUs = lazyPage(() => import('./pages/AboutUs'));
 import { ErrorBoundary } from './components/ErrorBoundary';
 
-export default function App() {
-  return (
-    <ThemeProvider>
-      <AuthProvider>
-          <LanguageProvider>
-            <BrowserRouter>
-              <ScrollToTop />
-              <ReferralCapture />
-              <TransactionErrorOverlay />
-              <CookieBanner />
-              <ErrorBoundary>
-                <Routes>
+const routeElements = (
+  <>
                   {/* Dein normales Haus mit dem Standard-MenÃ¼ (Layout) */}
                   <Route path="/" element={<Layout />}>
                   <Route index element={<Home />} />
@@ -252,7 +242,35 @@ export default function App() {
 
                 <Route path="*" element={<NotFound />} />
 
-              </Routes>
+  </>
+);
+
+// Holt vor dem ersten Rendern den Programmteil der aufgerufenen Seite,
+// damit der vorgerenderte Inhalt ohne Zwischenzustand übernommen wird.
+export function preloadRoute(pathname: string): Promise<unknown> {
+  const matches = matchRoutes(createRoutesFromElements(routeElements), pathname) || [];
+  return Promise.all(
+    matches.map((m) => {
+      const type = (m.route.element as any)?.type;
+      return typeof type?.preload === 'function' ? type.preload() : null;
+    }),
+  );
+}
+
+export default function App() {
+  return (
+    <ThemeProvider>
+      <AuthProvider>
+          <LanguageProvider>
+            <BrowserRouter>
+              <ScrollToTop />
+              <ReferralCapture />
+              <TransactionErrorOverlay />
+              <CookieBanner />
+              <ErrorBoundary>
+                <React.Suspense fallback={<div className="min-h-screen" />}>
+                  <Routes>{routeElements}</Routes>
+                </React.Suspense>
               </ErrorBoundary>
             </BrowserRouter>
           </LanguageProvider>

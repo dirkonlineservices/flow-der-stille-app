@@ -134,7 +134,7 @@ export default function MeditationLanding() {
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans pb-24 selection:bg-[var(--accent)] selection:text-[var(--on-accent)]">
       <SEO
-        title="Geführte Meditationen für innere Ruhe & Nervensystem | Flow der Stille"
+        title="Geführte Meditationen für innere Ruhe und Nervensystem | Flow der Stille"
         description="Finde zurück in deine Stille. Geführte Meditationen von Jacqueline Schmetzer, gesprochen von Lisa Ragusa. Jetzt kostenlos reinhören ohne Abo."
       />
 

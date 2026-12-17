@@ -8,7 +8,16 @@ interface SEOProps {
   schemaJson?: object | object[];
 }
 
-export default function SEO({ title, description, image = '/logo-transparent.png', keywords, schemaJson }: SEOProps) {
+// Schreibregel: kein „&“ und keine Gedankenstriche in Titel und Beschreibung.
+// Greift auch bei Titeln, die aus Produkt- oder Blogdaten kommen.
+const cleanTitle = (text: string) =>
+  text.replace(/\s*&\s*/g, ' und ').replace(/\s+[–—]\s+/g, ' | ').replace(/\s{2,}/g, ' ').trim();
+const cleanDescription = (text: string) =>
+  text.replace(/\s*&\s*/g, ' und ').replace(/\s+[–—]\s+/g, ', ').replace(/\s{2,}/g, ' ').trim();
+
+export default function SEO({ title: rawTitle, description: rawDescription, image = '/logo-transparent.png', keywords, schemaJson }: SEOProps) {
+  const title = cleanTitle(rawTitle);
+  const description = cleanDescription(rawDescription);
   const fullTitle = title.includes('Flow der Stille') ? title : `${title} | Flow der Stille`;
   // Canonical ohne Query-String und Hash, damit utm-Parameter keine Duplikate erzeugen
   const url = typeof window !== 'undefined' ? `https://flow-der-stille.de${window.location.pathname}` : 'https://flow-der-stille.de/';

@@ -12,7 +12,7 @@ export default function Premium() {
   return (
     <div className="pt-20">
       <SEO 
-        title="Ruhe-Shop & Mediathek – Hörbücher, Meditationen & Selbsthypnosen"
+        title="Ruhe-Shop und Mediathek | Hörbücher, Meditationen und Selbsthypnosen"
         description="Entdecke exklusive Hörbücher, geführte Meditationen und gezielte Selbsthypnosen einzeln ab 1,99 € ohne monatliches Abonnement. Sofort im Web-Player oder in der App anhören."
         schemaJson={productsSchema}
       />

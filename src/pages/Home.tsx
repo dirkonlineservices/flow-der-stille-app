@@ -171,8 +171,8 @@ export default function Home() {
   return (
     <>
       <SEO 
-        title="Meditation, Achtsamkeit & Vagusnerv-Entspannung – Flow der Stille" 
-        description="Finde innere Ruhe bei Flow der Stille. Geführte Meditationen, Selbsthypnosen & Achtsamkeits-Übungen zur Stressreduktion und Vagusnerv-Aktivierung." 
+        title="Flow der Stille | Meditation, Selbsthypnose und Vagusnerv-Entspannung" 
+        description="Geführte Meditationen, Selbsthypnosen, Hörbücher und Atemübungen für innere Ruhe und Stressreduktion. Kostenlose App für iPhone und Android, Einmalkäufe ab 1,99 € ohne Abo." 
         keywords="Meditation, Achtsamkeit, innere Ruhe, Vagusnerv, Stressreduktion, Selbsthypnose, Atempause, Darm-Hirn-Achse, Jacqueline Schmetzer, Flow der Stille"
       />
 

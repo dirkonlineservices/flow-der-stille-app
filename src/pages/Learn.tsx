@@ -11,7 +11,7 @@ export default function Learn() {
 
   return (
     <div className="space-y-10 w-full max-w-4xl lg:max-w-5xl mx-auto">
-      <SEO title="Leitfaden – Nervensystem verstehen" description="Verstehe das Nervensystem, Sympathikus, Parasympathikus und den Vagusnerv." />
+      <SEO title="Leitfaden | Nervensystem verstehen" description="Verstehe das Nervensystem, Sympathikus, Parasympathikus und den Vagusnerv." />
       <header className="text-center sm:text-left">
         <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[var(--color-accent-primary)]">Wissen und Praxis</span>
         <h1 className="text-3xl sm:text-5xl font-serif font-semibold text-[var(--color-text-main)] mt-1 mb-3">{t('learn.title')}</h1>

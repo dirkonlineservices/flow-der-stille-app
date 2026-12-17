@@ -134,8 +134,8 @@ export default function HypnosisLanding() {
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] font-sans pb-24 selection:bg-[var(--accent)] selection:text-[var(--on-accent)]">
       <SEO
-        title="Sanfte Selbsthypnose für Schlaf & Selbstvertrauen | Flow der Stille"
-        description="Löse Blockaden im Unterbewusstsein. Sanfte Selbsthypnosen von Jacqueline Schmetzer & Lisa Ragusa. Jetzt kostenlos testen: 100 % werbe- und abofrei."
+        title="Sanfte Selbsthypnose für Schlaf und Selbstvertrauen | Flow der Stille"
+        description="Löse Blockaden im Unterbewusstsein. Sanfte Selbsthypnosen von Jacqueline Schmetzer und Lisa Ragusa. Jetzt kostenlos testen: 100 % werbe- und abofrei."
       />
 
       {sampleStream.modals}

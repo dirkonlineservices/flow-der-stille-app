@@ -1,0 +1,1 @@
+const s=t=>{if(!Number.isFinite(t)||t<0)return"0:00";const o=Math.floor(t),r=Math.floor(o/3600),n=Math.floor(o%3600/60),a=(o%60).toString().padStart(2,"0");return r>0?`${r}:${n.toString().padStart(2,"0")}:${a}`:`${n}:${a}`};export{s as f};
