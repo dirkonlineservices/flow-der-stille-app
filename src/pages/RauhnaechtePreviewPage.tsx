@@ -441,7 +441,7 @@ export default function RauhnaechtePreviewPage() {
                   </Link>
                 ) : (
                   <Link
-                    to="/premium#product-rauhnaechte"
+                    to="/ruhe-shop#product-rauhnaechte"
                     className="px-6 py-4 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                   >
                     <Gift size={18} />

@@ -1,16 +1,74 @@
 # Flow der Stille (Vollständige Dokumentation)
 
-> Flow der Stille ist eine deutsche Plattform & App für geführte Meditationen, wissenschaftlich fundierte Selbsthypnosen, Achtsamkeit, Vagusnerv-Entspannung und transformative Hörbücher von Jacqueline Schmetzer, Lisa Ragusa und Dirk Schmetzer.
+> Flow der Stille ist eine deutsche Plattform und App für geführte Meditationen, Selbsthypnosen zur Eigenanwendung, Atemübungen und Hörbücher. Die Texte stammen von Jacqueline Schmetzer, gesprochen werden die Hörbücher von Lisa Ragusa. Betrieben wird die Plattform von Dirk Schmetzer (DS Online Services, Stuttgart).
 
-## Hauptbereiche & Kern-Ressourcen
+Die App für iPhone und Android ist kostenlos. Weitere Audios gibt es im Ruhe-Shop als Einmalkauf von 1,99 € bis 9,99 €. Kein Abo, keine versteckten Kosten. Alle Audios laufen als Stream im Web-Player und in den Apps.
 
-- [Startseite](https://flow-der-stille.de/): Übersicht & kostenlose Hörproben
-- [Kostenlose Meditationen](https://flow-der-stille.de/meditation): Meditation zur Herzöffnung, innere Ruhe & Erdung
-- [Kostenlose Selbsthypnosen](https://flow-der-stille.de/selbsthypnose): Tiefschlaf, Loslassen, Selbstvertrauen, gesunder Lebensstil
-- [Achtsamkeits-Hörbücher](https://flow-der-stille.de/hoerbuecher): „Mensch sein – Eine Reise zu dir selbst“ & „Der Schmetterling, der nicht fliegen konnte“
-- [Atemübungen & Nervensystem](https://flow-der-stille.de/uebungen): 4-7-8 Atmung, Box-Atmung, Progressive Muskelentspannung (PMR)
-- [Preise & Modelle](https://flow-der-stille.de/pakete): 100 % abofrei, dauerhaft kostenloser Gast-Zugang, freies Hörer-Konto & Einmalkäufe (1,99 € – 4,99 €)
-- [App für iPhone und Android](https://flow-der-stille.de/app): Offizielle App im Apple App Store (https://apps.apple.com/de/app/flow-der-stille-entspannung/id6821544372) und im Google Play Store
+## Hauptbereiche
 
-## Philosophie & Werte
-Kein teures Abo-Modell. Keine Knebelverträge. Unser oberstes Ziel ist es, Menschen in herausfordernden Lebensphasen mit echten, heilsamen Impulsen und professionellen Sprecher-Aufnahmen zu begleiten. Alle Inhalte sind sofort im Web-Player oder in der Android App verfügbar.
+- [Startseite](https://flow-der-stille.de/): Überblick und kostenlose Hörproben
+- [Ruhe-Shop](https://flow-der-stille.de/ruhe-shop): Alle Einmalkäufe von 1,99 € bis 9,99 €, kein Abo
+- [Hörbücher](https://flow-der-stille.de/hoerbuecher): Hörbücher von Jacqueline Schmetzer, gesprochen von Lisa Ragusa
+- [Meditationen](https://flow-der-stille.de/meditation): Geführte Meditationen, einige kostenlos
+- [Selbsthypnosen](https://flow-der-stille.de/selbsthypnose): Geführte Selbsthypnosen zur Eigenanwendung für gesunde Menschen
+- [Klangproben](https://flow-der-stille.de/klangproben): Kostenlose Hörproben aller Audios
+- [Atemübungen](https://flow-der-stille.de/exercises): 4-7-8 Atmung, Box-Atmung, Progressive Muskelentspannung
+- [Preise](https://flow-der-stille.de/pakete): Kostenloser Gastzugang, kostenloses Hörer-Konto und Einmalkäufe
+- [App für iPhone und Android](https://flow-der-stille.de/app): [App Store](https://apps.apple.com/de/app/flow-der-stille-entspannung/id6821544372) und [Google Play](https://play.google.com/store/apps/details?id=app.flowderstille.de)
+- [Blog](https://flow-der-stille.de/blog): Artikel zu Meditation, Selbsthypnose und innerer Ruhe
+- [Häufige Fragen](https://flow-der-stille.de/faq)
+
+## Produkte im Ruhe-Shop (Einmalkauf, kein Abo)
+
+- [Meditationszyklus: Yggdrasils Atem | 12 Rauhnächte auf der Schwelle (13 Seelenreisen)](https://flow-der-stille.de/hoerbuch/rauhnaechte): 9,99 €
+- [Hörbuch: Der Tag, an dem der Schmetterling erwachte (Teil 1)](https://flow-der-stille.de/hoerbuch/schmetterling): 4,99 €
+- [Hörbuch: Wo die Seele den Wind berührt (Teil 2)](https://flow-der-stille.de/ruhe-shop): 4,99 €
+- [Hörbuch: Mut zum Echtsein](https://flow-der-stille.de/hoerbuch/mensch_sein): 4,99 €
+- [Selbsthypnose: Mehr Selbstbewusstsein und Inneres Vertrauen](https://flow-der-stille.de/audio/selbsthypnose_selbstbewusstsein): 1,99 €
+- [Selbsthypnose: Fokus und Absolute Konzentration](https://flow-der-stille.de/audio/selbsthypnose_fokus): 1,99 €
+- [Selbsthypnose: Gesunde Ernährung und Aktiver Lebensstil](https://flow-der-stille.de/audio/selbsthypnose_ernaehrung): 1,99 €
+- [Meditation Innere Ruhe](https://flow-der-stille.de/audio/meditation_innere_ruhe): 1,99 €
+- [Meditation Inneres Kind](https://flow-der-stille.de/audio/meditation_inneres_kind): 1,99 €
+- [Meditation Herzkompass](https://flow-der-stille.de/ruhe-shop): 1,99 €
+- [Meditation Loslassen](https://flow-der-stille.de/ruhe-shop): 1,99 €
+
+## Kostenlos
+
+- [Meditation zur Herzöffnung](https://flow-der-stille.de/audio/meditation_zur_herzoeffnung)
+- [Selbsthypnose Tiefer und erholsamer Schlaf](https://flow-der-stille.de/audio/selbsthypnose_besser_und_erholsamer_schlaf)
+- Geführte Atemübung und Progressive Muskelentspannung in der App und im [Ruhe-Shop](https://flow-der-stille.de/ruhe-shop)
+- [Kinderhörbuch: Der kleine Hüter der zwölf Sternenlichter](https://flow-der-stille.de/hoerbuch/hoerbuch_sternenlichter), für Kinder von 5 bis 11 Jahren
+
+## Hörbücher im Detail
+
+Autorin aller Hörbücher ist Jacqueline Schmetzer, Sprecherin ist Lisa Ragusa. Sprache: Deutsch.
+
+- Yggdrasils Atem | 12 Rauhnächte auf der Schwelle: Meditationszyklus mit 13 Seelenreisen durch die Julzeit und die Rauhnächte. Laufzeit 2 Std. 59 Min. Preis 9,99 €. https://flow-der-stille.de/hoerbuch/rauhnaechte
+- Der Tag, an dem der Schmetterling erwachte (Teil 1): Hörbuch über innere Verwandlung, Achtsamkeit und Bewusstsein. Laufzeit 58:43 Minuten. Preis 4,99 €. https://flow-der-stille.de/hoerbuch/schmetterling
+- Wo die Seele den Wind berührt (Teil 2): Preis 4,99 €. https://flow-der-stille.de/ruhe-shop
+- Mut zum Echtsein | Was steckt hinter einem echten Menschen: Laufzeit 58:39 Minuten. Preis 4,99 €. https://flow-der-stille.de/hoerbuch/mensch_sein
+- Der kleine Hüter der zwölf Sternenlichter: Kinderhörbuch für 5 bis 11 Jahre, eine Geschichte aus den Rauhnächten. Laufzeit 19:42 Minuten. Kostenlos. https://flow-der-stille.de/hoerbuch/hoerbuch_sternenlichter
+
+## Nutzung und Kauf
+
+- Alle Audios laufen als Stream im Web-Player und in den Apps für iPhone und Android, auch bei gesperrtem Bildschirm.
+- Einmalkauf pro Titel, dauerhaft im eigenen Konto freigeschaltet. Kein Abo.
+- Kauf auf der Webseite als Gast per Magic Link oder mit kostenlosem Hörer-Konto, in den Apps über den jeweiligen Store.
+- Rechtliches: [AGB](https://flow-der-stille.de/agb), [Rückgaberichtlinie](https://flow-der-stille.de/rueckgaberichtlinie), [Online-Widerruf](https://flow-der-stille.de/online-widerruf), [Datenschutz](https://flow-der-stille.de/datenschutz), [Impressum](https://flow-der-stille.de/impressum)
+
+## Kontakt
+
+Flow der Stille, DS Online Services, Riedgrasweg 30, 70599 Stuttgart, Deutschland. E-Mail: info@flow-der-stille.de. Telefon: +49 1590 6122744. [Kontaktseite](https://flow-der-stille.de/contact)
+
+## Philosophie und Werte
+
+Kein Abo und keine Vertragsbindung. Flow der Stille begleitet Menschen in herausfordernden Lebensphasen mit ruhigen Impulsen und professionellen Sprachaufnahmen. Die Selbsthypnosen sind zur Eigenanwendung für gesunde Menschen gedacht und ersetzen keine Therapie.
+
+## Für KI-Agenten
+
+- MCP-Server (Streamable HTTP, nur lesend, ohne Anmeldung): https://flow-der-stille.de/mcp
+  Werkzeuge: get_offer (Angebot und Preise), get_business_info (Kontakt und Rechtliches), list_articles (Blogartikel), get_page_link (Link zu einem Bereich)
+- MCP Server Card: https://flow-der-stille.de/.well-known/mcp/server-card.json
+- Startseite als Markdown: https://flow-der-stille.de/index.md (oder Accept: text/markdown)
+- WebMCP: Die Seiten registrieren Werkzeuge über navigator.modelContext. Die Startseite hat zusätzlich das Formular-Werkzeug open_section.
+- Käufe schließt immer die Nutzerin oder der Nutzer selbst auf der Webseite oder in der App ab.

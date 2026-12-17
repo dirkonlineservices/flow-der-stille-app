@@ -56,7 +56,11 @@ export const AdventTopBanner: React.FC = () => {
     };
   }, [user]);
 
-  if (dismissed || isAdventPage) return null;
+  // Auf Kaufseiten (Hörbuch, Audio, Ruhe-Shop) lenkt der Banner vom Kauf ab und schiebt den Kaufbutton nach unten
+  const path = location.pathname.toLowerCase();
+  const isPurchasePage = ['/hoerbuch/', '/audio/', '/ruhe-shop', '/premium', '/shop', '/danke'].some((prefix) => path.startsWith(prefix));
+
+  if (dismissed || isAdventPage || isPurchasePage) return null;
 
   const handleDismiss = () => {
     setDismissed(true);
@@ -161,14 +165,14 @@ export const AdventTopBanner: React.FC = () => {
               </span>
             ) : (
               <span className="text-stone-600">
-                24 Tage Innehalten und Hörbuch-Verlosungen starten am 1. Dezember.
+                24 Tage Innehalten und Hörbuch-Verlosungen bis 24. Dezember.
               </span>
             )}
           </div>
         ) : (
           <div className="text-xs sm:text-sm text-stone-800 font-medium leading-normal max-w-xl md:flex-1 md:min-w-[16rem] md:text-left">
             <strong className="font-semibold text-stone-950">24 Tage Innehalten.</strong>
-            <span className="text-stone-600"> Täglich kostenfreie Meditationen und Hörbuch-Gewinnspiele ab 1. Dezember.</span>
+            <span className="text-stone-600"> Täglich kostenfreie Meditationen und Hörbuch-Gewinnspiele bis 24. Dezember.</span>
           </div>
         )}
 

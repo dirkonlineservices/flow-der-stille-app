@@ -3,22 +3,37 @@ User-agent: *
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 
-# 🛑 Analytics-Schutz (Verhindert Geister-Conversions durch Google-Klicks)
+# Danke- und Bestätigungsseiten (verhindert Geister-Conversions durch Klicks aus der Suche)
 Disallow: /danke
-Disallow: /newsletterconfirmation
+Disallow: /newsletter-confirmation
+Disallow: /newsletter-bestaetigung
+Disallow: /newsletter-bestaetigt
+Disallow: /confirm-newsletter
 
-# 🛑 Auth- & Private-Seiten sperren (Google hat hier nichts zu suchen)
+# Anmeldung, Konto und private Bereiche
 Disallow: /login
+Disallow: /anmelden
+Disallow: /einloggen
 Disallow: /register
-Disallow: /forgotpassword
-Disallow: /resetpassword
-Disallow: /updatepassword
+Disallow: /registrieren
+Disallow: /forgot-password
+Disallow: /passwort-vergessen
+Disallow: /reset-password
+Disallow: /passwort-zuruecksetzen
+Disallow: /update-password
+Disallow: /auth/
 Disallow: /settings
-Disallow: /datadeletion
+Disallow: /einstellungen
+Disallow: /profil
+Disallow: /dashboard
+Disallow: /mein-bereich
+Disallow: /konto-loeschen
+Disallow: /chat
 
-# 🛑 Dynamische Roh-Templates sperren
-Disallow: /exercisedetail
-Disallow: /recipedetail
+# Verwaltung und Blog-Editor
+Disallow: /admin
+Disallow: /blog/new$
+Disallow: /blog/schreiben$
 
 Sitemap: https://flow-der-stille.de/sitemap.xml
 # Google Merchant Center Product Feed: https://flow-der-stille.de/google-shopping-feed.xml

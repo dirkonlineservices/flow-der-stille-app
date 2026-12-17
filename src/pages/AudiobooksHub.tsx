@@ -457,7 +457,7 @@ export default function AudiobooksHub() {
                 ) : (
                   <>
                     <Link
-                      to="/premium#product-hoerbuch_der_tag_an_dem_der_schmetterling_erwachte"
+                      to="/ruhe-shop#product-hoerbuch_der_tag_an_dem_der_schmetterling_erwachte"
                       className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <Gift size={16} />
@@ -482,6 +482,7 @@ export default function AudiobooksHub() {
             {/* Cover Image */}
             <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
               <img
+                loading="lazy" decoding="async"
                 src="/images/products/cover_mensch_sein.jpg"
                 alt="Hörbuch Cover: Mut zum Echtsein - Was steckt hinter einem echten Menschen"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -548,7 +549,7 @@ export default function AudiobooksHub() {
                 ) : (
                   <>
                     <Link
-                      to="/premium#product-mensch_sein"
+                      to="/ruhe-shop#product-mensch_sein"
                       className="w-full sm:flex-1 py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-sm transition-all shadow-md hover:shadow-lg active:scale-95 flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <Gift size={16} />
@@ -577,6 +578,7 @@ export default function AudiobooksHub() {
             {/* Cover Image */}
             <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
               <img
+                loading="lazy" decoding="async"
                 src="/images/products/cover_rauhnaechte.jpg?v=2"
                 alt="Hörbuch Cover: Yggdrasils Atem | 12 Rauhnächte auf der Schwelle"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

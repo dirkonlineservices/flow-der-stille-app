@@ -599,18 +599,6 @@ export default function AudiobookPage() {
         "name": "Flow der Stille",
         "url": "https://flow-der-stille.de"
       },
-      "shippingDetails": {
-        "@type": "OfferShippingDetails",
-        "shippingRate": {
-          "@type": "MonetaryAmount",
-          "value": "0.00",
-          "currency": "EUR"
-        },
-        "shippingDestination": {
-          "@type": "DefinedRegion",
-          "addressCountry": "DE"
-        }
-      },
       "hasMerchantReturnPolicy": {
         "@type": "MerchantReturnPolicy",
         "applicableCountry": "DE",
@@ -700,7 +688,7 @@ export default function AudiobookPage() {
               />
             </div>
           ) : (
-            <div className="w-56 h-56 sm:w-64 sm:h-64 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
+            <div className="w-40 h-40 sm:w-64 sm:h-64 rounded-3xl overflow-hidden shadow-2xl border-2 border-[var(--border)] shrink-0 relative group">
               <img
                 src={coverImage}
                 alt={title}
@@ -711,7 +699,7 @@ export default function AudiobookPage() {
           )}
 
           {/* Details & Primary Play / Buy Button */}
-          <div className="space-y-4 text-center md:text-left flex-1">
+          <div className="flex flex-col gap-4 text-center md:text-left flex-1">
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 text-[var(--accent)] text-xs font-semibold uppercase tracking-wider">
                 <BookOpen size={14} />
@@ -739,7 +727,7 @@ export default function AudiobookPage() {
               Autorin: <strong className="text-[var(--text-main)]">Jacqueline Schmetzer</strong> • Sprecherin: <strong className="text-[var(--text-main)]">Lisa Ragusa</strong>
             </p>
 
-            <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed whitespace-pre-line">
+            <p className="order-2 md:order-none text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed whitespace-pre-line">
               {productData?.beschreibung || 'Eine Geschichte über den Wandel des Lebens, die Raum für Trost, Zuversicht und tiefen Frieden schenkt. Sie begleitet dich dabei, dem Thema Abschied mit mehr innerer Ruhe und Vertrauen zu begegnen.'}
             </p>
 
@@ -758,7 +746,7 @@ export default function AudiobookPage() {
             )}
 
             {/* Kauf- und Play-Steuerung basierend auf Besitzstatus */}
-            <div className="pt-2 flex flex-col sm:flex-row items-stretch gap-3">
+            <div className="order-1 md:order-none md:pt-2 flex flex-col sm:flex-row items-stretch gap-3">
               {isOwned ? (
                 /* Fall 1: Produkt GEKAUFT -> Voller Zugriff auf das Hörbuch */
                 <>
@@ -800,7 +788,7 @@ export default function AudiobookPage() {
                 /* Fall 2: Produkt NOCH NICHT GEKAUFT -> Kauf-Button & 90s Hörprobe */
                 <>
                   <Link
-                      to={`/premium#product-${productData?.id || productId}`}
+                      to={`/ruhe-shop#product-${productData?.id || productId}`}
                       className="flex-1 py-3.5 px-6 rounded-2xl font-semibold transition-all shadow-md active:scale-95 flex flex-col items-center justify-center text-center min-h-[64px] bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] cursor-pointer hover:shadow-lg"
                     >
                       <div className="flex items-center gap-2 text-sm font-bold">
@@ -854,7 +842,7 @@ export default function AudiobookPage() {
             </div>
 
             <Link
-              to={`/premium#product-${productData?.id || productId}`}
+              to={`/ruhe-shop#product-${productData?.id || productId}`}
               className="text-xs font-semibold text-[var(--accent)] hover:underline flex items-center gap-1"
             >
               <span>Vollständiges Hörbuch kaufen</span>
@@ -1066,7 +1054,7 @@ export default function AudiobookPage() {
 
             <div className="pt-2 flex flex-col gap-2.5">
               <Link
-                to={`/premium#product-${productData?.id || productId}`}
+                to={`/ruhe-shop#product-${productData?.id || productId}`}
                 className="w-full py-3.5 px-6 rounded-2xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] font-semibold text-xs shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
               >
                 <Gift size={15} />

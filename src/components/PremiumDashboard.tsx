@@ -755,6 +755,7 @@ export default function PremiumShopDashboard() {
                         <div className="flex items-center gap-3">
                           {prod && (
                             <img 
+                              width={48} height={48} loading="lazy" decoding="async"
                               src={getProductCoverImage(prod)} 
                               alt={prod.titel} 
                               className="w-12 h-12 rounded-lg object-cover shrink-0 shadow-xs"
@@ -872,6 +873,7 @@ export default function PremiumShopDashboard() {
                   {/* Mini-Cover */}
                   <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl overflow-hidden shrink-0 shadow-sm relative">
                     <img
+                      loading="lazy" decoding="async"
                       src={getProductCoverImage(produkt)}
                       alt={produkt.titel}
                       className="w-full h-full object-cover"
@@ -942,6 +944,7 @@ export default function PremiumShopDashboard() {
               {/* Cover Image Header Banner (optimal proportioniert im Querformat) */}
               <div className="relative h-56 sm:h-64 md:h-72 lg:h-80 w-full mb-6 rounded-xl overflow-hidden shadow-sm group">
                 <img 
+                  loading="lazy" decoding="async"
                   src={getProductCoverImage(produkt)} 
                   alt={produkt.titel} 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
@@ -1244,7 +1247,7 @@ export default function PremiumShopDashboard() {
                   </p>
                   <QuickSocialUnlockBox
                     produkt={produkt}
-                    returnPath={`/premium-dashboard#product-${produkt.id}`}
+                    returnPath={`/ruhe-shop#product-${produkt.id}`}
                     compact={true}
                   />
                 </div>

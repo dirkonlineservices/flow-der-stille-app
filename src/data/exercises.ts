@@ -24,7 +24,7 @@ export const exercises: Exercise[] = [
     translationKeyOverview: 'exercises.card.audio-breath.overview',
     translationKeyCategory: 'category.breathwork',
     duration: '1:49',
-    image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=800&auto=format&fit=crop',
+    image: '/images/products/cover_atemarbeit.jpg',
     instructionKeys: [],
     audioId: 'gefuehrte_atemuebung'
   },
@@ -86,7 +86,7 @@ export const exercises: Exercise[] = [
     translationKeyDesc: 'exercises.card.pmr.desc',
     translationKeyCategory: 'category.somatic',
     duration: '10 min',
-    image: 'https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=800&auto=format&fit=crop',
+    image: '/images/products/cover_pmr.jpg',
     instructionKeys: [
       'instruction.pmr.1',
       'instruction.pmr.2',

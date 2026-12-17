@@ -157,7 +157,7 @@ export default function Layout() {
       {/* Mobile Top Header (unter 768px): Saubere obere Leiste, kein Überdecken des Advent-Banners! */}
       <header className="md:hidden w-full bg-[var(--bg-card)]/95 backdrop-blur-md border-b border-[var(--border)] px-3.5 py-2.5 flex items-center justify-between z-30 relative shrink-0">
         <Link to="/" className="flex items-center gap-2 shrink-0" title="Startseite">
-          <img src="/logo-transparent.png" alt="Flow der Stille" className="w-7 h-7 shrink-0" />
+          <img src="/logo-192.png" alt="Flow der Stille" width={28} height={28} decoding="async" className="w-7 h-7 shrink-0" />
           <span className="font-serif font-bold text-base tracking-tight text-stone-950">Flow der Stille</span>
         </Link>
 
@@ -206,7 +206,7 @@ export default function Layout() {
         {/* Desktop Sidebar */}
         <nav aria-label="Hauptnavigation Desktop" className="hidden md:flex fixed left-0 top-0 bottom-0 w-24 flex-col items-center py-8 bg-[var(--bg-card)] border-r border-[var(--border)] z-50 overflow-y-auto">
           <Link to="/" className="mb-10 p-2 rounded-full hover:bg-[var(--bg-alt)] transition-colors shrink-0">
-            <img src="/logo-transparent.png" alt="Logo" className="w-8 h-8" />
+            <img src="/logo-192.png" alt="Flow der Stille" width={32} height={32} decoding="async" className="w-8 h-8" />
           </Link>
           
           <div className="flex flex-col gap-6 w-full">

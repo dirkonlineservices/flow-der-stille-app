@@ -64,6 +64,7 @@ function ExerciseCard({ id, title, category, duration, description, image, isAud
       >
         <div className="w-full md:w-64 h-56 md:h-auto shrink-0 relative bg-stone-100 overflow-hidden">
           <img 
+            loading="lazy" decoding="async"
             src={image} 
             alt={title} 
             className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"

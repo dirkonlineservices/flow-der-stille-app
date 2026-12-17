@@ -9,6 +9,10 @@ const COLUMNS: { title: string; links: FooterLink[] }[] = [
   {
     title: 'Entdecken',
     links: [
+      { to: '/ruhe-shop', label: 'Ruhe-Shop' },
+      { to: '/hoerbuecher', label: 'Hörbücher' },
+      { to: '/meditation', label: 'Meditation' },
+      { to: '/selbsthypnose', label: 'Selbsthypnose' },
       { to: '/ueber-uns', label: 'Über uns' },
       { to: '/adventskalender', label: 'Adventskalender' },
       { to: '/klangproben', label: 'Klangproben' },
@@ -110,7 +114,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({ isNativeApp, onLinkClick
           {/* Brand and contact */}
           <div className="col-span-2 md:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-3" onClick={() => onLinkClick('Logo Footer')}>
-              <img src="/logo-transparent.png" alt="" className="w-8 h-8" />
+              <img src="/logo-192.png" alt="" width={32} height={32} loading="lazy" decoding="async" className="w-8 h-8" />
               <span className="text-lg text-[var(--text-main)]" style={{ fontFamily: "'Cormorant Garamond', Georgia, serif" }}>
                 Flow der Stille
               </span>

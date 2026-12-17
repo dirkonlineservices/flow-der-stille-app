@@ -46,7 +46,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Eine behutsame Einladung, emotionale Schutzpanzer abzulegen und Weite, Sanftheit und innere Wärme im Herzraum zuzulassen.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Harmonische Meditationsfrequenzen (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_herzoeffnung_meditation',
+    shopAnchor: '/ruhe-shop#product-fds_herzoeffnung_meditation',
     landingUrl: '/meditation',
     landingLabel: 'Zur Meditations-Themenseite',
     hoerprobeUrl: PUBLIC_HOERPROBEN.meditation_zur_herzoeffnung
@@ -64,7 +64,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Schalte das permanente Grundrauschen ab. Finde zurück in dein natürliches Tempo und spüre wieder festen Boden unter den Füßen.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Harmonische Meditationsfrequenzen (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_meditation_innere_ruhe',
+    shopAnchor: '/ruhe-shop#product-fds_meditation_innere_ruhe',
     landingUrl: '/meditation',
     landingLabel: 'Zur Meditations-Themenseite'
   },
@@ -81,7 +81,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Ein geschützter, sicherer Rahmen, um alten Schutzmustern und ungestillten Bedürfnissen mit aufrichtiger Zuwendung zu begegnen.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Harmonische Meditationsfrequenzen (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_meditation_inneres_kind',
+    shopAnchor: '/ruhe-shop#product-fds_meditation_inneres_kind',
     landingUrl: '/meditation',
     landingLabel: 'Zur Meditations-Themenseite'
   },
@@ -98,7 +98,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Verbinde dich wieder mit deiner inneren Stimme und schenke deinen Empfindungen Raum, um stimmige Entscheidungen im Alltag zu treffen.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Harmonische Meditationsfrequenzen (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_herzkompass_meditation',
+    shopAnchor: '/ruhe-shop#product-fds_herzkompass_meditation',
     landingUrl: '/meditation',
     landingLabel: 'Zur Meditations-Themenseite'
   },
@@ -117,7 +117,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Gedankenkarussell abschalten: Gleite durch sanfte Trance-Impulse in eine schwere, wohlige Tiefenentspannung und regenerierenden Schlaf.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Sanfte Schlafwellen & Frequenzen (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_selbsthypnose_besserer_tieferer_schlaf',
+    shopAnchor: '/ruhe-shop#product-fds_selbsthypnose_besserer_tieferer_schlaf',
     landingUrl: '/selbsthypnose',
     landingLabel: 'Zur Selbsthypnose-Themenseite',
     hoerprobeUrl: PUBLIC_HOERPROBEN.selbsthypnose_besser_und_erholsamer_schlaf
@@ -135,7 +135,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Echtes Selbstvertrauen ist nicht laut. Verankere ein unerschütterliches, ruhiges Fundament direkt in deinem Unterbewusstsein.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Stärkende Tiefenklänge (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_selbsthypnose_selbstbewusstsein',
+    shopAnchor: '/ruhe-shop#product-fds_selbsthypnose_selbstbewusstsein',
     landingUrl: '/selbsthypnose',
     landingLabel: 'Zur Selbsthypnose-Themenseite'
   },
@@ -152,7 +152,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Beende mentale Zerstreuung. Gelange mühelos und ohne anstrengende Willenskraft in deinen klaren, fokussierten Arbeitsmodus.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Konzentrationsfördernde Klangarchitektur (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_selbsthypnose_fokus_absolute_konzentration',
+    shopAnchor: '/ruhe-shop#product-fds_selbsthypnose_fokus_absolute_konzentration',
     landingUrl: '/selbsthypnose',
     landingLabel: 'Zur Selbsthypnose-Themenseite'
   },
@@ -169,7 +169,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Wohlbefinden ohne Verzicht: Richte deine unbewussten Routinen neu aus, sodass gesunde Entscheidungen sich natürlich anfühlen.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
     musicInfo: 'Harmonische Wohlfühlfrequenzen (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_selbsthypnose_gesunde_ernaehrung',
+    shopAnchor: '/ruhe-shop#product-fds_selbsthypnose_gesunde_ernaehrung',
     landingUrl: '/selbsthypnose',
     landingLabel: 'Zur Selbsthypnose-Themenseite'
   },
@@ -188,7 +188,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Eine tröstende Reise über den Wandel des Bewusstseins: Warum der Übergang kein finsterer Abgrund ist, sondern der Flug eines Schmetterlings.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Buch & Skript: Jacqueline Schmetzer',
     musicInfo: 'Feinsinnige atmosphärische Musikuntermalung (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_schmetterling',
+    shopAnchor: '/ruhe-shop#product-fds_schmetterling',
     landingUrl: '/hoerbuecher',
     landingLabel: 'Zur Hörbuch-Themenseite'
   },
@@ -205,7 +205,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Lege die Masken äußerer Erwartungen ab. Lerne, mit deinen eigenen Grenzen und Gefühlen in tiefer Ehrlichkeit und Würde im Einklang zu sein.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Buch & Skript: Jacqueline Schmetzer',
     musicInfo: 'Feinsinnige atmosphärische Musikuntermalung (KI-unterstützt)',
-    shopAnchor: '/premium#product-fds_mensch_sein',
+    shopAnchor: '/ruhe-shop#product-fds_mensch_sein',
     landingUrl: '/hoerbuecher',
     landingLabel: 'Zur Hörbuch-Themenseite'
   },
@@ -224,7 +224,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Beruhige dein Nervensystem und deinen Vagusnerv in unter zwei Minuten. Ideal bei akutem Stress, innerer Unruhe oder vor wichtigen Terminen.',
     voiceInfo: 'Digitale Sprachsynthese für schnellen, barrierefreien Zugriff • Text: Jacqueline Schmetzer',
     musicInfo: 'Akustische Frequenz-Ruhezone',
-    shopAnchor: '/premium#product-fds_gefuehrte_atemuebung',
+    shopAnchor: '/ruhe-shop#product-fds_gefuehrte_atemuebung',
     landingUrl: '/exercises',
     landingLabel: 'Zu den Atemübungen'
   },
@@ -241,7 +241,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     shortDesc: 'Das bewährte Prinzip von bewusstem Anspannen und Loslassen: Löst hartnäckige Muskelverspannungen in Schultern, Nacken und Rücken.',
     voiceInfo: 'Digitale Sprachsynthese für schnellen, barrierefreien Zugriff • Text: Jacqueline Schmetzer',
     musicInfo: 'Sanfte Begleitmelodie',
-    shopAnchor: '/premium#product-fds_pmr_basis',
+    shopAnchor: '/ruhe-shop#product-fds_pmr_basis',
     landingUrl: '/exercises',
     landingLabel: 'Zu den Körperübungen'
   }
@@ -353,7 +353,7 @@ export default function SoundSamplesLanding() {
         </Link>
 
         <div className="flex items-center gap-2 text-xs text-[var(--text-muted)]">
-          <Link to="/premium" className="hover:text-[var(--accent)] transition-colors">Shop</Link>
+          <Link to="/ruhe-shop" className="hover:text-[var(--accent)] transition-colors">Shop</Link>
           <span>/</span>
           <span className="font-semibold text-[var(--text-main)]">Klangproben</span>
         </div>
@@ -507,6 +507,7 @@ export default function SoundSamplesLanding() {
                 <div className="flex gap-4 items-start">
                   <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden shrink-0 border border-[var(--border)] relative group">
                     <img
+                      loading="lazy" decoding="async"
                       src={sample.cover}
                       alt={sample.title}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"

@@ -376,6 +376,7 @@ export default function HypnosisLanding() {
                 <div className="flex gap-4 items-start">
                   <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl overflow-hidden shrink-0 border border-[var(--border)] relative">
                     <img
+                      loading="lazy" decoding="async"
                       src={item.cover}
                       alt={item.title}
                       className="w-full h-full object-cover"
@@ -436,7 +437,7 @@ export default function HypnosisLanding() {
                     </button>
                   ) : (
                     <Link
-                      to={`/premium#product-${item.id}`}
+                      to={`/ruhe-shop#product-${item.id}`}
                       className="px-4 py-2 rounded-xl bg-[var(--bg-alt)] hover:bg-[var(--border)] text-[var(--text-main)] border border-[var(--border)] text-xs font-semibold flex items-center gap-1.5 transition-all"
                     >
                       <span>Freischalten ({item.price})</span>

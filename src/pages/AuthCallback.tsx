@@ -77,7 +77,7 @@ export default function AuthCallback() {
             });
           }
 
-          const returnUrl = sessionStorage.getItem('auth_return_url') || '/premium-dashboard';
+          const returnUrl = sessionStorage.getItem('auth_return_url') || '/ruhe-shop';
           sessionStorage.removeItem('auth_return_url');
           setTimeout(() => {
             navigate(returnUrl, { replace: true });
@@ -124,7 +124,7 @@ export default function AuthCallback() {
                 });
               }
 
-              const returnUrl = sessionStorage.getItem('auth_return_url') || '/premium-dashboard';
+              const returnUrl = sessionStorage.getItem('auth_return_url') || '/ruhe-shop';
               sessionStorage.removeItem('auth_return_url');
               setTimeout(() => {
                 navigate(returnUrl, { replace: true });

@@ -192,7 +192,7 @@ export default function AudioSessionPage() {
   return (
     <div className="min-h-screen bg-[var(--bg-main)] text-[var(--text-main)] pt-24 pb-20 px-4 sm:px-6">
       <SEO
-        title={`${title} | Kostenlos anhören & freischalten`}
+        title={`${title} | Anhören und freischalten`}
         description={`${description} Gesprochen von Lisa. Jetzt bei Flow der Stille anhören.`}
         canonicalUrl={`https://flow-der-stille.de/audio/${canonicalSlug}`}
         keywords={`${title}, ${category}, kostenlose Selbsthypnose, kostenlose Meditation, geführte Meditation, tiefer Schlaf, Einschlafhilfe, Entspannung, Lisa, Jacqueline, Flow der Stille`}

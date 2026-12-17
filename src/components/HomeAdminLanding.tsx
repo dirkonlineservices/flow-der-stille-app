@@ -140,8 +140,11 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         {/* Logo & Sub-Badge */}
         <div className="flex flex-col items-center justify-center mb-3">
           <img 
-            src="/logo-transparent.png" 
-            alt="Flow der Stille Logo" 
+            src="/logo-192.png" 
+            alt="Flow der Stille" 
+            width={96} 
+            height={96} 
+            decoding="async" 
             className="h-16 sm:h-20 md:h-24 w-auto object-contain mx-auto mb-3 drop-shadow-sm transition-transform hover:scale-105" 
           />
           <div className="flex flex-wrap items-center justify-center gap-2">
@@ -241,7 +244,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {/* Bedürfnis 1: Schlaf & Gedankenkreisen */}
           <Link
-            to="/premium?filter=Selbsthypnose"
+            to="/ruhe-shop?filter=Selbsthypnose"
             className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
             <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
@@ -262,7 +265,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
           {/* Bedürfnis 2: Akuter Stress & Nervensystem */}
           <Link
-            to="/premium?filter=Kostenfreie%20Anwendungen"
+            to="/ruhe-shop?filter=Kostenfreie%20Anwendungen"
             className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
             <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
@@ -283,7 +286,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
 
           {/* Bedürfnis 3: Herzöffnung & Loslassen */}
           <Link
-            to="/premium?filter=Meditation"
+            to="/ruhe-shop?filter=Meditation"
             className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
           >
             <div className="w-11 h-11 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform mt-0.5">
@@ -372,7 +375,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                   <span>Probe hören</span>
                 </Link>
                 <Link
-                  to="/premium?filter=Meditation"
+                  to="/ruhe-shop?filter=Meditation"
                   className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Ansehen
@@ -408,7 +411,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                   <span>Probe hören</span>
                 </Link>
                 <Link
-                  to="/premium?filter=Selbsthypnose"
+                  to="/ruhe-shop?filter=Selbsthypnose"
                   className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Ansehen
@@ -480,7 +483,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
                   <span>Probe hören</span>
                 </Link>
                 <Link
-                  to="/premium?filter=Kostenfreie%20Anwendungen"
+                  to="/ruhe-shop?filter=Kostenfreie%20Anwendungen"
                   className="px-4 py-2 rounded-xl bg-[var(--accent)] hover:bg-[var(--accent-hover)] text-[var(--on-accent)] text-xs sm:text-sm font-semibold transition shrink-0 shadow-xs text-center"
                 >
                   Starten
@@ -799,7 +802,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
               </h3>
             </div>
             <Link
-              to="/premium?filter=H%C3%B6rprobe"
+              to="/ruhe-shop?filter=H%C3%B6rprobe"
               className="text-xs sm:text-sm font-semibold text-[var(--accent)] hover:underline inline-flex items-center gap-1"
             >
               Alle im Shop →

@@ -1035,6 +1035,7 @@ export default function Settings() {
                         >
                           <div className="flex items-start sm:items-center gap-3.5 sm:gap-4 min-w-0">
                             <img 
+                              loading="lazy" decoding="async"
                               src={coverImg} 
                               alt={course?.titel || 'Produkt'} 
                               className="w-16 h-16 sm:w-18 sm:h-18 rounded-xl object-cover shrink-0 shadow-xs border border-[var(--color-border-main)]"
@@ -1074,7 +1075,7 @@ export default function Settings() {
                               </Link>
                             ) : (
                               <Link 
-                                to={`/premium-dashboard#product-${targetHoerbuchId}`}
+                                to={`/ruhe-shop#product-${targetHoerbuchId}`}
                                 className="w-full sm:w-auto px-4 py-2 bg-[var(--color-accent-primary)] hover:bg-[var(--color-accent-hover)] text-[var(--on-accent)] text-xs font-semibold rounded-xl transition-all flex items-center justify-center gap-1.5 shadow-xs"
                               >
                                 <Eye size={14} />
@@ -1094,7 +1095,7 @@ export default function Settings() {
                   <div className="text-[var(--color-text-muted)] text-center p-6 border border-dashed border-[var(--color-border-main)] rounded-2xl">
                     <p className="mb-2 text-sm">Noch keine Inhalte erworben.</p>
                     <Link
-                      to="/premium-dashboard"
+                      to="/ruhe-shop"
                       className="text-xs font-bold text-[var(--color-accent-primary)] hover:underline inline-flex items-center gap-1"
                     >
                       <span>In der Mediathek stöbern →</span>

@@ -560,7 +560,7 @@ export default function AdminUnlock() {
         <SEO title="Admin-Sicherheitsprüfung" description="Biometrie- & 2FA-Schutz für Admins" />
         <div className="max-w-md mx-auto mb-3 w-full text-left">
           <Link
-            to="/premium-dashboard"
+            to="/ruhe-shop"
             className="p-2 bg-[var(--bg-card)] hover:bg-[var(--bg-alt)] border border-[var(--border)] rounded-2xl text-[var(--text-muted)] hover:text-[var(--text-main)] transition-colors inline-flex items-center gap-1.5 text-xs font-semibold"
           >
             <ArrowLeft size={16} />
@@ -583,7 +583,7 @@ export default function AdminUnlock() {
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border-b border-[var(--border)] pb-6">
         <div className="flex items-center gap-3">
           <Link
-            to="/premium-dashboard"
+            to="/ruhe-shop"
             className="p-2.5 bg-[var(--bg-card)] hover:bg-[var(--bg-alt)] border border-[var(--border)] rounded-2xl text-[var(--text-muted)] hover:text-[var(--text-main)] transition-colors inline-flex items-center gap-1.5 text-xs font-semibold"
             title="Zurück zum Store / Dashboard"
           >
