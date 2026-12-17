@@ -177,7 +177,7 @@ export default function AtemChat() {
   const starterFeelings = [
     { label: "Überfordert von Aufgaben", prompt: "Ich fühle mich gerade von meinen Aufgaben und Terminen völlig erdrückt und überfordert. Mein Kopf ist so voll." },
     { label: "Gedankenkreisen im Kopf", prompt: "Ich stecke in einem Gedankenkarussell fest und brauche etwas Hilfe, um meine kreisenden Gedanken zu beruhigen." },
-    { label: "Innere Unruhe & Angst", prompt: "Ich spüre eine unbestimmte innere Unruhe und leichte Angst in meinem Körper. Kannst du mir helfen, mich zu erden?" },
+    { label: "Innere Unruhe und Angst", prompt: "Ich spüre eine unbestimmte innere Unruhe und leichte Angst in meinem Körper. Kannst du mir helfen, mich zu erden?" },
     { label: "Einfach nur erschöpft", prompt: "Der Tag heute hat mich all meine Energie gekostet. Ich bin einfach nur leer und erschöpft." },
   ];
 
@@ -632,7 +632,7 @@ export default function AtemChat() {
             <span className="flex items-center gap-1.5">
               <Info className="w-3.5 h-3.5 text-[var(--color-accent-primary)]" /> Keine Daten werden dauerhaft gespeichert.
             </span>
-            <span>v1.2 • Sicherer &amp; freier raum</span>
+            <span>v1.2 • Sicherer und freier raum</span>
           </div>
         </section>
 
@@ -674,7 +674,7 @@ export default function AtemChat() {
                   <div className="flex justify-between items-start">
                     <div>
                       <h4 className="font-semibold text-gray-900 text-sm">TelefonSeelsorge (Deutschland)</h4>
-                      <p className="text-xs text-gray-500">24 Stunden am Tag, anonym, kostenfrei aus Fest- & Mobilnetz</p>
+                      <p className="text-xs text-gray-500">24 Stunden am Tag, anonym, kostenfrei aus Fest- und Mobilnetz</p>
                     </div>
                     <span className="font-mono text-xs font-semibold bg-[#fadcd6]/70 text-[#b52d20] px-2.5 py-1 rounded">
                       0800 111 0 111
@@ -740,7 +740,7 @@ export default function AtemChat() {
               Therapeutischer Hinweis
             </button>
             <span>•</span>
-            <span className="font-mono text-[var(--color-accent-primary)]">100% Sicher &amp; Privat</span>
+            <span className="font-mono text-[var(--color-accent-primary)]">100% Sicher und Privat</span>
           </div>
         </div>
       </footer>

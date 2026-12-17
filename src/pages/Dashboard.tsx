@@ -124,7 +124,7 @@ export default function Dashboard() {
   const handleShareApp = async () => {
     const shareData = {
       title: 'Flow der Stille',
-      text: 'Entdecke Flow der Stille: Meditation, Vagusnerv-Entspannung & Achtsamkeit ohne teures Abo.',
+      text: 'Entdecke Flow der Stille: Meditation, Vagusnerv-Entspannung und Achtsamkeit ohne teures Abo.',
       url: window.location.origin
     };
 
@@ -148,7 +148,7 @@ export default function Dashboard() {
     // WICHTIG: Die URL wird bewusst NICHT in den Text-String geschrieben,
     // da WhatsApp und Smartphone-Share-Sheets das Feld 'url' automatisch an 'text' anhängen.
     // Wenn die URL auch im text stünde, würde sie sonst doppelt erscheinen!
-    const wisdomText = `✨ Tägliche Weisheit von Flow der Stille:\n${todaysWisdom.text}\n\nFinde deine innere Ruhe | Meditation, Achtsamkeit & Vagusnerv-Entspannung:`;
+    const wisdomText = `✨ Tägliche Weisheit von Flow der Stille:\n${todaysWisdom.text}\n\nFinde deine innere Ruhe | Meditation, Achtsamkeit und Vagusnerv-Entspannung:`;
     const shareUrl = 'https://flow-der-stille.de';
 
     if (navigator.share) {
@@ -162,7 +162,7 @@ export default function Dashboard() {
     } else {
       try {
         await navigator.clipboard.writeText(`${wisdomText}\n${shareUrl}`);
-        setShareToast('Tagesimpuls in die Zwischenablage kopiert! Bereit zum Teilen auf WhatsApp (auch als Status), Instagram, TikTok & Co.');
+        setShareToast('Tagesimpuls in die Zwischenablage kopiert! Bereit zum Teilen auf WhatsApp (auch als Status), Instagram, TikTok und Co.');
         setTimeout(() => setShareToast(''), 4500);
       } catch {
         setShareToast('Teilen fehlgeschlagen');
@@ -223,7 +223,7 @@ export default function Dashboard() {
             {t('home.subtitle')}
           </p>
           
-          {/* Dein Start in den Tag: Tägliche Weisheit & Impuls */}
+          {/* Dein Start in den Tag: Tägliche Weisheit und Impuls */}
           <div className="w-full mt-6 p-6 sm:p-7 bg-[var(--color-bg-card)] rounded-3xl shadow-sm border border-[var(--color-border-main)] flex flex-col md:flex-row md:items-center justify-between gap-5 relative overflow-hidden text-left">
             <div className="flex-1">
               <div className="flex items-center justify-between gap-3 mb-2.5">
@@ -239,7 +239,7 @@ export default function Dashboard() {
                 <button 
                   onClick={handleShareWisdom}
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[var(--color-bg-alt)] hover:bg-[var(--color-accent-primary)] hover:text-white text-[var(--color-text-main)] border border-[var(--color-border-main)] text-xs font-semibold transition-all cursor-pointer active:scale-95 shadow-2xs"
-                  title="Tagesimpuls auf WhatsApp, Instagram, TikTok & Social Media teilen"
+                  title="Tagesimpuls auf WhatsApp, Instagram, TikTok und Social Media teilen"
                 >
                   <Share2 size={13} />
                   <span>Impuls teilen</span>
@@ -458,7 +458,7 @@ export default function Dashboard() {
           <NewsletterBanner variant="in-content" />
         </div>
 
-        {/* Einheitliche Community & Social Media Bar */}
+        {/* Einheitliche Community und Social Media Bar */}
         <section className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left mt-8">
           <div>
             <h4 className="text-base sm:text-lg font-semibold text-[var(--text-main)]">

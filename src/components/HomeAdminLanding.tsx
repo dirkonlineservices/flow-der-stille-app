@@ -93,7 +93,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
   const handleShareApp = async () => {
     const shareData = {
       title: 'Flow der Stille',
-      text: 'Entdecke Flow der Stille: Meditation, Vagusnerv-Entspannung & Achtsamkeit ohne teures Abo.',
+      text: 'Entdecke Flow der Stille: Meditation, Vagusnerv-Entspannung und Achtsamkeit ohne teures Abo.',
       url: window.location.origin
     };
 
@@ -133,11 +133,11 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
       )}
 
-      {/* ─── 1. HERO & PERSÖNLICHE BEGRÜSSUNG (Flach, symmetrisch, in die Breite gezogen) ─── */}
+      {/* ─── 1. HERO und PERSÖNLICHE BEGRÜSSUNG (Flach, symmetrisch, in die Breite gezogen) ─── */}
       <section className="bg-[var(--bg-card)] rounded-3xl border border-[var(--border)] p-5 sm:p-7 md:p-8 shadow-xs relative overflow-hidden text-center">
         <div className="absolute -top-24 -right-24 w-64 h-64 bg-[var(--accent)]/10 rounded-full blur-3xl pointer-events-none"></div>
 
-        {/* Logo & Sub-Badge */}
+        {/* Logo und Sub-Badge */}
         <div className="flex flex-col items-center justify-center mb-3">
           <img 
             src="/logo-192.png" 
@@ -181,7 +181,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
           </span>
         </div>
 
-        {/* 🌟 LOGIN- & REGISTRIERUNGS-BEREICH (Flach, symmetrisch, raumsparend) */}
+        {/* 🌟 LOGIN- und REGISTRIERUNGS-BEREICH (Flach, symmetrisch, raumsparend) */}
         <div className="mt-5 p-4 sm:p-5 rounded-2xl bg-[var(--bg-main)] border border-[var(--accent)]/40 shadow-2xs max-w-4xl mx-auto">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
             <div className="flex-1 min-w-0">
@@ -242,7 +242,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          {/* Bedürfnis 1: Schlaf & Gedankenkreisen */}
+          {/* Bedürfnis 1: Schlaf und Gedankenkreisen */}
           <Link
             to="/ruhe-shop?filter=Selbsthypnose"
             className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
@@ -263,7 +263,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             </div>
           </Link>
 
-          {/* Bedürfnis 2: Akuter Stress & Nervensystem */}
+          {/* Bedürfnis 2: Akuter Stress und Nervensystem */}
           <Link
             to="/ruhe-shop?filter=Kostenfreie%20Anwendungen"
             className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
@@ -284,7 +284,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             </div>
           </Link>
 
-          {/* Bedürfnis 3: Herzöffnung & Loslassen */}
+          {/* Bedürfnis 3: Herzöffnung und Loslassen */}
           <Link
             to="/ruhe-shop?filter=Meditation"
             className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] hover:border-[var(--accent)] transition-all shadow-2xs hover:shadow-sm group flex items-start gap-4"
@@ -328,7 +328,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
       </section>
 
-      {/* ─── 3. PRODUKT-KATEGORIEN & FORMATE (DIE MEDIATHEK) ─────────────── */}
+      {/* ─── 3. PRODUKT-KATEGORIEN und FORMATE (DIE MEDIATHEK) ─────────────── */}
       <section className="bg-[var(--bg-card)] rounded-2xl border border-[var(--border)] p-5 sm:p-7 shadow-2xs">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[var(--border)] mb-5">
           <div>
@@ -620,7 +620,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
       </section>
 
-      {/* ─── 4. UNSER VERSPRECHEN: DER UNTERSCHIED ZU WERBE-PLATTFORMEN & ABO-APPS ─── */}
+      {/* ─── 4. UNSER VERSPRECHEN: DER UNTERSCHIED ZU WERBE-PLATTFORMEN und ABO-APPS ─── */}
       <section className="bg-[var(--bg-card)] rounded-2xl border border-[var(--border)] p-5 sm:p-7 shadow-2xs space-y-4">
         <div className="text-center max-w-xl mx-auto mb-2">
           <span className="text-xs sm:text-sm font-bold uppercase tracking-wider text-[var(--accent)]">
@@ -650,7 +650,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             </div>
           </div>
 
-          {/* Vorteil 2: Echter Flugmodus & Display aus */}
+          {/* Vorteil 2: Echter Flugmodus und Display aus */}
           <div className="p-4 sm:p-5 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-start gap-3.5">
             <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 mt-0.5">
               <WifiOff size={22} />
@@ -680,7 +680,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
             </div>
           </div>
 
-          {/* Vorteil 4: Echte Menschen & KI als Werkzeug */}
+          {/* Vorteil 4: Echte Menschen und KI als Werkzeug */}
           <div className="p-4 sm:p-5 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] flex items-start gap-3.5">
             <div className="w-10 h-10 rounded-xl bg-[var(--calm-tile)] text-[var(--calm-ink)] flex items-center justify-center shrink-0 mt-0.5">
               <Heart size={22} />
@@ -697,7 +697,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
       </section>
 
-      {/* ─── 5. TAGESIMPULS ÜBER DIE VOLLE BREITE (Schlank & Angenehm groß) ── */}
+      {/* ─── 5. TAGESIMPULS ÜBER DIE VOLLE BREITE (Schlank und Angenehm groß) ── */}
       <section className="bg-[var(--bg-card)] rounded-2xl border border-[var(--border)] p-5 sm:p-6 shadow-2xs">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex-1">
@@ -789,7 +789,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
       )}
 
-      {/* ─── 6. KOSTENLOSE HÖRPROBEN (Kompakt & Angenehm lesbar) ───────────── */}
+      {/* ─── 6. KOSTENLOSE HÖRPROBEN (Kompakt und Angenehm lesbar) ───────────── */}
       {hoerprobenList.length > 0 && (
         <section className="bg-[var(--bg-card)] p-5 sm:p-6 rounded-2xl border border-[var(--border)] shadow-2xs space-y-3">
           <div className="flex items-center justify-between pb-2 border-b border-[var(--border)]">
@@ -817,7 +817,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </section>
       )}
 
-      {/* ─── 7. NEWSLETTER (KOMPAKT & SCHLANK) ────────────────────────────── */}
+      {/* ─── 7. NEWSLETTER (KOMPAKT und SCHLANK) ────────────────────────────── */}
       <section className="pt-1">
         <NewsletterBanner variant="in-content" />
       </section>
@@ -848,7 +848,7 @@ export const HomeAdminLanding: React.FC<HomeAdminLandingProps> = ({
         </div>
       </section>
 
-      {/* ─── 8. SYMMETRISCHE COMMUNITY & SOCIAL MEDIA BAR ─────────────────── */}
+      {/* ─── 8. SYMMETRISCHE COMMUNITY und SOCIAL MEDIA BAR ─────────────────── */}
       <section className="bg-[var(--bg-card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 shadow-2xs flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
         <div className="flex-1 min-w-0">
           <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border border-[var(--calm-line)] text-[var(--calm-ink)] text-xs font-medium mb-1.5">

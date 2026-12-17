@@ -132,7 +132,7 @@ export const AdventTopBanner: React.FC = () => {
       className="relative z-20 w-full bg-[#F5F5F0] bg-gradient-to-r from-[#8A9A8A]/20 via-[#F5F5F0] to-[#C8A96E]/20 border-b border-[#E3E1D9] text-[#3D3B35] transition-all duration-300"
     >
       <div className="w-full max-w-7xl mx-auto px-4 sm:px-8 md:pr-56 py-2.5 sm:py-3 relative flex flex-col md:flex-row md:flex-wrap xl:flex-nowrap items-center justify-center gap-2 sm:gap-3 md:gap-4 text-center">
-        {/* Größeres, harmonisches Salbeigrün-Badge mit deutlichem Kostenfrei-Hinweis - immer zentriert & frei stehend */}
+        {/* Größeres, harmonisches Salbeigrün-Badge mit deutlichem Kostenfrei-Hinweis - immer zentriert und frei stehend */}
         <div className="w-full md:w-auto flex justify-center py-0.5 shrink-0">
           <Link
             to="/adventskalender"
@@ -176,7 +176,7 @@ export const AdventTopBanner: React.FC = () => {
           </div>
         )}
 
-        {/* Zentriertes E-Mail-Formular & Absendebutton für Gäste */}
+        {/* Zentriertes E-Mail-Formular und Absendebutton für Gäste */}
         {!user && !isSubscribed && (
           <form onSubmit={handleGuestSubmit} className="flex flex-wrap items-center justify-center gap-1.5 shrink-0 w-full md:w-auto">
             <input

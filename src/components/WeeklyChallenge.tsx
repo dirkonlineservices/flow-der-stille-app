@@ -27,7 +27,7 @@ export default function WeeklyChallenge() {
   }, [user?.id, currentTaskIndex]);
   
   // ============================================================================
-  // 7-TAGE-SPERRE & REIFEZEIT LOGIK
+  // 7-TAGE-SPERRE und REIFEZEIT LOGIK
   // ============================================================================
   const MIN_REPETITIONS = 3;
   const DAYS_PER_WEEK = 7;
@@ -106,7 +106,7 @@ export default function WeeklyChallenge() {
   };
 
   // ============================================================================
-  // NÄCHSTE WOCHE FREISCHALTEN (nach 7 Tagen & 3+ Wiederholungen)
+  // NÄCHSTE WOCHE FREISCHALTEN (nach 7 Tagen und 3+ Wiederholungen)
   // ============================================================================
   const handleAdvance = async () => {
     if (!user || currentTaskIndex >= progressiveTasks.length - 1) return;
@@ -157,7 +157,7 @@ export default function WeeklyChallenge() {
       </div>
       
       <div className="relative z-10 flex flex-col h-full">
-        {/* Header mit Woche & Level */}
+        {/* Header mit Woche und Level */}
         <div className="flex items-center justify-between mb-4">
           <div className="flex items-center gap-2">
             <Trophy size={18} className="text-[#3F4F3F] dark:text-[#8A9A8A]" />
@@ -196,11 +196,11 @@ export default function WeeklyChallenge() {
           </ul>
         </div>
 
-        {/* Progress & 7-Tage-Sperre Information */}
+        {/* Progress und 7-Tage-Sperre Information */}
         <div className="mt-auto space-y-4">
           {user ? (
             <div className="space-y-3">
-              {/* Status-Leiste: Wiederholungen & Wochentag */}
+              {/* Status-Leiste: Wiederholungen und Wochentag */}
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-semibold text-[var(--color-text-main)] px-1">
                 <div className="flex items-center gap-1.5">
                   <span>Wiederholungen:</span>
@@ -217,7 +217,7 @@ export default function WeeklyChallenge() {
                 )}
               </div>
 
-              {/* 7-Tage Reifezeit Info-Box: Höchster Kontrast mit weißem Hintergrund & smaragdgrünem Akzent */}
+              {/* 7-Tage Reifezeit Info-Box: Höchster Kontrast mit weißem Hintergrund und smaragdgrünem Akzent */}
               {hasMinReps && !canAdvance && (
                 <motion.div 
                   initial={{ opacity: 0, y: 4 }}
@@ -238,7 +238,7 @@ export default function WeeklyChallenge() {
                 </motion.div>
               )}
 
-              {/* Bereit für den Aufstieg: Höchster Kontrast mit weißem Hintergrund & smaragdgrünem Akzent */}
+              {/* Bereit für den Aufstieg: Höchster Kontrast mit weißem Hintergrund und smaragdgrünem Akzent */}
               {canAdvance && (
                 <motion.div 
                   initial={{ opacity: 0, scale: 0.98 }}

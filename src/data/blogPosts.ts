@@ -107,10 +107,10 @@ Möchtest du selbst hören, wie sich das anfühlt? Unsere [Meditation zur Herzö
   },
   {
     slug: 'trauerbegleitung-trauerbewaeltigung-hoerbuch-seele-wind',
-    title: 'Trauerbegleitung & Trauerbewältigung: Wie ein achtsames Hörbuch mit geführter Meditation hilft, Verlust zu verarbeiten',
+    title: 'Trauerbegleitung und Trauerbewältigung: Wie ein achtsames Hörbuch mit geführter Meditation hilft, Verlust zu verarbeiten',
     date: '2026-09-29',
     excerpt: 'Wie geht man mit tiefem Verlust, Schmerz und Trauer um? Erfahre, warum achtsame Trauerbegleitung ohne Ratgeber-Floskeln heilt, wie eine geführte Meditation das überlastete Nervensystem entlastet und wie das neue Hörbuch „Wo die Seele den Wind berührt“ einen sicheren Hafen zum Loslassen schenkt.',
-    category: 'Trauerbegleitung & Achtsamkeit',
+    category: 'Trauerbegleitung und Achtsamkeit',
     readTime: '8 Min.',
     heroImage: '/images/products/cover_seele_wind.jpg',
     heroImageAlt: 'Cover des Hörbuchs „Wo die Seele den Wind berührt“ mit geführter Meditation zur Trauerbewältigung',
@@ -118,8 +118,8 @@ Möchtest du selbst hören, wie sich das anfühlt? Unsere [Meditation zur Herzö
     relatedProduct: {
       type: 'audiobook',
       title: 'Wo die Seele den Wind berührt',
-      subtitle: 'Teil 2 der Schmetterlings-Reihe • Jacqueline & Lisa',
-      badge: 'Hörbuch & geführte Meditation',
+      subtitle: 'Teil 2 der Schmetterlings-Reihe • Jacqueline und Lisa',
+      badge: 'Hörbuch und geführte Meditation',
       priceFormatted: '4,99\u00a0€',
       coverUrl: '/images/products/cover_seele_wind.jpg',
       description: 'Ein geschützter Raum bei Verlust, Schmerz und Neuanfang. Text von Jacqueline, gesprochen mit tiefer Herzenswärme von Lisa – inklusive beruhigender Trauermeditation und über 8 Minuten kostenloser Hörprobe.',
@@ -128,7 +128,7 @@ Möchtest du selbst hören, wie sich das anfühlt? Unsere [Meditation zur Herzö
       expressCtaLabel: 'Express-Kauf mit Magic Link (4,99\u00a0€)',
       expressCtaLink: '/ruhe-shop#product-wo_die_seele_den_wind_beruehrt'
     },
-    content: `# Trauerbegleitung & Trauerbewältigung: Wie ein achtsames Hörbuch mit geführter Meditation hilft, Verlust zu verarbeiten
+    content: `# Trauerbegleitung und Trauerbewältigung: Wie ein achtsames Hörbuch mit geführter Meditation hilft, Verlust zu verarbeiten
 
 Der Verlust eines geliebten Menschen, eines treuen Tieres oder eines vertrauten Lebensabschnitts reißt eine Lücke, für die es in unserer schnelllebigen Leistungsgesellschaft oft keinen Platz gibt. Während das Umfeld nach wenigen Wochen erwartet, dass man wieder „funktioniert“ und zum Alltag zurückkehrt, beginnt im Inneren erst der eigentliche, stille Sturm.
 
@@ -152,7 +152,7 @@ Achtsame **Trauerbegleitung** versucht nicht, diese Wellen zu glätten oder wegz
 
 ---
 
-## 2. Warum auditive Begleitung (Hörbuch & Meditation) bei Trauer so tief wirkt
+## 2. Warum auditive Begleitung (Hörbuch und Meditation) bei Trauer so tief wirkt
 
 Trauernde leiden häufig unter einer massiven kognitiven Erschöpfung – dem sogenannten „Grief Brain“ (Trauergehirn):
 1. **Lesen fällt oft zu schwer:** Die Konzentration reicht selten aus, um dicke Ratgeberbücher zu studieren. Die Augen wandern über die Zeilen, ohne dass der Inhalt im Gedächtnis bleibt.
@@ -187,7 +187,7 @@ Wir haben dieses Hörbuch nicht geschaffen, um schnelle Lösungen zu versprechen
 
 ---
 
-## 5. Häufige Fragen zu Trauerbegleitung & Hörbüchern (FAQ)
+## 5. Häufige Fragen zu Trauerbegleitung und Hörbüchern (FAQ)
 
 ### Kann ein Hörbuch professionelle Trauerbegleitung oder Therapie ersetzen?
 Nein. Ein achtsames Hörbuch mit geführter Meditation ist eine wertvolle, niedrigschwellige Selbsthilfe- und Entlastungsquelle für den Alltag. Bei anhaltender schwerer Depression oder traumatischen Verlusten sollte immer eine professionelle psychotherapeutische oder ärztliche Begleitung in Anspruch genommen werden.
@@ -217,10 +217,10 @@ Wenn du nach einer sanften, verlässlichen Begleitung suchst, die dich an die Ha
   },
   {
     slug: 'selbsthypnose-wirkung-anwendung-qualitaetsanspruch',
-    title: 'Selbsthypnose: Wirkung, richtige Anwendung & warum Text- und Stimmqualität den Unterschied machen',
+    title: 'Selbsthypnose: Wirkung, richtige Anwendung und warum Text- und Stimmqualität den Unterschied machen',
     date: '2026-09-24',
     excerpt: 'Warum braucht man Selbsthypnose, wie wendet man sie richtig an und woran erkennt man erstklassige Werke? Erfahre, wie handgeschriebene Texte von Jacqueline und die einfühlsame Stimme von Lisa dein Nervensystem nachhaltig neu ausrichten.',
-    category: 'Selbsthypnose & Wissenschaft',
+    category: 'Selbsthypnose und Wissenschaft',
     readTime: '9 Min.',
     heroImage: '/images/products/cover_loslassen.jpg',
     heroImageAlt: 'Cover der geführten Selbsthypnose zum Loslassen',
@@ -228,17 +228,17 @@ Wenn du nach einer sanften, verlässlichen Begleitung suchst, die dich an die Ha
     relatedProduct: {
       type: 'session',
       title: 'Selbsthypnose: Altes loslassen',
-      subtitle: 'Tiefenentspannung & Neuausrichtung für deinen Geist',
+      subtitle: 'Tiefenentspannung und Neuausrichtung für deinen Geist',
       badge: 'Geführte Selbsthypnose',
       priceFormatted: '1,99\u00a0€',
       coverUrl: '/images/products/cover_loslassen.jpg',
-      description: 'Handgeschriebener Text von Jacqueline, mit echter menschlicher Herzenswärme gesprochen von Lisa. Ohne Abo, dauerhafter Zugang im Web-Player & in der Android App.',
+      description: 'Handgeschriebener Text von Jacqueline, mit echter menschlicher Herzenswärme gesprochen von Lisa. Ohne Abo, dauerhafter Zugang im Web-Player und in der Android App.',
       primaryCtaLabel: 'Selbsthypnose im Ruhe-Shop anhören',
       primaryCtaLink: '/ruhe-shop#product-selbsthypnose_loslassen',
       expressCtaLabel: 'Express-Kauf mit Magic Link (1,99\u00a0€)',
       expressCtaLink: '/ruhe-shop#product-selbsthypnose_loslassen'
     },
-    content: `# Selbsthypnose: Wirkung, richtige Anwendung & warum Text- und Stimmqualität den Unterschied machen
+    content: `# Selbsthypnose: Wirkung, richtige Anwendung und warum Text- und Stimmqualität den Unterschied machen
 
 In unserer hektischen, von Reizüberflutung geprägten Welt stoßen rein verstandesmäßige Lösungsansätze oft an ihre Grenzen. Vielleicht kennst du das: Du weißt genau, dass du ruhig bleiben solltest, doch dein Herz rast. Du möchtest einschlafen, doch deine Gedanken kreisen unaufhörlich. Oder du nimmst dir vor, gesünder zu leben, doch automatisierte Verhaltensmuster übernehmen die Kontrolle.
 
@@ -297,7 +297,7 @@ Das Gehirn lernt durch Wiederholung. Höre deine gewählte Selbsthypnose über e
 
 ---
 
-## 4. Worauf sollte man unbedingt achten? (Sicherheit & Hinweise)
+## 4. Worauf sollte man unbedingt achten? (Sicherheit und Hinweise)
 
 Selbsthypnose ist eine sichere und sanfte Methode der mentalen Selbstfürsorge. Dennoch gibt es unverzichtbare Verhaltensregeln:
 
@@ -326,7 +326,7 @@ Die Musik darf niemals den Text übertönen oder kitschig wirken. Sie muss im Hi
 ### 4. Keine reißerischen Heilversprechen
 Seriöse Selbsthypnosen versprechen keine "Wunder über Nacht". Sie arbeiten respektvoll mit deinen eigenen Ressourcen und ermächtigen dich dazu, aus deiner eigenen Kraft heraus zu heilen und zu wachsen.
 
-### 5. Transparenz & keine Abo-Fallen
+### 5. Transparenz und keine Abo-Fallen
 Erstklassige Werke müssen nicht unbezahlbar sein. Wir glauben fest daran, dass mentale Gesundheit kein Luxusgut sein darf.
 
 ---
@@ -345,19 +345,19 @@ Probiere es heute Abend selbst aus, lass den Tag los und schenke deinem Geist di
   },
   {
     slug: 'warum-flow-der-stille-kostenlose-meditation-ohne-abo',
-    title: 'Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose & unsere Vision ohne Abo-Fallen',
+    title: 'Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose und unsere Vision ohne Abo-Fallen',
     date: '2026-09-20',
     excerpt: 'Warum wir Flow der Stille gegründet haben: Kostenlose Meditationen und Selbsthypnosen für alle, bewusster Verzicht auf teure Monats-Abos und wie wir mit Herzblut und KI-Unterstützung faire Entspannung schaffen.',
     category: 'Herzensprojekt',
     readTime: '7 Min.',
     heroImage: '/images/products/cover_innere_ruhe.jpg',
-    heroImageAlt: 'Flow der Stille – Meditation & Selbsthypnose ohne Abo',
+    heroImageAlt: 'Flow der Stille – Meditation und Selbsthypnose ohne Abo',
     heroImageAiGenerated: true,
     relatedProduct: {
       type: 'shop',
       title: 'Der Ruhe-Shop von Flow der Stille',
       subtitle: 'Einmalkauf ab 1,99\u00a0€ • Garantiert kein Abo',
-      badge: 'Faire Meditation & Selbsthypnose',
+      badge: 'Faire Meditation und Selbsthypnose',
       priceFormatted: 'ab 1,99\u00a0€',
       coverUrl: '/images/products/cover_innere_ruhe.jpg',
       description: 'Entdecke unsere wachsende Sammlung an handgeschriebenen Selbsthypnosen, Meditationen und ganzheitlichen Hörbüchern. Sofortige Freischaltung ohne Hürden.',
@@ -366,7 +366,7 @@ Probiere es heute Abend selbst aus, lass den Tag los und schenke deinem Geist di
       expressCtaLabel: 'Kostenlose Übungen testen',
       expressCtaLink: '/uebungen'
     },
-    content: `# Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose & unsere Vision ohne Abo-Fallen
+    content: `# Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose und unsere Vision ohne Abo-Fallen
 
 In einer Welt, die immer schneller, lauter und fordernder wird, ist innere Ruhe zu einem seltenen Gut geworden. Fast jeder Mensch kennt Momente von Erschöpfung, innerer Getriebenheit, Schlafproblemen oder emotionalen Krisen. Doch wer heute nach geführten Meditationen oder mentaler Unterstützung sucht, stößt fast immer auf dieselben Hürden: **teure Monats-Abos, aggressive Werbeunterbrechungen mitten in der Entspannung und unpersönliche Großplattformen**.
 
@@ -386,16 +386,16 @@ Hinter Flow der Stille steht kein anonymer Konzern oder Investor, sondern drei M
 
 ---
 
-## Unser oberstes Ziel: Kostenlose Meditation & Selbsthypnose als sofortige Hilfe
+## Unser oberstes Ziel: Kostenlose Meditation und Selbsthypnose als sofortige Hilfe
 
 Wenn jemand unter akutem Stress steht, nachts nicht einschlafen kann, mit Panikgefühlen kämpft oder Trauer durchlebt, darf Hilfe nicht an einer Paywall oder Kreditkartenabfrage scheitern.
 
 Deshalb ist unser Versprechen unumstößlich: **Kernelemente unserer Plattform sind und bleiben 100 % kostenlos zugänglich.**
 
 * **[Kostenlose Meditationen](/meditation):** Unsere geführte *Meditation zur Herzöffnung* (über 16 Minuten) steht jedem Menschen sofort und ohne Hürden offen.
-* **[Kostenlose Selbsthypnose & Einschlafhilfe](/selbsthypnose):** Bewusste Trance-Impulse, um das vegetative Nervensystem herunterzufahren und erholsamen Tiefschlaf zu finden.
-* **[Kostenlose Klang- & Hörproben](/hoerproben):** Zu jedem Audioangebot kannst du vorab ausführlich und ungestört reinhören.
-* **[Atemübungen & Vagusnerv-Praxis](/uebungen):** Wissenschaftlich erprobte Techniken wie die *4-7-8 Atmung*, *Box-Atmung* und *Progressive Muskelentspannung (PMR)* stehen dir jederzeit zur Verfügung.
+* **[Kostenlose Selbsthypnose und Einschlafhilfe](/selbsthypnose):** Bewusste Trance-Impulse, um das vegetative Nervensystem herunterzufahren und erholsamen Tiefschlaf zu finden.
+* **[Kostenlose Klang- und Hörproben](/hoerproben):** Zu jedem Audioangebot kannst du vorab ausführlich und ungestört reinhören.
+* **[Atemübungen und Vagusnerv-Praxis](/uebungen):** Wissenschaftlich erprobte Techniken wie die *4-7-8 Atmung*, *Box-Atmung* und *Progressive Muskelentspannung (PMR)* stehen dir jederzeit zur Verfügung.
 
 Wir möchten Menschen genau in den Lebensphasen abholen, in denen sie Beistand und Erdung am dringendsten brauchen.
 
@@ -421,9 +421,9 @@ Uns ist absolute Ehrlichkeit gegenüber unserer Community wichtig: Wie schaffen 
 
 Die Antwort lautet: **Smarter, transparenter Technologie-Einsatz.**
 
-* **Texte & Skripte:** Sind zu 100 % Originalwerke, von Jacqueline persönlich von Hand geschrieben und fundiert recherchiert.
+* **Texte und Skripte:** Sind zu 100 % Originalwerke, von Jacqueline persönlich von Hand geschrieben und fundiert recherchiert.
 * **Sprecherstimme:** Wird von Lisa mit echter menschlicher Herzenswärme eingesprochen – keine gefühllose Roboterstimme.
-* **Klangwelten & App-Entwicklung:** Wir nutzen moderne KI-gestützte Tools gezielt, um beruhigende Hintergrundfrequenzen, meditative Klangteppiche und Softwarearchitekturen effizient zu realisieren.
+* **Klangwelten und App-Entwicklung:** Wir nutzen moderne KI-gestützte Tools gezielt, um beruhigende Hintergrundfrequenzen, meditative Klangteppiche und Softwarearchitekturen effizient zu realisieren.
 
 Dadurch sparen wir astronomische Fremdkosten ein. Und anstatt diesen Vorteil als Gewinn einzustreichen, geben wir ihn eins zu eins an dich weiter: in Form von extrem günstigen Preisen und kostenlosen Angeboten für alle.
 
@@ -464,7 +464,7 @@ Danke, dass du Teil unserer Reise bist. Mögest du in deinem Alltag immer wieder
       badge: 'Achtsame Herzmeditation',
       priceFormatted: '1,99\u00a0€',
       coverUrl: '/images/products/cover_herzkompass.jpg',
-      description: 'Bringe Herzschlag, Nervensystem und Geist in wohltuende Harmonie. Dauerhafter Zugang zum Streaming im Web-Player & in der Android App.',
+      description: 'Bringe Herzschlag, Nervensystem und Geist in wohltuende Harmonie. Dauerhafter Zugang zum Streaming im Web-Player und in der Android App.',
       primaryCtaLabel: 'Herzkompass im Ruhe-Shop',
       primaryCtaLink: '/ruhe-shop#product-herzkompass',
       expressCtaLabel: 'Express-Kauf mit Magic Link (1,99\u00a0€)',
@@ -498,12 +498,12 @@ Spüre nach wenigen Minuten, wie sich innere Weite und Ruhe ausbreiten. Begleite
     category: 'Achtsamkeit',
     readTime: '6 Min.',
     heroImage: '/images/products/cover_schlaf.jpg',
-    heroImageAlt: 'Selbsthypnose für erholsamen Schlaf & innere Ruhe',
+    heroImageAlt: 'Selbsthypnose für erholsamen Schlaf und innere Ruhe',
     heroImageAiGenerated: true,
     relatedProduct: {
       type: 'session',
-      title: 'Selbsthypnose: Tiefer Schlaf & Gedankenstille',
-      subtitle: 'Gedankenkarussell stoppen & friedvoll einschlafen',
+      title: 'Selbsthypnose: Tiefer Schlaf und Gedankenstille',
+      subtitle: 'Gedankenkarussell stoppen und friedvoll einschlafen',
       badge: 'Geführte Selbsthypnose',
       priceFormatted: '1,99\u00a0€',
       coverUrl: '/images/products/cover_schlaf.jpg',
@@ -532,16 +532,16 @@ Stille ist kein Zustand, den man künstlich erzwingen muss – sie ist bereits d
     title: 'Den Parasympathikus im Alltag aktivieren',
     date: '2026-07-01',
     excerpt: 'Erfahren Sie, wie Sie durch gezielte Atemtechniken Ihr Nervensystem beruhigen und tiefen Stress abbauen können.',
-    category: 'Wissenschaft & Praxis',
+    category: 'Wissenschaft und Praxis',
     readTime: '4 Min.',
     heroImage: '/images/products/cover_atemarbeit.jpg',
-    heroImageAlt: 'Atemarbeit & Vagusnerv-Entspannung',
+    heroImageAlt: 'Atemarbeit und Vagusnerv-Entspannung',
     heroImageAiGenerated: true,
     relatedProduct: {
       type: 'session',
-      title: 'Selbsthypnose: Atem & Vagusnerv-Entlastung',
+      title: 'Selbsthypnose: Atem und Vagusnerv-Entlastung',
       subtitle: 'Den inneren Ruhenerv sofort aktivieren',
-      badge: 'Atem & Selbsthypnose',
+      badge: 'Atem und Selbsthypnose',
       priceFormatted: '1,99\u00a0€',
       coverUrl: '/images/products/cover_atemarbeit.jpg',
       description: 'Schalte in wenigen Minuten von Dauerstress auf körperliche Regeneration und tiefe Gelassenheit um.',
@@ -565,7 +565,7 @@ Wenn du doppelt so lange ausatmest wie du einatmest, sinkt die Herzfrequenz und 
 - Atme 4 Sekunden lang sanft durch die Nase ein.
 - Atme 8 Sekunden lang langsam und kontrolliert durch leicht geöffnete Lippen aus.
 
-Wiederhole diesen Zyklus 5-mal. Mehr praktische Anleitungen findest du in unserem Bereich für [Atemübungen & Praxis](/uebungen).`
+Wiederhole diesen Zyklus 5-mal. Mehr praktische Anleitungen findest du in unserem Bereich für [Atemübungen und Praxis](/uebungen).`
   }
 ];
 

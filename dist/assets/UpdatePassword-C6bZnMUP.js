@@ -1,1 +1,0 @@
-import{j as r}from"./vendor-motion-BTynwCjT.js";import t from"./ResetPassword-Dz8Unxc2.js";import"./vendor-react-CeB2SJxR.js";import"./index-C624y5p_.js";import"./vendor-supabase-Bfd5Thr0.js";import"./vendor-icons-DXRFlsNE.js";import"./SEO--vTjvsem.js";function d(){return r.jsx(t,{})}export{d as default};

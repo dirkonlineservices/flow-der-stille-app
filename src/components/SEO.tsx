@@ -48,7 +48,7 @@ export default function SEO({ title: rawTitle, description: rawDescription, imag
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={image.startsWith('http') ? image : `https://flow-der-stille.de${image}`} />
 
-      {/* Structured Data JSON-LD for GEO & Search Engine Parsing */}
+      {/* Structured Data JSON-LD for GEO und Search Engine Parsing */}
       {schemaJson && (
         <script type="application/ld+json">
           {JSON.stringify(schemaJson)}

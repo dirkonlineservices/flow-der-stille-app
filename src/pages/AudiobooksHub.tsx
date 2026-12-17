@@ -142,7 +142,7 @@ export default function AudiobooksHub() {
             setSnippetCurrentTime(cur);
             const elapsed = cur - SNIPPET_START_TIME;
 
-            // Für Gäste: Nach 45 Sekunden stoppen & Registrierungs-Modal zur Haftungsabsicherung anzeigen
+            // Für Gäste: Nach 45 Sekunden stoppen und Registrierungs-Modal zur Haftungsabsicherung anzeigen
             if (!user && elapsed >= GUEST_PREVIEW_LIMIT) {
               snippetAudioRef.current.pause();
               setIsPlayingSnippet(false);
@@ -353,7 +353,7 @@ export default function AudiobooksHub() {
               <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
             </div>
 
-            {/* Content & Action */}
+            {/* Content und Action */}
             <div className="space-y-4 flex-1 text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs font-mono text-[var(--text-muted)]">
                 <Clock size={13} className="text-[var(--accent)]" />
@@ -368,7 +368,7 @@ export default function AudiobooksHub() {
                 Eine Geschichte über den Wandel des Lebens, die Raum für Trost, Zuversicht und tiefen Frieden schenkt. Sie begleitet dich dabei, dem Thema Abschied mit mehr innerer Ruhe und Vertrauen zu begegnen.
               </p>
 
-              {/* Kapitel-Übersicht: Harmonisch & synchron mit sauberer Unterzeile */}
+              {/* Kapitel-Übersicht: Harmonisch und synchron mit sauberer Unterzeile */}
               <div className="bg-[var(--bg-alt)] rounded-2xl p-4 sm:p-5 border border-[var(--border)] text-left space-y-3">
                 <div className="flex items-center justify-between font-semibold text-xs text-[var(--text-main)] pb-2 border-b border-[var(--border)]">
                   <span>Kapitel und Abschnitte</span>
@@ -439,7 +439,7 @@ export default function AudiobooksHub() {
                 </div>
               </div>
 
-              {/* Preisanker & Kauf-Verlinkung */}
+              {/* Preisanker und Kauf-Verlinkung */}
               <div className="pt-3 flex flex-col sm:flex-row items-center gap-3">
                 <div className="text-center sm:text-left">
                   <div className="text-2xl font-bold text-[var(--text-main)]">4,99 €</div>
@@ -490,7 +490,7 @@ export default function AudiobooksHub() {
               <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
             </div>
 
-            {/* Content & Action */}
+            {/* Content und Action */}
             <div className="space-y-4 flex-1 text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs font-mono text-[var(--text-muted)]">
                 <Clock size={13} className="text-[var(--accent)]" />
@@ -531,7 +531,7 @@ export default function AudiobooksHub() {
                 />
               </div>
 
-              {/* Preisanker & Kauf-Verlinkung */}
+              {/* Preisanker und Kauf-Verlinkung */}
               <div className="pt-3 flex flex-col sm:flex-row items-center gap-3">
                 <div className="text-center sm:text-left">
                   <div className="text-2xl font-bold text-[var(--text-main)]">4,99 €</div>
@@ -586,7 +586,7 @@ export default function AudiobooksHub() {
               <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors" />
             </div>
 
-            {/* Content & Action */}
+            {/* Content und Action */}
             <div className="space-y-4 flex-1 text-center md:text-left">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[var(--bg-alt)] border border-[var(--border)] text-xs font-mono text-[var(--text-muted)]">
                 <Clock size={13} className="text-[var(--accent)]" />
@@ -601,7 +601,7 @@ export default function AudiobooksHub() {
                 Schamanische Seelenreisen durch die Julzeit und die heiligen Rauhnächte: 13 tiefgehende Meditationen, beginnend mit dem kraftvollen Auftakt zur Wintersonnenwende (21. Dezember) und gefolgt von den 12 geweihten Nächten an den Wurzeln des Weltenbaums Yggdrasil. Mit heimischen Pflanzenhelfern, Räucherwerk und den Fylgja-Krafttieren.
               </p>
 
-              {/* Kapitel-Übersicht: Synchron zu Werk 1 & 2 */}
+              {/* Kapitel-Übersicht: Synchron zu Werk 1 und 2 */}
               <div className="bg-[var(--bg-alt)] rounded-2xl p-4 sm:p-5 border border-[var(--border)] text-left space-y-3">
                 <div className="flex items-center justify-between font-semibold text-xs text-[var(--text-main)] pb-2 border-b border-[var(--border)]">
                   <span>Kapitel und Abschnitte</span>
@@ -672,7 +672,7 @@ export default function AudiobooksHub() {
                 </div>
               </div>
 
-              {/* Preisanker & Kauf-Verlinkung */}
+              {/* Preisanker und Kauf-Verlinkung */}
               <div className="pt-3 flex flex-col sm:flex-row items-center gap-3">
                 <div className="text-center sm:text-left">
                   <div className="text-2xl font-bold text-[var(--text-main)]">9,99&nbsp;€</div>
@@ -780,7 +780,7 @@ export default function AudiobooksHub() {
         </div>
       </section>
 
-      {/* 4b. SCHNUPPERÜBUNGEN SEKTION (Atemübungen & PMR) */}
+      {/* 4b. SCHNUPPERÜBUNGEN SEKTION (Atemübungen und PMR) */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 bg-[var(--bg-alt)]/40 border-y border-[var(--border)]">
         <div className="max-w-4xl mx-auto space-y-8">
           <div className="text-center space-y-2">

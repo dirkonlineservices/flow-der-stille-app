@@ -66,7 +66,7 @@ export function NamePromptModal() {
             <X size={18} />
           </button>
 
-          {/* Badge & Decorative Icon */}
+          {/* Badge und Decorative Icon */}
           <div className="flex flex-col items-center text-center space-y-4">
             <div className="w-16 h-16 rounded-2xl bg-[var(--accent)]/15 border border-[var(--accent)]/30 text-[var(--accent)] flex items-center justify-center shadow-inner">
               <User size={32} />

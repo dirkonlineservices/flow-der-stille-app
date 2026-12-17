@@ -126,7 +126,7 @@ export default function CookieBanner() {
   }
 
   // =====================================================================================
-  // A) NATIVES APP GATE (2 Schritte: App-Analyse & Crashlytics -> App-Haftungsausschluss)
+  // A) NATIVES APP GATE (2 Schritte: App-Analyse und Crashlytics -> App-Haftungsausschluss)
   // =====================================================================================
   if (isNative) {
     return (
@@ -135,7 +135,7 @@ export default function CookieBanner() {
           {/* Top Accent bar */}
           <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[var(--accent)] to-[#8A9A8A]"></div>
 
-          {/* SCHRITT 1: Firebase Analytics & Crashlytics */}
+          {/* SCHRITT 1: Firebase Analytics und Crashlytics */}
           {step === 1 && (
             <div>
               <div className="flex items-center justify-between mb-4 pt-2">
@@ -288,7 +288,7 @@ export default function CookieBanner() {
   }
 
   // =====================================================================================
-  // B) WEB GATE (2 Schritte: Web-Cookies & Datenschutz -> Web-Haftungsausschluss)
+  // B) WEB GATE (2 Schritte: Web-Cookies und Datenschutz -> Web-Haftungsausschluss)
   // =====================================================================================
   return (
     <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 bg-black/60 backdrop-blur-md animate-fade-in overflow-y-auto">
@@ -296,7 +296,7 @@ export default function CookieBanner() {
         {/* Accent top bar */}
         <div className="absolute top-0 left-0 right-0 h-1.5 bg-[var(--accent)]"></div>
 
-        {/* SCHRITT 1: WEB COOKIES & DATENSCHUTZ */}
+        {/* SCHRITT 1: WEB COOKIES und DATENSCHUTZ */}
         {step === 1 && (
           <div>
             <div className="flex items-center gap-3 mb-4">

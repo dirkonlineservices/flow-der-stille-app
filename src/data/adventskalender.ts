@@ -58,7 +58,7 @@ export const ADVENT_AUDIO_LABELS: Record<AdventCategory, string> = {
 };
 
 export const ADVENT_DAYS: AdventDay[] = [
-  // ─── TEIL 1: TAGE 1 BIS 12 (VERLANGSAMUNG & LOSLASSEN) ────────────────────
+  // ─── TEIL 1: TAGE 1 BIS 12 (VERLANGSAMUNG und LOSLASSEN) ────────────────────
   {
     day: 1,
     dateLabel: '01. Dez',
@@ -89,7 +89,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: 'Reflexion aus dem alten Naturwissen',
     practiceOrQuestion:
       'Wo im Alltag versuchst du gerade noch „grüne Blätter“ aufrechtzuerhalten, obwohl deine Energie sich eigentlich nach Rückzug sehnt? Erlaube dir heute bewusst, einen Termin oder Anspruch innerlich abzusenken.',
-    durationOrInfo: 'Naturzyklus & Wurzelkraft'
+    durationOrInfo: 'Naturzyklus und Wurzelkraft'
   },
   {
     day: 3,
@@ -105,7 +105,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: 'Somatisches Mini-Ritual (2 Minuten)',
     practiceOrQuestion:
       'Öffne ein Fenster oder tritt kurz ins Freie. Nimm fünf tiefe Atemzüge. Spüre beim Einatmen ganz präzise das kühle Prickeln an den Nasenflügeln und verfolge beim Ausatmen, wie sich wohlige Wärme in deinem Brustkorb ausbreitet.',
-    durationOrInfo: '2 Min. • Atemimpuls & Vagusnerv-Regulation'
+    durationOrInfo: '2 Min. • Atemimpuls und Vagusnerv-Regulation'
   },
   {
     day: 4,
@@ -131,7 +131,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     categoryLabel: 'Achtsamkeit',
     emoji: '🌿',
     title: 'Raum für Loslassen',
-    coreImpulse: 'Ballast aufschreiben & verbrennen; leere Schale werden.',
+    coreImpulse: 'Ballast aufschreiben und verbrennen; leere Schale werden.',
     deepText:
       'Bevor Neues in unser Leben treten kann, braucht es Raum. Unser Unterbewusstsein liebt sichtbare, greifbare Symbole: Wenn wir eine Sorge auf Papier bannen und dem Element Feuer oder der Natur übergeben, versteht das Nervensystem, dass die Last nicht länger festgehalten werden muss.',
     practiceTitle: 'Kleines Loslass-Ritual am Abend',
@@ -178,14 +178,14 @@ export const ADVENT_DAYS: AdventDay[] = [
     category: 'altes_wissen',
     categoryLabel: 'Altes Wissen',
     emoji: '📜',
-    title: 'Frau Holle & das Spinnrad der Zeit',
-    coreImpulse: 'Die Erdmutter, der schützende Schnee & das Ruhen des Rades.',
+    title: 'Frau Holle und das Spinnrad der Zeit',
+    coreImpulse: 'Die Erdmutter, der schützende Schnee und das Ruhen des Rades.',
     deepText:
       'Hinter der bekannten Märchenfigur der Frau Holle verbirgt sich die uralte mitteleuropäische Erdgöttin Holda / Perchta. Wenn sie ihre Betten ausschüttelt, legt sich der Schnee wie eine wärmende, schützende Decke über die schlafende Saat. In den alten Überlieferungen mahnt sie, im tiefen Winter das „Spinnrad der Arbeit“ ruhen zu lassen.',
     practiceTitle: 'Altes Wissen für die heutige Zeit',
     practiceOrQuestion:
       'Wo dreht sich dein inneres „Spinnrad“ der ständigen Produktivität noch auf Hochtouren? Schenke dir heute Abend eine Stunde, in der absolut nichts erledigt oder optimiert werden muss.',
-    durationOrInfo: 'Mythologie der Erdmutter & Winterruhe'
+    durationOrInfo: 'Mythologie der Erdmutter und Winterruhe'
   },
   {
     day: 9,
@@ -211,13 +211,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     categoryLabel: 'Altes Wissen',
     emoji: '📜',
     title: 'Die Lehrmeisterin der Kälte',
-    coreImpulse: 'Klarheit, Kristallisation & das Wesentliche erkennen.',
+    coreImpulse: 'Klarheit, Kristallisation und das Wesentliche erkennen.',
     deepText:
       'In der Naturphilosophie des Nordens gilt die Kälte nicht als Feind, sondern als weise Lehrmeisterin. Kälte formt aus formlosem Wasser kunstvolle, symmetrische Eiskristalle. Sie klärt die Luft, lässt den Nebel sinken und legt die klare Struktur der Landschaft frei.',
     practiceTitle: 'Kristallklare Ausrichtung',
     practiceOrQuestion:
       'Wenn du heute auf dein Jahr zurückblickst: Was ist wirklich wesentlich für dein Herz und was war nur schmückendes Beiwerk, das im klaren Winterlicht verblasst?',
-    durationOrInfo: 'Naturphilosophie & geistige Klarheit'
+    durationOrInfo: 'Naturphilosophie und geistige Klarheit'
   },
   {
     day: 11,
@@ -233,7 +233,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: 'Somatische 50-Schritte-Übung',
     practiceOrQuestion:
       'Gehe heute, drinnen auf Socken oder draußen beim Spaziergang, genau 50 Schritte in halber Geschwindigkeit. Spüre jedes Abrollen von der Ferse bis zu den Zehenspitzen und nimm wahr, wie verlässlich dich die Erde bei jedem Schritt trägt.',
-    durationOrInfo: '3 Min. • Somatische Erdung & Körpergefühl'
+    durationOrInfo: '3 Min. • Somatische Erdung und Körpergefühl'
   },
   {
     day: 12,
@@ -252,7 +252,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     durationOrInfo: 'Übergang in die zweite Dezemberhälfte'
   },
 
-  // ─── TEIL 2: TAGE 13 BIS 24 (WENDEPUNKT & WEIHEZEIT) ──────────────────────
+  // ─── TEIL 2: TAGE 13 BIS 24 (WENDEPUNKT und WEIHEZEIT) ──────────────────────
   {
     day: 13,
     dateLabel: '13. Dez',
@@ -293,13 +293,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     categoryLabel: 'Achtsamkeit',
     emoji: '🌿',
     title: 'Die Berührung der Hände',
-    coreImpulse: 'Hände auf Herz & Bauch; Beruhigung des Vagusnervs.',
+    coreImpulse: 'Hände auf Herz und Bauch; Beruhigung des Vagusnervs.',
     deepText:
       'Unsere eigenen Hände sind eines der wirksamsten Instrumente zur Selbstregulation. Durch sanften Druck und Körperwärme auf Brustkorb und Bauchraum wird das Bindungshormon Oxytocin ausgeschüttet und der ventrale Vagusnerv erhält das unmittelbare Signal: „Du bist in Sicherheit.“',
     practiceTitle: 'Somatische Selbstberührung (3 Minuten)',
     practiceOrQuestion:
       'Lege im Sitzen oder Liegen deine rechte Hand auf dein Herz und deine linke Hand auf deinen Unterbauch. Lass deine Schultern schwer sinken und spüre, wie dein Atem beide Hände sanft wie Meereswellen hebt und senkt.',
-    durationOrInfo: '3 Min. • Vagusnerv & Selbstmitgefühl'
+    durationOrInfo: '3 Min. • Vagusnerv und Selbstmitgefühl'
   },
   {
     day: 16,
@@ -315,7 +315,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: 'Verkörperung des Weltenbaums',
     practiceOrQuestion:
       'Richte dich im Sitzen oder Stehen einmal ganz bewusst Wirbel für Wirbel auf. Spüre dein Becken als starke Wurzel und deinen Scheitel als freie Baumkrone. Du bist der ruhige Stamm inmitten des Winternebels.',
-    durationOrInfo: 'Symbolik von Yggdrasil & innere Aufrichtung'
+    durationOrInfo: 'Symbolik von Yggdrasil und innere Aufrichtung'
   },
   {
     day: 17,
@@ -331,7 +331,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: '10 Minuten Akustik-Fasten',
     practiceOrQuestion:
       'Schalte heute für genau 10 Minuten alle Bildschirme, Musik und Benachrichtigungen aus. Setze dich ruhig hin und lausche ohne Bewertung auf die feinsten Geräusche im Raum, und auf die Stille zwischen ihnen.',
-    durationOrInfo: '10 Min. • Digital-Detox & Tiefenlauschen'
+    durationOrInfo: '10 Min. • Digital-Detox und Tiefenlauschen'
   },
   {
     day: 18,
@@ -341,13 +341,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     categoryLabel: 'Altes Wissen',
     emoji: '📜',
     title: 'Die Schwellenzeit (Tote Tage)',
-    coreImpulse: 'Außerhalb der Zeit stehen; Mond- & Sonnenjahr-Ausgleich.',
+    coreImpulse: 'Außerhalb der Zeit stehen; Mond- und Sonnenjahr-Ausgleich.',
     deepText:
       'Ab dem 18. Dezember beginnt spürbar das Hinübergleiten in die Schwellenzeit. Das alte Mondjahr (354 Tage) und das Sonnenjahr (365 Tage) klaffen um genau elf bis zwölf Nächte auseinander. Unsere Vorfahren nannten diese Tage die Zeit „zwischen den Jahren“. Es sind Tage außerhalb der linearen Uhrzeit, in denen die Schleier zur Intuition besonders durchlässig sind.',
     practiceTitle: 'Ausstieg aus der linearen Eile',
     practiceOrQuestion:
       'Ab heute weicht der Druck der Uhrzeit. Frage dich heute nicht „Wie viel habe ich geschafft?“, sondern „Wie tief war ich mit mir selbst verbunden?“',
-    durationOrInfo: 'Astronomie & Mythos der Schwellenzeit'
+    durationOrInfo: 'Astronomie und Mythos der Schwellenzeit'
   },
   {
     day: 19,
@@ -363,7 +363,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: '3 Mikromomente im Körper verankern',
     practiceOrQuestion:
       'Erinnere dich heute Abend an drei ganz kleine, schöne Momente des Tages (ein warmes Licht, ein freundlicher Blick, das Gefühl der Bettdecke) und spüre jedem Moment zehn Sekunden lang im Brustraum nach.',
-    durationOrInfo: '3 Min. • Herz-Kohärenz & Dankbarkeit'
+    durationOrInfo: '3 Min. • Herz-Kohärenz und Dankbarkeit'
   },
   {
     day: 20,
@@ -411,7 +411,7 @@ export const ADVENT_DAYS: AdventDay[] = [
     practiceTitle: 'Das zarte neue Licht hüten',
     practiceOrQuestion:
       'Behandle dich und deine Vorsätze heute mit größter Behutsamkeit. Du musst noch nichts im Außen umsetzen. Hüte den neuen Funken still in deinem Herzen.',
-    durationOrInfo: 'Mysterium der Julzeit & Lichtgeburt'
+    durationOrInfo: 'Mysterium der Julzeit und Lichtgeburt'
   },
   {
     day: 23,
@@ -421,13 +421,13 @@ export const ADVENT_DAYS: AdventDay[] = [
     categoryLabel: 'Achtsamkeit',
     emoji: '🌿',
     title: 'Den Raum vorbereiten',
-    coreImpulse: 'Räuchern/Lüften & den persönlichen Kraftplatz segnen.',
+    coreImpulse: 'Räuchern/Lüften und den persönlichen Kraftplatz segnen.',
     deepText:
       'Morgen Abend öffnen sich die Tore zur Heiligen Nacht und zur ersten Rauhnacht. So wie wir ein Zimmer lüften und schmücken, bevor ein geschätzter Gast eintritt, bereiten wir heute äußerlich und innerlich unseren persönlichen Ruhe- und Meditationsplatz vor.',
     practiceTitle: 'Vorbereitungs-Ritual für die Rauhnächte',
     practiceOrQuestion:
       'Öffne heute weit die Fenster, lass frische Winterluft durch deine Räume strömen, entzünde etwas Räucherwerk (z. B. Fichtenharz, Wacholder oder Salbei) oder ein Teelicht und richte dir deinen gemütlichen Platz für die kommenden zwölf Nächte ein.',
-    durationOrInfo: '5 Min. • Raumklärung & Kraftplatz'
+    durationOrInfo: '5 Min. • Raumklärung und Kraftplatz'
   },
   {
     day: 24,
@@ -440,10 +440,10 @@ export const ADVENT_DAYS: AdventDay[] = [
     coreImpulse: 'Verbundenheit mit allem Leben; Segnung der Rauhnächte.',
     deepText:
       'Am 24. Dezember schließt sich der Kreis unseres Adventskalenders, und gleichzeitig öffnet sich heute Nacht das Tor zur 1. Rauhnacht (24./25. Dezember). Das größte Geschenk dieser Nacht liegt in der tiefen Erkenntnis deiner Verbundenheit mit dir selbst, deinen Liebsten und dem großen Kreislauf des Lebens.',
-    practiceTitle: 'Abschluss-Meditation & Übergang in die 1. Rauhnacht',
+    practiceTitle: 'Abschluss-Meditation und Übergang in die 1. Rauhnacht',
     practiceOrQuestion:
-      'Atme tief in dein Herz ein und spüre Dankbarkeit für diesen 24-tägigen Weg. Du bist nun innerlich und äußerlich bereit, heute Abend mit der ersten geweihten Rauhnacht („Basis & Urvertrauen“) an den Wurzeln von Yggdrasil zu beginnen.',
-    durationOrInfo: 'Ca. 10 Min. • Heiligabend & Schwelle zur 1. Rauhnacht'
+      'Atme tief in dein Herz ein und spüre Dankbarkeit für diesen 24-tägigen Weg. Du bist nun innerlich und äußerlich bereit, heute Abend mit der ersten geweihten Rauhnacht („Basis und Urvertrauen“) an den Wurzeln von Yggdrasil zu beginnen.',
+    durationOrInfo: 'Ca. 10 Min. • Heiligabend und Schwelle zur 1. Rauhnacht'
   }
 ];
 

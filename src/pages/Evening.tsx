@@ -38,7 +38,7 @@ export default function Evening() {
           delay={0.2}
         />
         <EveningCard
-          title="Meditation & Klänge"
+          title="Meditation und Klänge"
           desc="Höre einer sanften Meditation oder beruhigenden Klängen zu, um Gedankenkreisen zu stoppen und den Geist auf Entspannung zu programmieren."
           icon={<Headphones className="w-6 h-6 text-[#5F6F5F]" />}
           linkTo="/learn"

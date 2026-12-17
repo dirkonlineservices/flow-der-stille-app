@@ -28,7 +28,7 @@ export interface GamificationStats {
 }
 
 // Schwellenwerte für Frühwarnung per E-Mail:
-// Dirk & Team benötigen 7 bis 8 Wochen Vorlaufzeit (Woche 44/45), Endspurt (Woche 48) und Abschluss (Woche 52)
+// Dirk und Team benötigen 7 bis 8 Wochen Vorlaufzeit (Woche 44/45), Endspurt (Woche 48) und Abschluss (Woche 52)
 const ALERT_MILESTONES = [44, 48, 52];
 
 /**

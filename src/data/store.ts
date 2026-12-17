@@ -15,7 +15,7 @@ export const PRODUCTS: Product[] = [
     id: 'fds_herzoeffnung_meditation',
     title: 'Herzöffnung Meditation',
     description: 'Eine tiefgehende geführte Meditation zur Öffnung deines Herzens und innerem Frieden.',
-    highlights: ['Emotionale Blockaden lösen', 'Herz-Kohärenz stärken', 'Gefühl von Liebe & Dankbarkeit'],
+    highlights: ['Emotionale Blockaden lösen', 'Herz-Kohärenz stärken', 'Gefühl von Liebe und Dankbarkeit'],
     priceNum: 1.99,
     price: '1,99 €',
     duration: '20 Minuten Audio',
@@ -36,7 +36,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'fds_selbsthypnose_selbstbewusstsein',
-    title: 'Mehr Selbstbewusstsein & Inneres Vertrauen',
+    title: 'Mehr Selbstbewusstsein und Inneres Vertrauen',
     description: 'Tiefenwirksame Selbsthypnose zur Stärkung deines Selbstwerts und Selbstvertrauens.',
     highlights: ['Positive Glaubenssätze verankern', 'Innere Stärke aktivieren', 'Selbstzweifel überwinden'],
     priceNum: 1.99,
@@ -47,9 +47,9 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'fds_selbsthypnose_fokus_absolute_konzentration',
-    title: 'Selbsthypnose: Fokus & Absolute Klarheit',
+    title: 'Selbsthypnose: Fokus und Absolute Klarheit',
     description: 'Geführte Hypnose-Session zur Steigerung der Konzentration und ultimativen mentalen Schärfe.',
-    highlights: ['Fokus & Produktivität steigern', 'Mentale Klarheit gewinnen', 'Ablenkungen ausblenden'],
+    highlights: ['Fokus und Produktivität steigern', 'Mentale Klarheit gewinnen', 'Ablenkungen ausblenden'],
     priceNum: 1.99,
     price: '1,99 €',
     duration: '25 Minuten Audio',
@@ -58,7 +58,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'fds_selbsthypnose_gesunde_ernaehrung',
-    title: 'Gesunde Ernährung & Aktiver Lebensstil',
+    title: 'Gesunde Ernährung und Aktiver Lebensstil',
     description: 'Programmierung deines Unterbewusstseins auf natürliche, gesunde Entscheidungen im Alltag.',
     highlights: ['Gesunde Gewohnheiten etablieren', 'Heißhunger natürlich reduzieren', 'Körpergefühl stärken'],
     priceNum: 1.99,

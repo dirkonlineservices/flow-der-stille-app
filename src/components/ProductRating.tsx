@@ -201,7 +201,7 @@ export function ProductRating({
 
           {savedSuccess && (
             <span className="text-xs font-semibold text-[#4F614F] dark:text-[#8A9A8A] flex items-center gap-1 animate-fade-in whitespace-nowrap">
-              <Check size={14} strokeWidth={2.5} /> Gespeichert &amp; Team benachrichtigt!
+              <Check size={14} strokeWidth={2.5} /> Gespeichert und Team benachrichtigt!
             </span>
           )}
         </div>

@@ -26,13 +26,13 @@ export default function Rechtliches() {
         </section>
 
         <section>
-          <h2 className="text-xl font-serif text-[var(--color-text-main)] mb-3">Urheberrecht, Weitergabe- & Vervielfältigungsverbot</h2>
+          <h2 className="text-xl font-serif text-[var(--color-text-main)] mb-3">Urheberrecht, Weitergabe- und Vervielfältigungsverbot</h2>
           <div className="text-[var(--color-text-muted)] leading-relaxed text-sm space-y-3">
             <p>
-              <strong>Empfehlen erlaubt & erwünscht:</strong> Das Empfehlen und Teilen des Links zu unserer Plattform (www.flow-der-stille.de) sowie unserer mobilen App ist ausdrücklich erlaubt und sehr herzlich willkommen!
+              <strong>Empfehlen erlaubt und erwünscht:</strong> Das Empfehlen und Teilen des Links zu unserer Plattform (www.flow-der-stille.de) sowie unserer mobilen App ist ausdrücklich erlaubt und sehr herzlich willkommen!
             </p>
             <p>
-              <strong>Nutzungsverbot & Urheberrechtsschutz:</strong> Alle auf dieser Plattform angebotenen Inhalte (insbesondere Audios, Meditationen, Selbsthypnosen, Hörbücher, Skripte, Texte und Bilder) sind urheberrechtlich geschützt. Es ist strengstens untersagt, diese Inhalte herunterzuladen, mitschneiden zu lassen, zu vervielfältigen, an Dritte weiterzugeben, zu verkaufen, zu vermieten, im Internet oder auf Plattformen Dritter öffentlich zugänglich zu machen oder kommerziell zu verwerten.
+              <strong>Nutzungsverbot und Urheberrechtsschutz:</strong> Alle auf dieser Plattform angebotenen Inhalte (insbesondere Audios, Meditationen, Selbsthypnosen, Hörbücher, Skripte, Texte und Bilder) sind urheberrechtlich geschützt. Es ist strengstens untersagt, diese Inhalte herunterzuladen, mitschneiden zu lassen, zu vervielfältigen, an Dritte weiterzugeben, zu verkaufen, zu vermieten, im Internet oder auf Plattformen Dritter öffentlich zugänglich zu machen oder kommerziell zu verwerten.
             </p>
           </div>
         </section>
@@ -44,9 +44,9 @@ export default function Rechtliches() {
               Im Sinne von Transparenz, Offenheit und den gesetzlichen Vorgaben weisen wir darauf hin, dass auf dieser Website in Teilen Systeme Künstlicher Intelligenz eingesetzt werden, um Inhalte zu erstellen, zu optimieren oder zu unterstützen. Dabei gilt folgende Aufteilung:
             </p>
             <ul className="list-disc pl-5 space-y-2">
-              <li><strong>Bildmaterial & Grafiken:</strong> Ausgewählte visuelle Inhalte auf dieser Seite wurden unter Zuhilfenahme von KI-Assistenten generiert bzw. entworfen. Die finale Auswahl und Einbindung unterlag menschlicher Kontrolle.</li>
-              <li><strong>Audio- & Musikdateien:</strong> Die bereitgestellten Audioinhalte basieren auf selbst verfassten Texten. Die technische Umsetzung (Stimmerzeugung, Arrangement) erfolgte teilweise unter Verwendung von KI-gestützten Tools (insb. Suno AI).</li>
-              <li><strong>Quellcode & Webentwicklung:</strong> Das technische Grundgerüst wurde mittels KI-gestützter Entwicklungsumgebungen realisiert.</li>
+              <li><strong>Bildmaterial und Grafiken:</strong> Ausgewählte visuelle Inhalte auf dieser Seite wurden unter Zuhilfenahme von KI-Assistenten generiert bzw. entworfen. Die finale Auswahl und Einbindung unterlag menschlicher Kontrolle.</li>
+              <li><strong>Audio- und Musikdateien:</strong> Die bereitgestellten Audioinhalte basieren auf selbst verfassten Texten. Die technische Umsetzung (Stimmerzeugung, Arrangement) erfolgte teilweise unter Verwendung von KI-gestützten Tools (insb. Suno AI).</li>
+              <li><strong>Quellcode und Webentwicklung:</strong> Das technische Grundgerüst wurde mittels KI-gestützter Entwicklungsumgebungen realisiert.</li>
             </ul>
             <p>
               Durch diese Kombination stellen wir sicher, dass alle Inhalte unseren Qualitätsansprüchen genügen, während die Verantwortung bei uns verbleibt.
@@ -55,7 +55,7 @@ export default function Rechtliches() {
         </section>
 
         <section>
-          <h2 className="text-xl font-serif text-[var(--color-text-main)] mb-3">Datenschutz & AGB</h2>
+          <h2 className="text-xl font-serif text-[var(--color-text-main)] mb-3">Datenschutz und AGB</h2>
           <p className="text-[var(--color-text-muted)] leading-relaxed text-sm">
             Informationen zum Datenschutz findest du <Link to="/datenschutz" className="text-[var(--color-accent-primary)] hover:underline">hier</Link>.
             Unsere Allgemeinen Geschäftsbedingungen findest du <Link to="/agb" className="text-[var(--color-accent-primary)] hover:underline">hier</Link>.

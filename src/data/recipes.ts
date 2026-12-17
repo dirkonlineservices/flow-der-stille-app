@@ -43,7 +43,7 @@ export const allRecipes: Recipe[] = [
   },
   {
     id: 'tea',
-    title: 'Kamillen- & Lavendeltee',
+    title: 'Kamillen- und Lavendeltee',
     desc: 'Klassische beruhigende Kräuter zur Besänftigung des Nervensystems.',
     category: 'Getränke',
     icon_type: 'Coffee',

@@ -130,7 +130,7 @@ export function OfflineStorageModal({
               </div>
             )}
 
-            {/* Übersicht Dateianzahl & Belegung */}
+            {/* Übersicht Dateianzahl und Belegung */}
             <div className="flex items-center justify-between p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] text-xs">
               <div className="flex items-center gap-2 text-[var(--text-main)]">
                 <ShieldCheck size={16} className="text-[var(--accent)]" />

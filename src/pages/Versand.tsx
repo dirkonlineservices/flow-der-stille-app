@@ -7,7 +7,7 @@ export default function Versand() {
   const shippingSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Versand & digitale Bereitstellung – Flow der Stille",
+    "name": "Versand und digitale Bereitstellung – Flow der Stille",
     "description": "Versandinformationen für digitale Produkte: 0,00 € Versandkosten und sofortige Bereitstellung nach Kauf.",
     "url": "https://flow-der-stille.de/versand",
     "mainEntity": {

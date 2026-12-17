@@ -59,7 +59,7 @@ const getGtagFn = () => {
 };
 
 /**
- * Setzt den Analytics-Einwilligungsstatus (App- & Web-Consent)
+ * Setzt den Analytics-Einwilligungsstatus (App- und Web-Consent)
  */
 export const setAnalyticsConsent = (choice: 'accepted' | 'rejected') => {
   if (typeof window !== 'undefined') {

@@ -53,7 +53,7 @@ export default function Register() {
     setError('');
     setLoading(true);
 
-    // GTM DataLayer-Initialisierung & Initialer Klick-Push (Conversion-Trichter)
+    // GTM DataLayer-Initialisierung und Initialer Klick-Push (Conversion-Trichter)
     const dataLayer = (window as any).dataLayer || [];
     dataLayer.push({ 
       event: 'registration_attempt',
@@ -109,7 +109,7 @@ export default function Register() {
         return;
       }
 
-      // Profile in public.profiles anlegen / aktualisieren mit Vor- und Zunamen & Haftungsausschluss-Zeitstempel
+      // Profile in public.profiles anlegen / aktualisieren mit Vor- und Zunamen und Haftungsausschluss-Zeitstempel
       if (data?.user?.id) {
         const nowIso = new Date().toISOString();
         try {

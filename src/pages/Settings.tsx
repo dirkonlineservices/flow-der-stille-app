@@ -493,7 +493,7 @@ export default function Settings() {
       <header className="mb-8">
         <div className="flex items-center gap-3 mb-2">
           <SettingsIcon className="text-[var(--color-accent-primary)] w-8 h-8" />
-          <h1 className="text-4xl font-serif text-[var(--color-accent-primary)]">Konto & App-Einstellungen</h1>
+          <h1 className="text-4xl font-serif text-[var(--color-accent-primary)]">Konto und App-Einstellungen</h1>
         </div>
         <p className="text-[var(--color-text-muted)] text-base max-w-2xl">
           Verwalte deine persönlichen Angaben, ändere dein Passwort, wirf einen Blick in deine erworbenen Kurse oder lade deine gespeicherten Daten herunter.
@@ -525,7 +525,7 @@ export default function Settings() {
       ) : (
         <div className="w-full max-w-5xl xl:max-w-6xl 2xl:max-w-7xl mx-auto space-y-8 transition-all duration-300">
           
-          {/* 1. Quick Profile Overview & Dashboard Navigation Banner */}
+          {/* 1. Quick Profile Overview und Dashboard Navigation Banner */}
           <div className="p-5 sm:p-6 rounded-3xl bg-[var(--color-bg-card)] border border-[var(--color-border-main)] shadow-xs flex flex-col md:flex-row items-center justify-between gap-5">
             <div className="flex items-center gap-4 w-full md:w-auto">
               <div className="w-16 h-16 rounded-2xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] flex items-center justify-center text-2xl font-serif font-bold shrink-0 shadow-xs">
@@ -568,7 +568,7 @@ export default function Settings() {
             </div>
           </div>
 
-          {/* 2. Admin-Bereich & Live-Statistiken (nur für Admins sichtbar, standardmäßig ZUGEKLAPPT zum Schutz personenbezogener Daten) */}
+          {/* 2. Admin-Bereich und Live-Statistiken (nur für Admins sichtbar, standardmäßig ZUGEKLAPPT zum Schutz personenbezogener Daten) */}
           {isAdminUser && (
             <section className="bg-[#F4F6F2]/80 dark:bg-[#1F2A1F]/30 rounded-3xl border border-[#C9D1C6] dark:border-[#344034]/60 shadow-xs overflow-hidden transition-all duration-300">
               <div className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -579,7 +579,7 @@ export default function Settings() {
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
                       <h2 className="text-lg sm:text-xl font-serif font-bold text-[#1F2A1F] dark:text-[#EBEFE8]">
-                        Admin-Bereich &amp; Live-Statistiken
+                        Admin-Bereich und Live-Statistiken
                       </h2>
                       <span className="text-[10px] bg-[#4F614F] text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
                         Admin
@@ -587,7 +587,7 @@ export default function Settings() {
                     </div>
                     <p className="text-xs text-[#344034]/80 dark:text-[#C9D1C6]/80 mt-0.5">
                       {isAdminSectionOpen 
-                        ? 'Live-Statistiken & Gamification-Radar geöffnet. Zum Schutz hier wieder zuklappen.' 
+                        ? 'Live-Statistiken und Gamification-Radar geöffnet. Zum Schutz hier wieder zuklappen.' 
                         : 'Zum Schutz personenbezogener Daten standardmäßig eingeklappt.'}
                     </p>
                   </div>
@@ -597,7 +597,7 @@ export default function Settings() {
                   <Link
                     to="/admin"
                     className="px-3.5 py-2 rounded-xl bg-white dark:bg-[#2A3429]/60 text-[#344034] dark:text-[#D9E0D5] text-xs font-bold border border-[#C9D1C6] dark:border-[#3F4F3F] hover:bg-[#EBEFE8] dark:hover:bg-[#2A3429] transition flex items-center gap-1.5 cursor-pointer shadow-2xs"
-                    title="Geschützte Admin-Zentrale mit PIN-Sperre & Nutzerverwaltung öffnen"
+                    title="Geschützte Admin-Zentrale mit PIN-Sperre und Nutzerverwaltung öffnen"
                   >
                     <span>Admin-Zentrale öffnen</span>
                     <ArrowRight size={14} />
@@ -619,14 +619,14 @@ export default function Settings() {
                 </div>
               </div>
 
-              {/* Aufgeklappter Inhalt (Statistiken & Gamification-Radar) */}
+              {/* Aufgeklappter Inhalt (Statistiken und Gamification-Radar) */}
               {isAdminSectionOpen && (
                 <div className="px-5 sm:px-6 pb-6 pt-2 border-t border-[#D9E0D5]/60 dark:border-[#344034]/60 space-y-5 animate-fade-in">
                   
                   {/* Statuszeile mit Aktualisieren-Button */}
                   <div className="flex items-center justify-between pt-1">
                     <span className="text-xs text-[#2A3429]/80 dark:text-[#D9E0D5]/80 font-medium">
-                      Echtzeit-Kennzahlen &amp; 52-Wochen Gamification Monitor
+                      Echtzeit-Kennzahlen und 52-Wochen Gamification Monitor
                     </span>
                     <button
                       onClick={loadAdminStats}
@@ -690,7 +690,7 @@ export default function Settings() {
                     </div>
                   </div>
 
-                  {/* 52-Wochen Gamification Radar & Alarm-Monitor */}
+                  {/* 52-Wochen Gamification Radar und Alarm-Monitor */}
                   <div className="pt-2">
                     <GamificationRadar />
                   </div>
@@ -699,7 +699,7 @@ export default function Settings() {
             </section>
           )}
 
-          {/* 3. Persönliche Daten & Passwort nebeneinander */}
+          {/* 3. Persönliche Daten und Passwort nebeneinander */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
             
             {/* 1. Profile information */}
@@ -1002,7 +1002,7 @@ export default function Settings() {
                   <p className="text-[var(--color-text-muted)] text-xs mt-0.5">
                     {isPurchasesOpen 
                       ? 'Klicke hier zum Zuklappen' 
-                      : 'Klicke hier zum Aufklappen deiner freigeschalteten Kurse & Meditationen'}
+                      : 'Klicke hier zum Aufklappen deiner freigeschalteten Kurse und Meditationen'}
                   </p>
                 </div>
               </div>
@@ -1111,10 +1111,10 @@ export default function Settings() {
             <FriendInviteWidget />
           </div>
 
-          {/* 7. Speicher, Datenschutz & Abmelden (3 Spalten Footer) */}
+          {/* 7. Speicher, Datenschutz und Abmelden (3 Spalten Footer) */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
             
-            {/* Flugmodus & Offline-Speicher Card */}
+            {/* Flugmodus und Offline-Speicher Card */}
             <div className="bg-[var(--color-bg-card)] rounded-3xl p-6 border border-[var(--color-border-main)] shadow-sm flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between mb-3">
@@ -1173,7 +1173,7 @@ export default function Settings() {
               </div>
             </div>
 
-            {/* Konto & Abmelden Card */}
+            {/* Konto und Abmelden Card */}
             <div className="bg-[var(--color-bg-card)] rounded-3xl p-6 border border-[var(--color-border-main)] shadow-sm flex flex-col justify-between">
               <div>
                 <h4 className="font-serif text-[var(--color-text-main)] text-base font-semibold mb-2 flex items-center gap-2">

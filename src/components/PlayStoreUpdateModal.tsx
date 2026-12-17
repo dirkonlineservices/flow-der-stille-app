@@ -2,7 +2,7 @@
  * PlayStoreUpdateModal.tsx – 100% zuverlässiger 2-Wege Update-Hinweis für die Android App.
  *
  * 1. Primär: Direkte Live-Abfrage der 'latest_android_version_code' aus der Supabase-Tabelle 'app_config'.
- *    -> Schlägt sofort & ohne Google-Cache bei ALLEN Nutzern an, sobald du im Admin-Bereich die Versionsnummer erhöhst!
+ *    -> Schlägt sofort und ohne Google-Cache bei ALLEN Nutzern an, sobald du im Admin-Bereich die Versionsnummer erhöhst!
  * 2. Sekundär: Fallback auf das native Google Play Core SDK.
  */
 

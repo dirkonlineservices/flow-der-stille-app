@@ -4,7 +4,7 @@
  * Features:
  * - Exakter Zeitstrahl (Scroller/Timeline) für präzises Vor- und Zurückspringen.
  * - Kapitel-Navigation (Schnellfinder für Kapitel 1, 2, 3, 4 etc.).
- * - Automatischer Speicherstand (Fortschritt merken & an letzter Stelle weiterhören).
+ * - Automatischer Speicherstand (Fortschritt merken und an letzter Stelle weiterhören).
  * - Vor- und Zurückspulen um 15 Sekunden.
  * - Geschütztes Streaming über den Audio-Worker (Kurzzeit-Link).
  * - Geschützte Offline-Funktion (Flugmodus) über den internen App-Speicher.
@@ -174,7 +174,7 @@ export function AudiobookPlayerModal({
         }
         setActiveChapterId(chapters[0]?.id || 'intro');
       } else {
-        // Gespeicherte Hörposition AUTOMATISCH übernehmen & fortsetzen!
+        // Gespeicherte Hörposition AUTOMATISCH übernehmen und fortsetzen!
         const saved = localStorage.getItem(PROGRESS_KEY) ||
                       (productId.startsWith('fds_')
                         ? localStorage.getItem(`fds_audiobook_progress_${productId.replace('fds_', '')}`)
@@ -220,7 +220,7 @@ export function AudiobookPlayerModal({
     };
   }, [productId]);
 
-  // 2. MediaSession API (Hintergrund-Wiedergabe, Sperrbildschirm & Einschlaf-Kompatibilität)
+  // 2. MediaSession API (Hintergrund-Wiedergabe, Sperrbildschirm und Einschlaf-Kompatibilität)
   useEffect(() => {
     if (!isOpen || typeof window === 'undefined' || !('mediaSession' in navigator)) return;
 
@@ -268,7 +268,7 @@ export function AudiobookPlayerModal({
     }
   }, [isOpen, title, author, reader, coverImage]);
 
-  // 3. Event Listener für Audio-Element & GA4-Milestone Tracking
+  // 3. Event Listener für Audio-Element und GA4-Milestone Tracking
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
@@ -610,7 +610,7 @@ export function AudiobookPlayerModal({
               </div>
             )}
 
-            {/* Cover & Meta Display */}
+            {/* Cover und Meta Display */}
             <div className="flex flex-col sm:flex-row items-center gap-5">
               <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-2xl overflow-hidden shadow-lg border border-[var(--border)] shrink-0 relative group">
                 <img
@@ -685,7 +685,7 @@ export function AudiobookPlayerModal({
                 )}
               </div>
 
-              {/* Einmaliger rechtlicher Hinweis – kontrastreich & gut lesbar */}
+              {/* Einmaliger rechtlicher Hinweis – kontrastreich und gut lesbar */}
               {!hasListenedDisclaimer && (
                 <div className="text-xs bg-amber-50 dark:bg-amber-950/50 border-2 border-amber-300 dark:border-amber-700/70 rounded-2xl p-4 flex items-start gap-3 shadow-xs">
                   <div className="w-8 h-8 rounded-xl bg-[#D9E0D5]/80 dark:bg-[#2A3429]/70 flex items-center justify-center shrink-0 text-[#1F2A1F] dark:text-[#D9E0D5] mt-0.5 shadow-2xs">
@@ -720,7 +720,7 @@ export function AudiobookPlayerModal({
               )}
             </AnimatePresence>
 
-            {/* Playback Controls & Speed */}
+            {/* Playback Controls und Speed */}
             <div className="flex items-center justify-between gap-4 p-4 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)]">
               {/* Speed Switcher */}
               <div className="flex items-center gap-1">

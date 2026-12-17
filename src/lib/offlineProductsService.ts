@@ -91,14 +91,14 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "waehrung": "EUR",
     "dauer": 294,
     "highlights": null,
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_meditation_loslassen",
     "hoerprobe_url": null,
     "is_active": false
   },
   {
     "id": "selbsthypnose_ernaehrung",
-    "titel": "Selbsthypnose: Gesunde Ernährung & Aktiver Lebensstil",
+    "titel": "Selbsthypnose: Gesunde Ernährung und Aktiver Lebensstil",
     "beschreibung": "Kennst du das? Der Kopf weiß genau, was gut für den Körper wäre, doch im stressigen Alltag greifen wir oft automatisch zu alten Mustern. Echte Veränderung beginnt nicht mit Verzicht, sondern mit einer neuen inneren Ausrichtung.\n\nDiese 14-minütige Selbsthypnose ist deine tägliche Abkürzung zu mehr Wohlbefinden. Sie verbindet modernste Mentaltechniken mit tiefer Entspannung, um dein Unterbewusstsein sanft auf eine gesunde Ernährung und die Freude an der Bewegung auszurichten. In weniger als einer Viertelstunde baust du inneren Druck ab und stärkst die intuitive Lust auf einen aktiven Lebensstil.\n\nFür wen geeignet?\nIdeal für alle, die wenig Zeit haben, aber nachhaltig und ohne Kampf ihre Gewohnheiten auf ein neues, vitales Level heben möchten.",
     "kategorie": "Selbsthypnose",
     "created_at": "2026-06-24T13:05:30+00:00",
@@ -106,14 +106,14 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "waehrung": "EUR",
     "dauer": 847,
     "highlights": null,
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_selbsthypnose_gesunde_ernaehrung",
     "hoerprobe_url": null,
     "is_active": true
   },
   {
     "id": "selbshypnose_mehr_selbsbewusstsein_&_inneres_vertrauen",
-    "titel": "Selbsthypnose: Mehr Selbstbewusstsein & Inneres Vertrauen",
+    "titel": "Selbsthypnose: Mehr Selbstbewusstsein und Inneres Vertrauen",
     "beschreibung": "Echtes Selbstbewusstsein entsteht nicht durch laute Worte, sondern durch eine tiefe, unerschütterliche Ruhe in dir selbst. Die App Flow der Stille begleitet dich in einer 15:30 Minuten dauernden Session Schritt für Schritt in eine wohlthuende mentale Entspannung.\n\nIndem dein Verstand zur Ruhe kommt, lösen sich Selbstzweifel und innere Unruhe auf. Die gezielte Selbsthypnose hilft dir dabei, deinen eigenen Wert wieder klar zu spüren und mit gesundem Vertrauen auf deine Stärken zu blicken. Du begegnest Herausforderungen gelassener, triffst Entscheidungen mit Klarheit und ruhst fest in dir selbst.\n\nDeine Vorteile\nInnere Stabilität: Löse Zweifel und verankere ein ruhiges, solides Grundvertrauen.\n\nKlarer Auftritt: Begegne deinen Aufgaben und Mitmenschen aus einer Haltung der Gelassenheit.\n\nEffektives Ritual: In 15:30 Minuten zu einer gestärkten Wahrnehmung deiner eigenen Ressourcen.",
     "kategorie": "Selbsthypnose",
     "created_at": "2026-07-21T07:31:06+00:00",
@@ -123,14 +123,14 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "highlights": [
       "Ruhige Stärke von innen heraus. Verankere tiefes Vertrauen in deine eigenen Fähigkeiten."
     ],
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_selbsthypnose_selbstbewusstsein",
     "hoerprobe_url": null,
     "is_active": true
   },
   {
     "id": "selbsthypnose_fokus&konzentration",
-    "titel": "Selbsthypnose: Fokus & Absolute Konzentration",
+    "titel": "Selbsthypnose: Fokus und Absolute Konzentration",
     "beschreibung": "In einer Welt voller Ablenkungen ist ungestörte Konzentration eine deiner wertvollsten Ressourcen. Die App Flow der Stille begleitet dich mit gezielter Selbsthypnose direkt in den Zustand absoluter Klarheit.\r\n\r\nAnstatt dich mit Mühe und Willenskraft zum Fokussieren zu zwingen, führt dich die Audio Session sanft in eine tiefe mentale Ruhe. Dein Verstand lässt störende Gedankenschleifen los. Dein Fokus richtet sich vollständig auf das, was jetzt gerade zählt.\r\n\r\nOb vor wichtigen Projekten, intensiven Lernphasen oder komplexen Aufgaben: Mit Flow der Stille verankerst du tiefe Konzentration als natürliche Routine im Alltag.\r\n\r\nDeine Vorteile\r\nKlarer Geist: Beende inneren Lärm und mentale Zerstreuung.\r\n\r\nMüheloser Fokus: Gelange ohne Druck in deinen persönlichen Flow Zustand.\r\n\r\nSchnelle Aktivierung: Ideal als kurzes Pre-Work-Ritual vor anspruchsvollen Aufgaben.",
     "kategorie": "Selbsthypnose",
     "created_at": "2026-07-22T07:19:01+00:00",
@@ -140,7 +140,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "highlights": [
       "Schalte den Lärm aus. Aktiviere deinen tiefen Arbeitsmodus in nur wenigen Minuten."
     ],
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_selbsthypnose_fokus_absolute_konzentration",
     "hoerprobe_url": null,
     "is_active": true
@@ -155,7 +155,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "waehrung": "EUR",
     "dauer": 1150,
     "highlights": null,
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_meditation_innere_ruhe",
     "hoerprobe_url": null,
     "is_active": true
@@ -170,7 +170,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "waehrung": "EUR",
     "dauer": 970,
     "highlights": null,
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_meditation_inneres_kind",
     "hoerprobe_url": null,
     "is_active": true
@@ -185,7 +185,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "waehrung": "EUR",
     "dauer": 1200,
     "highlights": null,
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_herzkompass_meditation",
     "hoerprobe_url": null,
     "is_active": true
@@ -200,7 +200,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "waehrung": "EUR",
     "dauer": 1005,
     "highlights": null,
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": null,
     "hoerprobe_url": null,
     "is_active": true
@@ -217,7 +217,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "highlights": [
       "Kostenfrei"
     ],
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": null,
     "hoerprobe_url": null,
     "is_active": true
@@ -234,7 +234,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
     "highlights": [
       "Hoerbuch"
     ],
-    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben & mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
+    "audio_hinweis": "Herzenswerk: Von uns selbst geschrieben und mit warmer Stimme von Lisa Ragusa persönlich eingesprochen. Hintergrundmusik mit KI-Unterstützung komponiert.",
     "play_store_id": "fds_schmetterling",
     "hoerprobe_url": null,
     "is_active": true
@@ -257,7 +257,7 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
   {
     "id": "rauhnaechte",
     "titel": "Yggdrasils Atem – 12 Rauhnächte auf der Schwelle",
-    "beschreibung": "Schamanische Seelenreisen durch die Julzeit und die Rauhnächte.\r\n13 geführte Meditationen – Auftakt zur Wintersonnenwende & die 12 geweihten Nächte an den Wurzeln des Weltenbaums Yggdrasil, mit heimischen Pflanzenhelfern, Räucherwerk und den Fylgja-Krafttieren.",
+    "beschreibung": "Schamanische Seelenreisen durch die Julzeit und die Rauhnächte.\r\n13 geführte Meditationen – Auftakt zur Wintersonnenwende und die 12 geweihten Nächte an den Wurzeln des Weltenbaums Yggdrasil, mit heimischen Pflanzenhelfern, Räucherwerk und den Fylgja-Krafttieren.",
     "kategorie": "Hörbuch",
     "created_at": "2026-11-01T08:00:00+00:00",
     "preis": 9.99,
@@ -267,10 +267,10 @@ export const DEFAULT_PRODUCTS: ProductData[] = [
       "13 geführte Meditationen",
       "Auftakt: Die Wintersonnenwende (21. Dez.)",
       "12 schamanische Rauhnächte",
-      "Schamanische Seelenreisen & Fylgja-Krafttiere",
-      "Gong-Klänge & Räucherwerk-Rituale"
+      "Schamanische Seelenreisen und Fylgja-Krafttiere",
+      "Gong-Klänge und Räucherwerk-Rituale"
     ],
-    "audio_hinweis": "Audio-Hinweis: Gesprochen von Lisa Ragusa. Tiefenentspannung & Seelenreisen.",
+    "audio_hinweis": "Audio-Hinweis: Gesprochen von Lisa Ragusa. Tiefenentspannung und Seelenreisen.",
     "play_store_id": "fds_rauhnaechte",
     "hoerprobe_url": "https://audio.flow-der-stille.de/hoerprobe/Hoerprobe-Rauhnaechte-Yggdrasils-Atem.mp3",
     "is_active": true

@@ -158,18 +158,18 @@ const routeElements = (
                   <Route path="shop" element={<ShopRedirect />} />
                   <Route path="premium-dashboard" element={<ShopRedirect />} />
                   
-                  {/* Über uns & Vision */}
+                  {/* Über uns und Vision */}
                   <Route path="ueber-uns" element={<AboutUs />} />
                   <Route path="about" element={<AboutUs />} />
                   <Route path="team" element={<AboutUs />} />
                   <Route path="kontakt" element={<Contact />} />
 
-                  {/* Audio-Sessions & Detailseiten */}
+                  {/* Audio-Sessions und Detailseiten */}
                   <Route path="audio/:id" element={<AudioSessionPage />} />
                   <Route path="selbsthypnose/:id" element={<AudioSessionPage />} />
                   <Route path="meditation/:id" element={<AudioSessionPage />} />
 
-                  {/* Pakete, Preise & Community */}
+                  {/* Pakete, Preise und Community */}
                   <Route path="pakete" element={<PricingPackages />} />
                   <Route path="preise" element={<PricingPackages />} />
                   <Route path="vorteile" element={<PricingPackages />} />
@@ -177,7 +177,7 @@ const routeElements = (
                   <Route path="community" element={<Community />} />
                   <Route path="gemeinschaft" element={<Community />} />
 
-                  {/* Deutsche Sprach- & Themenaliase */}
+                  {/* Deutsche Sprach- und Themenaliase */}
                   <Route path="uebungen" element={<Exercises />} />
                   <Route path="uebungen/:id" element={<ExerciseDetail />} />
                   <Route path="atemuebungen" element={<Exercises />} />

@@ -52,7 +52,7 @@ export default function PricingPackages() {
         keywords="Flow der Stille Preise, Meditation ohne Abo, Selbsthypnose Einmalkauf, Hörbuch Magic Link, Kostenlose Meditation Schlaf, Entspannung ohne Abo"
       />
 
-      {/* 1. HERO HEADER: Plakativ & klar */}
+      {/* 1. HERO HEADER: Plakativ und klar */}
       <section className="text-center space-y-4 max-w-3xl mx-auto pt-6">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EBEFE8] text-[#1F2A1F] text-xs font-bold uppercase tracking-wider border border-[#C9D1C6]">
           <Sparkles size={14} className="text-[#3F4F3F] dark:text-[#C9D1C6]" />
@@ -459,7 +459,7 @@ export default function PricingPackages() {
         </section>
       )}
 
-      {/* 4. MAGIC LINK FALLBACK & SICHERHEITS-BEREICH */}
+      {/* 4. MAGIC LINK FALLBACK und SICHERHEITS-BEREICH */}
       <section id="magic-link" className="bg-gradient-to-r from-[var(--bg-card)] to-[var(--bg-alt)] rounded-3xl p-6 sm:p-10 border border-[var(--border)] shadow-xl space-y-6">
         <div className="max-w-2xl mx-auto text-center space-y-2">
           <div className="w-12 h-12 rounded-2xl bg-[#EBEFE8] text-[#1F2A1F] flex items-center justify-center mx-auto mb-2 border border-[#C9D1C6]">

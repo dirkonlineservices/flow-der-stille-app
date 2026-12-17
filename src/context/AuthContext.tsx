@@ -240,7 +240,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       console.warn('Could not cache user locally:', e);
     }
 
-    // Letzten Login / Aktivitäts-Zeitstempel & installierte App-Version in profiles festhalten
+    // Letzten Login / Aktivitäts-Zeitstempel und installierte App-Version in profiles festhalten
     if (supabaseUser.id) {
       if (supabaseUser.email) {
         setMetaUserProperties({ email: supabaseUser.email });
@@ -269,7 +269,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
             premium_type: clientVersion
           };
 
-          // Self-Healing: Wenn Admin-E-Mail (z.B. dirk.schmetzer@googlemail.com), Rolle & Premium in DB absichern
+          // Self-Healing: Wenn Admin-E-Mail (z.B. dirk.schmetzer@googlemail.com), Rolle und Premium in DB absichern
           if (isAdminUser) {
             profileUpdates.rolle = 'admin';
             profileUpdates.is_premium = true;

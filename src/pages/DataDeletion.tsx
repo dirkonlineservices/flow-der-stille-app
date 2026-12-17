@@ -6,7 +6,7 @@ export default function DataDeletion() {
   return (
     <div className="min-h-screen bg-[#0a0a0a] text-gray-200 font-sans flex flex-col justify-center items-center p-6">
       <div className="max-w-md w-full text-center">
-        <h1 className="text-3xl md:text-4xl font-serif text-white mb-8 tracking-tight">Konto & Daten unwiderruflich löschen</h1>
+        <h1 className="text-3xl md:text-4xl font-serif text-white mb-8 tracking-tight">Konto und Daten unwiderruflich löschen</h1>
         
         <p className="text-gray-400 text-base leading-relaxed mb-10">
           Wenn du keinen Zugriff mehr auf die App hast und dein Konto sowie alle zugehörigen Daten bei 'Flow der Stille' löschen möchtest, kannst du dies hier anfordern.

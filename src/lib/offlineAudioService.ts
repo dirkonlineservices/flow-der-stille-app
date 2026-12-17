@@ -1,8 +1,8 @@
 /**
- * offlineAudioService.ts – Sicheres Offline-Caching & Sandbox-Speicherung für Audio-Dateien.
+ * offlineAudioService.ts – Sicheres Offline-Caching und Sandbox-Speicherung für Audio-Dateien.
  *
- * Schutz der Inhalte & Flugmodus-Verfügbarkeit:
- * - Verwendet die CacheStorage API & Blobs in der geschützten App-Sandbox.
+ * Schutz der Inhalte und Flugmodus-Verfügbarkeit:
+ * - Verwendet die CacheStorage API und Blobs in der geschützten App-Sandbox.
  * - Dateien landen NICHT in der öffentlichen Musikbibliothek oder im Downloads-Ordner.
  * - Beim Deinstallieren der App werden alle gecachten Daten durch das Betriebssystem gelöscht.
  * - Manuelles Speichern per Button. Die Datei kommt über den geschützten Audio-Worker,

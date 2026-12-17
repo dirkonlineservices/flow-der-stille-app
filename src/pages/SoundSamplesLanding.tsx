@@ -56,7 +56,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     title: 'Meditation Innere Ruhe',
     category: 'meditation',
     categoryLabel: 'Geführte Meditation',
-    badge: 'Nervensystem & Erdung',
+    badge: 'Nervensystem und Erdung',
     duration: '19:10 Min.',
     priceLabel: '1,99 €',
     isFree: false,
@@ -90,7 +90,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     title: 'Meditation Herzkompass',
     category: 'meditation',
     categoryLabel: 'Geführte Meditation',
-    badge: 'Intuition & Klarheit',
+    badge: 'Intuition und Klarheit',
     duration: '20:00 Min.',
     priceLabel: '1,99 €',
     isFree: false,
@@ -106,7 +106,7 @@ const ALL_SAMPLES: SampleCardData[] = [
   // ─── 2. GEZIELTE SELBSTHYPNOSEN ────────────────────────────────
   {
     id: 'selbsthypnose_besser_und_erholsamer_schlaf',
-    title: 'Selbsthypnose: Tiefer & Erholsamer Schlaf',
+    title: 'Selbsthypnose: Tiefer und Erholsamer Schlaf',
     category: 'selbsthypnose',
     categoryLabel: 'Gezielte Selbsthypnose',
     badge: '100% Kostenfrei',
@@ -116,7 +116,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     cover: '/images/products/cover_schlaf.jpg',
     shortDesc: 'Gedankenkarussell abschalten: Gleite durch sanfte Trance-Impulse in eine schwere, wohlige Tiefenentspannung und regenerierenden Schlaf.',
     voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Text: Jacqueline Schmetzer',
-    musicInfo: 'Sanfte Schlafwellen & Frequenzen (KI-unterstützt)',
+    musicInfo: 'Sanfte Schlafwellen und Frequenzen (KI-unterstützt)',
     shopAnchor: '/ruhe-shop#product-fds_selbsthypnose_besserer_tieferer_schlaf',
     landingUrl: '/selbsthypnose',
     landingLabel: 'Zur Selbsthypnose-Themenseite',
@@ -124,7 +124,7 @@ const ALL_SAMPLES: SampleCardData[] = [
   },
   {
     id: 'selbshypnose_mehr_selbsbewusstsein_&_inneres_vertrauen',
-    title: 'Selbsthypnose: Mehr Selbstbewusstsein & Vertrauen',
+    title: 'Selbsthypnose: Mehr Selbstbewusstsein und Vertrauen',
     category: 'selbsthypnose',
     categoryLabel: 'Gezielte Selbsthypnose',
     badge: 'Innere Stärke',
@@ -141,7 +141,7 @@ const ALL_SAMPLES: SampleCardData[] = [
   },
   {
     id: 'selbsthypnose_fokus&konzentration',
-    title: 'Selbsthypnose: Fokus & Absolute Konzentration',
+    title: 'Selbsthypnose: Fokus und Absolute Konzentration',
     category: 'selbsthypnose',
     categoryLabel: 'Gezielte Selbsthypnose',
     badge: 'Flow-Zustand',
@@ -158,10 +158,10 @@ const ALL_SAMPLES: SampleCardData[] = [
   },
   {
     id: 'selbsthypnose_ernaehrung',
-    title: 'Selbsthypnose: Gesunde Ernährung & Lebensstil',
+    title: 'Selbsthypnose: Gesunde Ernährung und Lebensstil',
     category: 'selbsthypnose',
     categoryLabel: 'Gezielte Selbsthypnose',
-    badge: 'Leichtigkeit & Balance',
+    badge: 'Leichtigkeit und Balance',
     duration: '14:07 Min.',
     priceLabel: '1,99 €',
     isFree: false,
@@ -186,7 +186,7 @@ const ALL_SAMPLES: SampleCardData[] = [
     isFree: false,
     cover: '/images/products/cover_schmetterling.jpg',
     shortDesc: 'Eine tröstende Reise über den Wandel des Bewusstseins: Warum der Übergang kein finsterer Abgrund ist, sondern der Flug eines Schmetterlings.',
-    voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Buch & Skript: Jacqueline Schmetzer',
+    voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Buch und Skript: Jacqueline Schmetzer',
     musicInfo: 'Feinsinnige atmosphärische Musikuntermalung (KI-unterstützt)',
     shopAnchor: '/ruhe-shop#product-fds_schmetterling',
     landingUrl: '/hoerbuecher',
@@ -197,20 +197,20 @@ const ALL_SAMPLES: SampleCardData[] = [
     title: 'Mut zum Echtsein | Was steckt hinter einem echten Menschen',
     category: 'hoerbuch',
     categoryLabel: 'Ganzheitliches Hörbuch',
-    badge: 'Authentizität & Werte',
+    badge: 'Authentizität und Werte',
     duration: '58:39 Min.',
     priceLabel: '4,99 €',
     isFree: false,
     cover: '/images/products/cover_mensch_sein.jpg',
     shortDesc: 'Lege die Masken äußerer Erwartungen ab. Lerne, mit deinen eigenen Grenzen und Gefühlen in tiefer Ehrlichkeit und Würde im Einklang zu sein.',
-    voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Buch & Skript: Jacqueline Schmetzer',
+    voiceInfo: 'Echte menschliche Stimme (Lisa Ragusa) • Buch und Skript: Jacqueline Schmetzer',
     musicInfo: 'Feinsinnige atmosphärische Musikuntermalung (KI-unterstützt)',
     shopAnchor: '/ruhe-shop#product-fds_mensch_sein',
     landingUrl: '/hoerbuecher',
     landingLabel: 'Zur Hörbuch-Themenseite'
   },
 
-  // ─── 4. SCHNUPPER- & ENTSPANNUNGSÜBUNGEN ────────────────────────
+  // ─── 4. SCHNUPPER- und ENTSPANNUNGSÜBUNGEN ────────────────────────
   {
     id: 'gefuehrte_atemuebung',
     title: 'Geführte Atemübung',
@@ -274,7 +274,7 @@ export default function SoundSamplesLanding() {
   const schemaJson = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "name": "Kostenlose Klangproben & Hörproben von Flow der Stille",
+    "name": "Kostenlose Klangproben und Hörproben von Flow der Stille",
     "description": "Kostenlose Audio-Klangproben für geführte Meditationen, Selbsthypnosen und Hörbücher von Jacqueline Schmetzer, eingesprochen von Lisa Ragusa.",
     "numberOfItems": ALL_SAMPLES.length,
     "itemListElement": ALL_SAMPLES.map((item, index) => ({
@@ -394,7 +394,7 @@ export default function SoundSamplesLanding() {
         </div>
       </header>
 
-      {/* ─── TRANSPARENZ & HERKUNFTS-HINWEIS (KI vs. MENSCHLICH) ────── */}
+      {/* ─── TRANSPARENZ und HERKUNFTS-HINWEIS (KI vs. MENSCHLICH) ────── */}
       <section className="px-4 sm:px-6 max-w-5xl mx-auto mb-10">
         <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md space-y-6">
           <div className="flex items-center gap-3">
@@ -412,7 +412,7 @@ export default function SoundSamplesLanding() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs leading-relaxed">
-            {/* Box 1: Lisa & Jacqueline */}
+            {/* Box 1: Lisa und Jacqueline */}
             <div className="p-4 rounded-2xl bg-[var(--bg-alt)]/70 border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2 font-semibold text-[var(--text-main)]">
                 <Mic size={16} className="text-[#4F614F] dark:text-[#C9D1C6] shrink-0" />
@@ -456,7 +456,7 @@ export default function SoundSamplesLanding() {
             { id: 'meditation', label: 'Geführte Meditationen', count: ALL_SAMPLES.filter(s => s.category === 'meditation').length },
             { id: 'selbsthypnose', label: 'Selbsthypnosen', count: ALL_SAMPLES.filter(s => s.category === 'selbsthypnose').length },
             { id: 'hoerbuch', label: 'Hörbücher', count: ALL_SAMPLES.filter(s => s.category === 'hoerbuch').length },
-            { id: 'uebung', label: 'Schnupper- & Entspannungsübungen', count: ALL_SAMPLES.filter(s => s.category === 'uebung').length }
+            { id: 'uebung', label: 'Schnupper- und Entspannungsübungen', count: ALL_SAMPLES.filter(s => s.category === 'uebung').length }
           ].map(tab => (
             <button
               key={tab.id}
@@ -597,7 +597,7 @@ export default function SoundSamplesLanding() {
         </div>
       </section>
 
-      {/* ─── HINWEIS ZUR VOLLVERSION & REGISTRIERUNG ─────────────────── */}
+      {/* ─── HINWEIS ZUR VOLLVERSION und REGISTRIERUNG ─────────────────── */}
       <section className="px-4 sm:px-6 max-w-4xl mx-auto mb-16">
         <div className="bg-gradient-to-r from-[#2A3429]/10 via-[var(--bg-card)] to-[#2A3429]/10 border border-[#5F6F5F]/30 rounded-3xl p-6 sm:p-8 text-center space-y-4 shadow-sm">
           <div className="w-12 h-12 rounded-2xl bg-[#4F614F] text-white flex items-center justify-center mx-auto shadow-md">

@@ -47,7 +47,7 @@ export default function Recipes() {
     <div className="space-y-12">
       <SEO title="Ernährung" description="Ernährung und Balance für ein entspanntes Nervensystem." />
       <header className="mb-8">
-        <h1 className="text-4xl font-serif text-[var(--color-accent-primary)] mb-4">Ernährung & Balance</h1>
+        <h1 className="text-4xl font-serif text-[var(--color-accent-primary)] mb-4">Ernährung und Balance</h1>
         <p className="text-[var(--color-text-muted)] max-w-2xl">
           Die Gesundheit deines Darms und die Versorgung mit den richtigen Nährstoffen ist ein entscheidender Faktor 
           dafür, wie gestresst oder entspannt dein Nervensystem auf Reize von außen reagiert.

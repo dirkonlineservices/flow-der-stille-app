@@ -273,7 +273,7 @@ export default function Layout() {
       {/* FOOTER */}
       <SiteFooter isNativeApp={isNativeApp} onLinkClick={handleMenuClick} />
 
-      {/* Slide-Up Menü (Drawer) für Mobil & Desktop "Mehr" */}
+      {/* Slide-Up Menü (Drawer) für Mobil und Desktop "Mehr" */}
       <AnimatePresence>
         {isSlideUpOpen && (
           <div className="fixed inset-0 z-[100] flex items-end justify-center">
@@ -305,7 +305,7 @@ export default function Layout() {
                   </div>
                   <div>
                     <h3 className="text-xl font-serif font-semibold text-[var(--text-main)]">Mehr entdecken</h3>
-                    <p className="text-xs text-[var(--text-muted)]">Alle Bereiche & Einstellungen auf einen Blick</p>
+                    <p className="text-xs text-[var(--text-muted)]">Alle Bereiche und Einstellungen auf einen Blick</p>
                   </div>
                 </div>
                 <button 
@@ -353,10 +353,10 @@ export default function Layout() {
                   </div>
                 </Link>
 
-                {/* Lernen & Wissen */}
+                {/* Lernen und Wissen */}
                 <Link
                   to="/learn"
-                  onClick={() => handleMenuClick('Lernen & Wissen')}
+                  onClick={() => handleMenuClick('Lernen und Wissen')}
                   className="flex items-center gap-4 p-4 rounded-2xl bg-[var(--bg-card)] border border-[var(--border)] hover:border-[var(--accent)] transition-all text-left shadow-xs group"
                 >
                   <div className="w-11 h-11 rounded-xl bg-[var(--bg-alt)] text-[var(--accent)] flex items-center justify-center group-hover:scale-105 transition-transform shrink-0">
@@ -364,7 +364,7 @@ export default function Layout() {
                   </div>
                   <div>
                     <div className="font-semibold text-sm text-[var(--text-main)]">{t('nav.learn')}</div>
-                    <div className="text-xs text-[var(--text-muted)]">Wissen & Meditation</div>
+                    <div className="text-xs text-[var(--text-muted)]">Wissen und Meditation</div>
                   </div>
                 </Link>
 
@@ -383,7 +383,7 @@ export default function Layout() {
                   </div>
                 </Link>
 
-                {/* Klangproben & Hörproben - zur dedizierten Landingpage */}
+                {/* Klangproben und Hörproben - zur dedizierten Landingpage */}
                 {hasHoerproben && (
                   <Link
                     to="/klangproben"
@@ -412,7 +412,7 @@ export default function Layout() {
                     </div>
                     <div>
                       <div className="font-semibold text-sm text-[var(--text-main)]">{t('nav.settings')}</div>
-                      <div className="text-xs text-[var(--text-muted)]">Konto & Benachrichtigungen</div>
+                      <div className="text-xs text-[var(--text-muted)]">Konto und Benachrichtigungen</div>
                     </div>
                   </Link>
                 )}
@@ -450,7 +450,7 @@ export default function Layout() {
                         <span>Admin-Bereich</span>
                         <span className="text-[10px] bg-[#4F614F] text-white px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">Admin</span>
                       </div>
-                      <div className="text-xs text-[#3F4F3F]/80 dark:text-[#8A9A8A]/80">Produkte freischalten & Benutzerrechte verwalten</div>
+                      <div className="text-xs text-[#3F4F3F]/80 dark:text-[#8A9A8A]/80">Produkte freischalten und Benutzerrechte verwalten</div>
                     </div>
                     <div className="text-[#4F614F] dark:text-[#8A9A8A] font-semibold text-xs pr-1">
                       Öffnen →
@@ -485,17 +485,17 @@ export default function Layout() {
                       <LogIn size={22} />
                     </div>
                     <div>
-                      <div className="font-semibold text-sm text-white">Anmelden & Profil</div>
-                      <div className="text-xs text-white/80">Zugang zu exklusiven Inhalten & Empfehlungen</div>
+                      <div className="font-semibold text-sm text-white">Anmelden und Profil</div>
+                      <div className="text-xs text-white/80">Zugang zu exklusiven Inhalten und Empfehlungen</div>
                     </div>
                   </Link>
                 )}
               </div>
 
-              {/* Sektion "RECHTLICHES & SICHERHEIT" */}
+              {/* Sektion "RECHTLICHES und SICHERHEIT" */}
               <div className="border-t border-[var(--border)] pt-5">
                 <h4 className="text-[11px] font-bold tracking-wider uppercase text-[var(--text-muted)] mb-3">
-                  Rechtliches & Sicherheit
+                  Rechtliches und Sicherheit
                 </h4>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <Link
@@ -532,11 +532,11 @@ export default function Layout() {
                   </Link>
                   <Link
                     to="/rechtliches"
-                    onClick={() => handleMenuClick('Rechtliches & KI')}
+                    onClick={() => handleMenuClick('Rechtliches und KI')}
                     className="flex items-center gap-3 p-3 rounded-xl bg-[var(--bg-card)] border border-[var(--border)] hover:bg-[var(--bg-alt)] transition-colors text-xs font-medium text-[var(--text-main)]"
                   >
                     <Scale size={16} className="text-[var(--accent)] shrink-0" />
-                    <span>Rechtliches & KI</span>
+                    <span>Rechtliches und KI</span>
                   </Link>
                 </div>
 

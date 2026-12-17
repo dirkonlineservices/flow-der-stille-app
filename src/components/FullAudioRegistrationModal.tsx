@@ -138,7 +138,7 @@ export default function FullAudioRegistrationModal({
               <span>Bereits registriert? Anmelden</span>
             </button>
 
-            {/* Auswegs-Buttons: Zurück zur Startseite oder auf der Seite bleiben & weiterlesen */}
+            {/* Auswegs-Buttons: Zurück zur Startseite oder auf der Seite bleiben und weiterlesen */}
             <div className="pt-2 flex flex-col sm:flex-row items-center gap-2">
               <button
                 type="button"

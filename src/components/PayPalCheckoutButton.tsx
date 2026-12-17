@@ -208,7 +208,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
 
                   let edgeFunctionSuccess = false;
 
-                  // 3. Supabase Edge Function process-purchase aufrufen (mit guest_email & guest_name)
+                  // 3. Supabase Edge Function process-purchase aufrufen (mit guest_email und guest_name)
                   try {
                     const fnRes = await supabase.functions.invoke('process-purchase', {
                       body: {
@@ -305,7 +305,7 @@ export const PayPalCheckoutButton: React.FC<PayPalCheckoutButtonProps> = ({
 
                   setShowUnlockBanner(true);
                   if (!currentUserId) {
-                    // Gastkauf: Nach kurzer Bestätigung zur Dankeseite leiten (mit Sofort-Hören & Magic Link Hinweis)
+                    // Gastkauf: Nach kurzer Bestätigung zur Dankeseite leiten (mit Sofort-Hören und Magic Link Hinweis)
                     setTimeout(() => {
                       setShowUnlockBanner(false);
                       onSuccess();

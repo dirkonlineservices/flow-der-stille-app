@@ -158,7 +158,7 @@ export async function submitProductReview(
     console.error('Error submitting review to Supabase:', err);
   }
 
-  // 2. E-Mail-Benachrichtigung an Dirk & Team senden
+  // 2. E-Mail-Benachrichtigung an Dirk und Team senden
   try {
     const isCritical = sterne <= 2;
     const title = produktTitel || produktId;

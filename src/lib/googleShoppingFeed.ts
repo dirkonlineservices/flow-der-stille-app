@@ -2,7 +2,7 @@
  * googleShoppingFeed.ts
  *
  * Generiert den offiziellen Google Shopping / Google Merchant Center Feed (XML / RSS 2.0)
- * sowie Schema.org Product & Offer Datenstrukturen für Google Search & KI-Modelle.
+ * sowie Schema.org Product und Offer Datenstrukturen für Google Search und KI-Modelle.
  */
 
 import { DEFAULT_PRODUCTS, ProductData, getProductCoverImage } from './offlineProductsService';
@@ -45,13 +45,13 @@ function getGoogleCategory(prod: ProductData): string {
 function getProductType(prod: ProductData): string {
   const kat = (prod.kategorie || '').trim();
   if (kat.toLowerCase().includes('hörbuch')) {
-    return 'Hörbuch > Achtsamkeit & Persönlichkeitsentwicklung';
+    return 'Hörbuch > Achtsamkeit und Persönlichkeitsentwicklung';
   }
   if (kat.toLowerCase().includes('hypnose')) {
-    return 'Selbsthypnose > Mentales Training & Schlaf';
+    return 'Selbsthypnose > Mentales Training und Schlaf';
   }
   if (kat.toLowerCase().includes('meditation')) {
-    return 'Geführte Meditation > Vagusnerv & Innere Ruhe';
+    return 'Geführte Meditation > Vagusnerv und Innere Ruhe';
   }
   return 'Achtsamkeitsübung > Entspannung';
 }
@@ -129,7 +129,7 @@ export function generateGoogleShoppingXml(products: ProductData[] = DEFAULT_PROD
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
   <channel>
-    <title>Flow der Stille – Onlineshop für Hörbücher, geführte Meditationen &amp; Selbsthypnosen</title>
+    <title>Flow der Stille – Onlineshop für Hörbücher, geführte Meditationen und Selbsthypnosen</title>
     <link>${SITE_URL}</link>
     <description>Entdecke geführte Meditationen, Hörbücher und gezielte Selbsthypnosen für innere Ruhe, Vagusnerv-Entspannung und Achtsamkeit ohne monatliches Abo.</description>
 ${itemsXml}

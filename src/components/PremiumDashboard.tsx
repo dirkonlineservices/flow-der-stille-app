@@ -279,7 +279,7 @@ export default function PremiumShopDashboard() {
       let gekaufteSet: Set<string> = new Set();
       let userIsVip = false;
 
-      // Offline gespeicherte Käufe hinzunehmen (für Flugmodus & Web-Offline)
+      // Offline gespeicherte Käufe hinzunehmen (für Flugmodus und Web-Offline)
       const offlineIds = offlineManager.getPurchasedProducts();
       offlineIds.forEach((offId) => {
         gekaufteSet.add(offId);
@@ -792,7 +792,7 @@ export default function PremiumShopDashboard() {
                             }}
                             className="px-3 py-1.5 bg-[var(--bg-card)] border border-[var(--border)] hover:bg-[var(--bg-main)] text-xs font-semibold rounded-lg text-[var(--text-main)] transition-all cursor-pointer"
                           >
-                            Details & Player
+                            Details und Player
                           </button>
                         </div>
                       </div>
@@ -920,7 +920,7 @@ export default function PremiumShopDashboard() {
           return (
             <div key={produkt.id} id={`product-${produkt.id}`} className={`bg-[var(--bg-card)] border-2 ${hatZugriff && !istKostenlos ? 'border-[#3F4F3F]/40 dark:border-[#4F614F]/50 shadow-emerald-700/5' : 'border-[var(--border)]'} rounded-2xl overflow-hidden transition hover:shadow-lg`}>
               
-              {/* Einklapp-Leiste oben für aufgeklappte Produkte mit sattem Kontrast & weißer Schrift */}
+              {/* Einklapp-Leiste oben für aufgeklappte Produkte mit sattem Kontrast und weißer Schrift */}
               {hatZugriff && !istKostenlos && (
                 <button
                   onClick={() => toggleProductExpand(produkt.id)}
@@ -1096,7 +1096,7 @@ export default function PremiumShopDashboard() {
                       </p>
                     </div>
 
-                    {/* Direkter Klick auf Hörseite & Anleitung mit sofortigem Autoplay */}
+                    {/* Direkter Klick auf Hörseite und Anleitung mit sofortigem Autoplay */}
                     {!hatZugriff && (
                       <div className="mt-3.5 pt-1">
                         {produkt.kategorie?.toLowerCase().includes('hörbuch') || produkt.titel?.toLowerCase().includes('schmetterling') || produkt.titel?.toLowerCase().includes('seele') || produkt.titel?.toLowerCase().includes('wind') || produkt.titel?.toLowerCase().includes('echtsein') || produkt.id?.includes('mensch') ? (
@@ -1608,7 +1608,7 @@ function GooglePlayCheckoutButton({ produkt, user, setShowUnlockBanner, onSucces
         </span>
       </div>
 
-      {/* 🔄 Apple App Store & Google Play: Käufe wiederherstellen Button */}
+      {/* 🔄 Apple App Store und Google Play: Käufe wiederherstellen Button */}
       <button
         type="button"
         onClick={handleRestore}

@@ -132,11 +132,11 @@ export default function NewsletterConfirmation() {
                 </h2>
                 <div className="flex items-start gap-3 text-sm text-[var(--color-text-main,var(--text-main,#3D3B35))]">
                   <Heart size={18} className="text-[var(--color-accent-primary,var(--accent,#8A9A8A))] shrink-0 mt-0.5" />
-                  <span>Achtsamkeitsimpulse & Atemübungen zur Beruhigung deines Nervensystems.</span>
+                  <span>Achtsamkeitsimpulse und Atemübungen zur Beruhigung deines Nervensystems.</span>
                 </div>
                 <div className="flex items-start gap-3 text-sm text-[var(--color-text-main,var(--text-main,#3D3B35))]">
                   <Mail size={18} className="text-[var(--color-accent-primary,var(--accent,#8A9A8A))] shrink-0 mt-0.5" />
-                  <span>Monatliche Inspirationen & Ankündigungen für exklusive Inhalte.</span>
+                  <span>Monatliche Inspirationen und Ankündigungen für exklusive Inhalte.</span>
                 </div>
                 <div className="flex items-start gap-3 text-sm text-[var(--color-text-main,var(--text-main,#3D3B35))]">
                   <ShieldCheck size={18} className="text-[var(--color-accent-primary,var(--accent,#8A9A8A))] shrink-0 mt-0.5" />

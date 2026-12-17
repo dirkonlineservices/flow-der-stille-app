@@ -14,7 +14,7 @@ function getPasswordStrength(pwd: string): { score: number; label: string; color
   if (/[0-9]/.test(pwd) || /[^A-Za-z0-9]/.test(pwd)) score += 1;
 
   if (score <= 1) return { score, label: 'Schwach (mind. 6 Zeichen)', color: 'bg-red-500', width: '25%' };
-  if (score === 2) return { score, label: 'Mäßig (Tipp: Großbuchstaben & Zahlen)', color: 'bg-[#5F6F5F]', width: '50%' };
+  if (score === 2) return { score, label: 'Mäßig (Tipp: Großbuchstaben und Zahlen)', color: 'bg-[#5F6F5F]', width: '50%' };
   if (score === 3) return { score, label: 'Gut', color: 'bg-[#4F614F]', width: '75%' };
   return { score, label: 'Sehr stark', color: 'bg-[#3F4F3F]', width: '100%' };
 }
@@ -93,7 +93,7 @@ export default function ResetPassword() {
     checkRecoverySession();
   }, [searchParams]);
 
-  // 2. Neues Passwort speichern & mit der Datenbank abgleichen
+  // 2. Neues Passwort speichern und mit der Datenbank abgleichen
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');

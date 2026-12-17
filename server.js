@@ -115,10 +115,10 @@ M\xF6chtest du selbst h\xF6ren, wie sich das anf\xFChlt? Unsere [Meditation zur 
   },
   {
     slug: "trauerbegleitung-trauerbewaeltigung-hoerbuch-seele-wind",
-    title: "Trauerbegleitung & Trauerbew\xE4ltigung: Wie ein achtsames H\xF6rbuch mit gef\xFChrter Meditation hilft, Verlust zu verarbeiten",
+    title: "Trauerbegleitung und Trauerbew\xE4ltigung: Wie ein achtsames H\xF6rbuch mit gef\xFChrter Meditation hilft, Verlust zu verarbeiten",
     date: "2026-09-29",
     excerpt: "Wie geht man mit tiefem Verlust, Schmerz und Trauer um? Erfahre, warum achtsame Trauerbegleitung ohne Ratgeber-Floskeln heilt, wie eine gef\xFChrte Meditation das \xFCberlastete Nervensystem entlastet und wie das neue H\xF6rbuch \u201EWo die Seele den Wind ber\xFChrt\u201C einen sicheren Hafen zum Loslassen schenkt.",
-    category: "Trauerbegleitung & Achtsamkeit",
+    category: "Trauerbegleitung und Achtsamkeit",
     readTime: "8 Min.",
     heroImage: "/images/products/cover_seele_wind.jpg",
     heroImageAlt: "Cover des H\xF6rbuchs \u201EWo die Seele den Wind ber\xFChrt\u201C mit gef\xFChrter Meditation zur Trauerbew\xE4ltigung",
@@ -126,8 +126,8 @@ M\xF6chtest du selbst h\xF6ren, wie sich das anf\xFChlt? Unsere [Meditation zur 
     relatedProduct: {
       type: "audiobook",
       title: "Wo die Seele den Wind ber\xFChrt",
-      subtitle: "Teil 2 der Schmetterlings-Reihe \u2022 Jacqueline & Lisa",
-      badge: "H\xF6rbuch & gef\xFChrte Meditation",
+      subtitle: "Teil 2 der Schmetterlings-Reihe \u2022 Jacqueline und Lisa",
+      badge: "H\xF6rbuch und gef\xFChrte Meditation",
       priceFormatted: "4,99\xA0\u20AC",
       coverUrl: "/images/products/cover_seele_wind.jpg",
       description: "Ein gesch\xFCtzter Raum bei Verlust, Schmerz und Neuanfang. Text von Jacqueline, gesprochen mit tiefer Herzensw\xE4rme von Lisa \u2013 inklusive beruhigender Trauermeditation und \xFCber 8 Minuten kostenloser H\xF6rprobe.",
@@ -136,7 +136,7 @@ M\xF6chtest du selbst h\xF6ren, wie sich das anf\xFChlt? Unsere [Meditation zur 
       expressCtaLabel: "Express-Kauf mit Magic Link (4,99\xA0\u20AC)",
       expressCtaLink: "/ruhe-shop#product-wo_die_seele_den_wind_beruehrt"
     },
-    content: `# Trauerbegleitung & Trauerbew\xE4ltigung: Wie ein achtsames H\xF6rbuch mit gef\xFChrter Meditation hilft, Verlust zu verarbeiten
+    content: `# Trauerbegleitung und Trauerbew\xE4ltigung: Wie ein achtsames H\xF6rbuch mit gef\xFChrter Meditation hilft, Verlust zu verarbeiten
 
 Der Verlust eines geliebten Menschen, eines treuen Tieres oder eines vertrauten Lebensabschnitts rei\xDFt eine L\xFCcke, f\xFCr die es in unserer schnelllebigen Leistungsgesellschaft oft keinen Platz gibt. W\xE4hrend das Umfeld nach wenigen Wochen erwartet, dass man wieder \u201Efunktioniert\u201C und zum Alltag zur\xFCckkehrt, beginnt im Inneren erst der eigentliche, stille Sturm.
 
@@ -160,7 +160,7 @@ Achtsame **Trauerbegleitung** versucht nicht, diese Wellen zu gl\xE4tten oder we
 
 ---
 
-## 2. Warum auditive Begleitung (H\xF6rbuch & Meditation) bei Trauer so tief wirkt
+## 2. Warum auditive Begleitung (H\xF6rbuch und Meditation) bei Trauer so tief wirkt
 
 Trauernde leiden h\xE4ufig unter einer massiven kognitiven Ersch\xF6pfung \u2013 dem sogenannten \u201EGrief Brain\u201C (Trauergehirn):
 1. **Lesen f\xE4llt oft zu schwer:** Die Konzentration reicht selten aus, um dicke Ratgeberb\xFCcher zu studieren. Die Augen wandern \xFCber die Zeilen, ohne dass der Inhalt im Ged\xE4chtnis bleibt.
@@ -195,7 +195,7 @@ Wir haben dieses H\xF6rbuch nicht geschaffen, um schnelle L\xF6sungen zu verspre
 
 ---
 
-## 5. H\xE4ufige Fragen zu Trauerbegleitung & H\xF6rb\xFCchern (FAQ)
+## 5. H\xE4ufige Fragen zu Trauerbegleitung und H\xF6rb\xFCchern (FAQ)
 
 ### Kann ein H\xF6rbuch professionelle Trauerbegleitung oder Therapie ersetzen?
 Nein. Ein achtsames H\xF6rbuch mit gef\xFChrter Meditation ist eine wertvolle, niedrigschwellige Selbsthilfe- und Entlastungsquelle f\xFCr den Alltag. Bei anhaltender schwerer Depression oder traumatischen Verlusten sollte immer eine professionelle psychotherapeutische oder \xE4rztliche Begleitung in Anspruch genommen werden.
@@ -225,10 +225,10 @@ Wenn du nach einer sanften, verl\xE4sslichen Begleitung suchst, die dich an die 
   },
   {
     slug: "selbsthypnose-wirkung-anwendung-qualitaetsanspruch",
-    title: "Selbsthypnose: Wirkung, richtige Anwendung & warum Text- und Stimmqualit\xE4t den Unterschied machen",
+    title: "Selbsthypnose: Wirkung, richtige Anwendung und warum Text- und Stimmqualit\xE4t den Unterschied machen",
     date: "2026-09-24",
     excerpt: "Warum braucht man Selbsthypnose, wie wendet man sie richtig an und woran erkennt man erstklassige Werke? Erfahre, wie handgeschriebene Texte von Jacqueline und die einf\xFChlsame Stimme von Lisa dein Nervensystem nachhaltig neu ausrichten.",
-    category: "Selbsthypnose & Wissenschaft",
+    category: "Selbsthypnose und Wissenschaft",
     readTime: "9 Min.",
     heroImage: "/images/products/cover_loslassen.jpg",
     heroImageAlt: "Cover der gef\xFChrten Selbsthypnose zum Loslassen",
@@ -236,17 +236,17 @@ Wenn du nach einer sanften, verl\xE4sslichen Begleitung suchst, die dich an die 
     relatedProduct: {
       type: "session",
       title: "Selbsthypnose: Altes loslassen",
-      subtitle: "Tiefenentspannung & Neuausrichtung f\xFCr deinen Geist",
+      subtitle: "Tiefenentspannung und Neuausrichtung f\xFCr deinen Geist",
       badge: "Gef\xFChrte Selbsthypnose",
       priceFormatted: "1,99\xA0\u20AC",
       coverUrl: "/images/products/cover_loslassen.jpg",
-      description: "Handgeschriebener Text von Jacqueline, mit echter menschlicher Herzensw\xE4rme gesprochen von Lisa. Ohne Abo, dauerhafter Zugang im Web-Player & in der Android App.",
+      description: "Handgeschriebener Text von Jacqueline, mit echter menschlicher Herzensw\xE4rme gesprochen von Lisa. Ohne Abo, dauerhafter Zugang im Web-Player und in der Android App.",
       primaryCtaLabel: "Selbsthypnose im Ruhe-Shop anh\xF6ren",
       primaryCtaLink: "/ruhe-shop#product-selbsthypnose_loslassen",
       expressCtaLabel: "Express-Kauf mit Magic Link (1,99\xA0\u20AC)",
       expressCtaLink: "/ruhe-shop#product-selbsthypnose_loslassen"
     },
-    content: `# Selbsthypnose: Wirkung, richtige Anwendung & warum Text- und Stimmqualit\xE4t den Unterschied machen
+    content: `# Selbsthypnose: Wirkung, richtige Anwendung und warum Text- und Stimmqualit\xE4t den Unterschied machen
 
 In unserer hektischen, von Reiz\xFCberflutung gepr\xE4gten Welt sto\xDFen rein verstandesm\xE4\xDFige L\xF6sungsans\xE4tze oft an ihre Grenzen. Vielleicht kennst du das: Du wei\xDFt genau, dass du ruhig bleiben solltest, doch dein Herz rast. Du m\xF6chtest einschlafen, doch deine Gedanken kreisen unaufh\xF6rlich. Oder du nimmst dir vor, ges\xFCnder zu leben, doch automatisierte Verhaltensmuster \xFCbernehmen die Kontrolle.
 
@@ -305,7 +305,7 @@ Das Gehirn lernt durch Wiederholung. H\xF6re deine gew\xE4hlte Selbsthypnose \xF
 
 ---
 
-## 4. Worauf sollte man unbedingt achten? (Sicherheit & Hinweise)
+## 4. Worauf sollte man unbedingt achten? (Sicherheit und Hinweise)
 
 Selbsthypnose ist eine sichere und sanfte Methode der mentalen Selbstf\xFCrsorge. Dennoch gibt es unverzichtbare Verhaltensregeln:
 
@@ -334,7 +334,7 @@ Die Musik darf niemals den Text \xFCbert\xF6nen oder kitschig wirken. Sie muss i
 ### 4. Keine rei\xDFerischen Heilversprechen
 Seri\xF6se Selbsthypnosen versprechen keine "Wunder \xFCber Nacht". Sie arbeiten respektvoll mit deinen eigenen Ressourcen und erm\xE4chtigen dich dazu, aus deiner eigenen Kraft heraus zu heilen und zu wachsen.
 
-### 5. Transparenz & keine Abo-Fallen
+### 5. Transparenz und keine Abo-Fallen
 Erstklassige Werke m\xFCssen nicht unbezahlbar sein. Wir glauben fest daran, dass mentale Gesundheit kein Luxusgut sein darf.
 
 ---
@@ -353,19 +353,19 @@ Probiere es heute Abend selbst aus, lass den Tag los und schenke deinem Geist di
   },
   {
     slug: "warum-flow-der-stille-kostenlose-meditation-ohne-abo",
-    title: "Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose & unsere Vision ohne Abo-Fallen",
+    title: "Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose und unsere Vision ohne Abo-Fallen",
     date: "2026-09-20",
     excerpt: "Warum wir Flow der Stille gegr\xFCndet haben: Kostenlose Meditationen und Selbsthypnosen f\xFCr alle, bewusster Verzicht auf teure Monats-Abos und wie wir mit Herzblut und KI-Unterst\xFCtzung faire Entspannung schaffen.",
     category: "Herzensprojekt",
     readTime: "7 Min.",
     heroImage: "/images/products/cover_innere_ruhe.jpg",
-    heroImageAlt: "Flow der Stille \u2013 Meditation & Selbsthypnose ohne Abo",
+    heroImageAlt: "Flow der Stille \u2013 Meditation und Selbsthypnose ohne Abo",
     heroImageAiGenerated: true,
     relatedProduct: {
       type: "shop",
       title: "Der Ruhe-Shop von Flow der Stille",
       subtitle: "Einmalkauf ab 1,99\xA0\u20AC \u2022 Garantiert kein Abo",
-      badge: "Faire Meditation & Selbsthypnose",
+      badge: "Faire Meditation und Selbsthypnose",
       priceFormatted: "ab 1,99\xA0\u20AC",
       coverUrl: "/images/products/cover_innere_ruhe.jpg",
       description: "Entdecke unsere wachsende Sammlung an handgeschriebenen Selbsthypnosen, Meditationen und ganzheitlichen H\xF6rb\xFCchern. Sofortige Freischaltung ohne H\xFCrden.",
@@ -374,7 +374,7 @@ Probiere es heute Abend selbst aus, lass den Tag los und schenke deinem Geist di
       expressCtaLabel: "Kostenlose \xDCbungen testen",
       expressCtaLink: "/uebungen"
     },
-    content: `# Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose & unsere Vision ohne Abo-Fallen
+    content: `# Warum Flow der Stille? Kostenlose Meditation, Selbsthypnose und unsere Vision ohne Abo-Fallen
 
 In einer Welt, die immer schneller, lauter und fordernder wird, ist innere Ruhe zu einem seltenen Gut geworden. Fast jeder Mensch kennt Momente von Ersch\xF6pfung, innerer Getriebenheit, Schlafproblemen oder emotionalen Krisen. Doch wer heute nach gef\xFChrten Meditationen oder mentaler Unterst\xFCtzung sucht, st\xF6\xDFt fast immer auf dieselben H\xFCrden: **teure Monats-Abos, aggressive Werbeunterbrechungen mitten in der Entspannung und unpers\xF6nliche Gro\xDFplattformen**.
 
@@ -394,16 +394,16 @@ Hinter Flow der Stille steht kein anonymer Konzern oder Investor, sondern drei M
 
 ---
 
-## Unser oberstes Ziel: Kostenlose Meditation & Selbsthypnose als sofortige Hilfe
+## Unser oberstes Ziel: Kostenlose Meditation und Selbsthypnose als sofortige Hilfe
 
 Wenn jemand unter akutem Stress steht, nachts nicht einschlafen kann, mit Panikgef\xFChlen k\xE4mpft oder Trauer durchlebt, darf Hilfe nicht an einer Paywall oder Kreditkartenabfrage scheitern.
 
 Deshalb ist unser Versprechen unumst\xF6\xDFlich: **Kernelemente unserer Plattform sind und bleiben 100 % kostenlos zug\xE4nglich.**
 
 * **[Kostenlose Meditationen](/meditation):** Unsere gef\xFChrte *Meditation zur Herz\xF6ffnung* (\xFCber 16 Minuten) steht jedem Menschen sofort und ohne H\xFCrden offen.
-* **[Kostenlose Selbsthypnose & Einschlafhilfe](/selbsthypnose):** Bewusste Trance-Impulse, um das vegetative Nervensystem herunterzufahren und erholsamen Tiefschlaf zu finden.
-* **[Kostenlose Klang- & H\xF6rproben](/hoerproben):** Zu jedem Audioangebot kannst du vorab ausf\xFChrlich und ungest\xF6rt reinh\xF6ren.
-* **[Atem\xFCbungen & Vagusnerv-Praxis](/uebungen):** Wissenschaftlich erprobte Techniken wie die *4-7-8 Atmung*, *Box-Atmung* und *Progressive Muskelentspannung (PMR)* stehen dir jederzeit zur Verf\xFCgung.
+* **[Kostenlose Selbsthypnose und Einschlafhilfe](/selbsthypnose):** Bewusste Trance-Impulse, um das vegetative Nervensystem herunterzufahren und erholsamen Tiefschlaf zu finden.
+* **[Kostenlose Klang- und H\xF6rproben](/hoerproben):** Zu jedem Audioangebot kannst du vorab ausf\xFChrlich und ungest\xF6rt reinh\xF6ren.
+* **[Atem\xFCbungen und Vagusnerv-Praxis](/uebungen):** Wissenschaftlich erprobte Techniken wie die *4-7-8 Atmung*, *Box-Atmung* und *Progressive Muskelentspannung (PMR)* stehen dir jederzeit zur Verf\xFCgung.
 
 Wir m\xF6chten Menschen genau in den Lebensphasen abholen, in denen sie Beistand und Erdung am dringendsten brauchen.
 
@@ -429,9 +429,9 @@ Uns ist absolute Ehrlichkeit gegen\xFCber unserer Community wichtig: Wie schaffe
 
 Die Antwort lautet: **Smarter, transparenter Technologie-Einsatz.**
 
-* **Texte & Skripte:** Sind zu 100 % Originalwerke, von Jacqueline pers\xF6nlich von Hand geschrieben und fundiert recherchiert.
+* **Texte und Skripte:** Sind zu 100 % Originalwerke, von Jacqueline pers\xF6nlich von Hand geschrieben und fundiert recherchiert.
 * **Sprecherstimme:** Wird von Lisa mit echter menschlicher Herzensw\xE4rme eingesprochen \u2013 keine gef\xFChllose Roboterstimme.
-* **Klangwelten & App-Entwicklung:** Wir nutzen moderne KI-gest\xFCtzte Tools gezielt, um beruhigende Hintergrundfrequenzen, meditative Klangteppiche und Softwarearchitekturen effizient zu realisieren.
+* **Klangwelten und App-Entwicklung:** Wir nutzen moderne KI-gest\xFCtzte Tools gezielt, um beruhigende Hintergrundfrequenzen, meditative Klangteppiche und Softwarearchitekturen effizient zu realisieren.
 
 Dadurch sparen wir astronomische Fremdkosten ein. Und anstatt diesen Vorteil als Gewinn einzustreichen, geben wir ihn eins zu eins an dich weiter: in Form von extrem g\xFCnstigen Preisen und kostenlosen Angeboten f\xFCr alle.
 
@@ -472,7 +472,7 @@ Danke, dass du Teil unserer Reise bist. M\xF6gest du in deinem Alltag immer wied
       badge: "Achtsame Herzmeditation",
       priceFormatted: "1,99\xA0\u20AC",
       coverUrl: "/images/products/cover_herzkompass.jpg",
-      description: "Bringe Herzschlag, Nervensystem und Geist in wohltuende Harmonie. Dauerhafter Zugang zum Streaming im Web-Player & in der Android App.",
+      description: "Bringe Herzschlag, Nervensystem und Geist in wohltuende Harmonie. Dauerhafter Zugang zum Streaming im Web-Player und in der Android App.",
       primaryCtaLabel: "Herzkompass im Ruhe-Shop",
       primaryCtaLink: "/ruhe-shop#product-herzkompass",
       expressCtaLabel: "Express-Kauf mit Magic Link (1,99\xA0\u20AC)",
@@ -506,12 +506,12 @@ Sp\xFCre nach wenigen Minuten, wie sich innere Weite und Ruhe ausbreiten. Beglei
     category: "Achtsamkeit",
     readTime: "6 Min.",
     heroImage: "/images/products/cover_schlaf.jpg",
-    heroImageAlt: "Selbsthypnose f\xFCr erholsamen Schlaf & innere Ruhe",
+    heroImageAlt: "Selbsthypnose f\xFCr erholsamen Schlaf und innere Ruhe",
     heroImageAiGenerated: true,
     relatedProduct: {
       type: "session",
-      title: "Selbsthypnose: Tiefer Schlaf & Gedankenstille",
-      subtitle: "Gedankenkarussell stoppen & friedvoll einschlafen",
+      title: "Selbsthypnose: Tiefer Schlaf und Gedankenstille",
+      subtitle: "Gedankenkarussell stoppen und friedvoll einschlafen",
       badge: "Gef\xFChrte Selbsthypnose",
       priceFormatted: "1,99\xA0\u20AC",
       coverUrl: "/images/products/cover_schlaf.jpg",
@@ -540,16 +540,16 @@ Stille ist kein Zustand, den man k\xFCnstlich erzwingen muss \u2013 sie ist bere
     title: "Den Parasympathikus im Alltag aktivieren",
     date: "2026-07-01",
     excerpt: "Erfahren Sie, wie Sie durch gezielte Atemtechniken Ihr Nervensystem beruhigen und tiefen Stress abbauen k\xF6nnen.",
-    category: "Wissenschaft & Praxis",
+    category: "Wissenschaft und Praxis",
     readTime: "4 Min.",
     heroImage: "/images/products/cover_atemarbeit.jpg",
-    heroImageAlt: "Atemarbeit & Vagusnerv-Entspannung",
+    heroImageAlt: "Atemarbeit und Vagusnerv-Entspannung",
     heroImageAiGenerated: true,
     relatedProduct: {
       type: "session",
-      title: "Selbsthypnose: Atem & Vagusnerv-Entlastung",
+      title: "Selbsthypnose: Atem und Vagusnerv-Entlastung",
       subtitle: "Den inneren Ruhenerv sofort aktivieren",
-      badge: "Atem & Selbsthypnose",
+      badge: "Atem und Selbsthypnose",
       priceFormatted: "1,99\xA0\u20AC",
       coverUrl: "/images/products/cover_atemarbeit.jpg",
       description: "Schalte in wenigen Minuten von Dauerstress auf k\xF6rperliche Regeneration und tiefe Gelassenheit um.",
@@ -573,7 +573,7 @@ Wenn du doppelt so lange ausatmest wie du einatmest, sinkt die Herzfrequenz und 
 - Atme 4 Sekunden lang sanft durch die Nase ein.
 - Atme 8 Sekunden lang langsam und kontrolliert durch leicht ge\xF6ffnete Lippen aus.
 
-Wiederhole diesen Zyklus 5-mal. Mehr praktische Anleitungen findest du in unserem Bereich f\xFCr [Atem\xFCbungen & Praxis](/uebungen).`
+Wiederhole diesen Zyklus 5-mal. Mehr praktische Anleitungen findest du in unserem Bereich f\xFCr [Atem\xFCbungen und Praxis](/uebungen).`
   }
 ];
 

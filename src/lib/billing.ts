@@ -155,7 +155,7 @@ export const BillingService = {
   isIOS: isIOSApp,
   getStoreName,
 
-  // 1. Einmalige globale Registrierung der Produkte & Event Listener
+  // 1. Einmalige globale Registrierung der Produkte und Event Listener
   registerAllProducts: (products: any[], onSuccessGlobal?: (transaction?: any) => Promise<any> | any) => {
     try {
       const CdvPurchase = (window as any).CdvPurchase;

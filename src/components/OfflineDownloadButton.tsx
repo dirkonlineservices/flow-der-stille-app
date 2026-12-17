@@ -16,7 +16,7 @@ interface Props {
   /** Nur für öffentliche Hörproben: direkte Adresse. Für Vollversionen weglassen. */
   audioUrl?: string;
   title: string;
-  /** Variante: 'button' (mit Text & Icon) oder 'icon' (kompakt) */
+  /** Variante: 'button' (mit Text und Icon) oder 'icon' (kompakt) */
   variant?: 'button' | 'icon' | 'badge';
   /** Nach erfolgreichem Download Callback */
   onStatusChange?: (isOffline: boolean) => void;
@@ -139,7 +139,7 @@ export function OfflineDownloadButton({
     );
   }
 
-  // 2. Button-Variante mit voller Beschreibung & Sicherheits-Hinweis
+  // 2. Button-Variante mit voller Beschreibung und Sicherheits-Hinweis
   return (
     <div className="w-full mt-3">
       {isDownloading ? (

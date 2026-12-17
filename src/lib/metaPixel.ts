@@ -1,11 +1,11 @@
 /**
- * metaPixel.ts – DSGVO-konforme Integration des Meta Pixels (Facebook & Instagram)
+ * metaPixel.ts – DSGVO-konforme Integration des Meta Pixels (Facebook und Instagram)
  * Pixel-ID: 1065633849494606 (DS Online Services / Flow der Stille)
  *
  * Features:
  * - Strenges Opt-in: Startet NUR nach Nutzerzustimmung (Consent Mode).
  * - Multi-Plattform-Erkennung: Sendet bei JEDEM Event mit, ob es aus der 'app' (Android) oder vom 'web' kam.
- * - UTM- & Facebook-Click-Tracking: Speichert utm_source, utm_campaign und fbclid.
+ * - UTM- und Facebook-Click-Tracking: Speichert utm_source, utm_campaign und fbclid.
  * - Advanced Matching: Übergibt gehashte Nutzerdaten (E-Mail, Vorname) für 95%+ Kampagnen-Zuordnung.
  */
 
@@ -42,7 +42,7 @@ export function getPlatformType(): 'app' | 'web' {
 }
 
 /**
- * Speichert & liest Kampagnen-Parameter (utm_source, utm_campaign, fbclid)
+ * Speichert und liest Kampagnen-Parameter (utm_source, utm_campaign, fbclid)
  */
 export function captureTrafficSource(): Record<string, string> {
   if (typeof window === 'undefined') return {};
@@ -183,7 +183,7 @@ export function trackMetaPageView(): void {
 export function trackMetaRegistration(params?: { method?: string; email?: string; firstName?: string; userId?: string }): boolean {
   if (typeof window === 'undefined' || !isInitialized || !window.fbq) return false;
 
-  // Pro Konto nur EINMAL melden (E-Mail-Registrierung + spätere Bestätigung, Social Login, Web & App)
+  // Pro Konto nur EINMAL melden (E-Mail-Registrierung + spätere Bestätigung, Social Login, Web und App)
   const dedupeKey = params?.userId ? `fds_meta_registration_${params.userId}` : '';
   try {
     if (dedupeKey && localStorage.getItem(dedupeKey)) return false;
@@ -292,7 +292,7 @@ export function trackMetaViewContent(params: {
   window.fbq('track', 'ViewContent', {
     content_name: params.content_name,
     content_ids: params.content_ids || [],
-    content_category: params.content_category || 'Meditation & Hörbuch',
+    content_category: params.content_category || 'Meditation und Hörbuch',
     value: params.value || 0,
     currency: params.currency || 'EUR',
     platform, // 'app' oder 'web'

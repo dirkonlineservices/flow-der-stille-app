@@ -7,7 +7,7 @@ export interface Task {
 
 export const progressiveTasks: Task[] = [
   // ============================================================================
-  // PHASE 1: FUNDAMENT DER RUHE & WAHRNEHMUNG (Woche 1 – 13)
+  // PHASE 1: FUNDAMENT DER RUHE und WAHRNEHMUNG (Woche 1 – 13)
   // ============================================================================
   {
     id: 0,
@@ -141,7 +141,7 @@ export const progressiveTasks: Task[] = [
   },
 
   // ============================================================================
-  // PHASE 2: EMOTIONALE BALANCE & LOSLASSEN (Woche 14 – 26)
+  // PHASE 2: EMOTIONALE BALANCE und LOSLASSEN (Woche 14 – 26)
   // ============================================================================
   {
     id: 13,
@@ -245,7 +245,7 @@ export const progressiveTasks: Task[] = [
   },
   {
     id: 23,
-    title: "Akzeptanz des Wetters & der Umstände",
+    title: "Akzeptanz des Wetters und der Umstände",
     description: "Übe dich im Nicht-Bewerten von äußeren Bedingungen (Regen, Kälte, Stau).",
     tips: [
       "Verzichte eine Woche lang auf Klagen über das Wetter oder Hindernisse.",
@@ -275,7 +275,7 @@ export const progressiveTasks: Task[] = [
   },
 
   // ============================================================================
-  // PHASE 3: TIEFE VERBINDUNG & ACHTSAMKEIT IM ALLTAG (Woche 27 – 39)
+  // PHASE 3: TIEFE VERBINDUNG und ACHTSAMKEIT IM ALLTAG (Woche 27 – 39)
   // ============================================================================
   {
     id: 26,
@@ -289,7 +289,7 @@ export const progressiveTasks: Task[] = [
   },
   {
     id: 27,
-    title: "Waldbaden & Naturverbindung",
+    title: "Waldbaden und Naturverbindung",
     description: "Tauche mit allen Sinnen in die beruhigende Atmosphäre von Bäumen und Pflanzen ein.",
     tips: [
       "Spaziere für 20 Minuten im Wald oder Park – ohne Musik und ohne Kopfhörer.",
@@ -379,7 +379,7 @@ export const progressiveTasks: Task[] = [
   },
   {
     id: 36,
-    title: "Berührung & Hautkontakt",
+    title: "Berührung und Hautkontakt",
     description: "Schenke deinen Berührungen – ob bei dir selbst, Partnern oder Haustieren – volle Präsenz.",
     tips: [
       "Creme deine Hände oder dein Gesicht langsam und mit liebevoller Aufmerksamkeit ein.",
@@ -409,7 +409,7 @@ export const progressiveTasks: Task[] = [
   },
 
   // ============================================================================
-  // PHASE 4: MEISTERSCHAFT & FLOW DER STILLE (Woche 40 – 52)
+  // PHASE 4: MEISTERSCHAFT und FLOW DER STILLE (Woche 40 – 52)
   // ============================================================================
   {
     id: 39,
@@ -463,7 +463,7 @@ export const progressiveTasks: Task[] = [
   },
   {
     id: 44,
-    title: "Licht- & Schatten-Wahrnehmung",
+    title: "Licht- und Schatten-Wahrnehmung",
     description: "Beobachte das faszinierende Spiel von Licht, Schatten und Farben um dich herum.",
     tips: [
       "Achte darauf, wie das Sonnenlicht durch Fenster oder Baumkronen fällt.",
@@ -483,7 +483,7 @@ export const progressiveTasks: Task[] = [
   },
   {
     id: 46,
-    title: "Vergebung & innerer Frieden",
+    title: "Vergebung und innerer Frieden",
     description: "Befreie dich von alter Groll-Energie, um Raum für neuen Lebensmut zu schaffen.",
     tips: [
       "Denke an jemanden, über den du dich geärgert hast, und nimm den Schmerz wahr.",

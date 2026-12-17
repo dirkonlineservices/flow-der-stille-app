@@ -93,7 +93,7 @@ export const AdventskalenderPopupModal: React.FC<AdventskalenderPopupModalProps>
         className="relative w-full max-w-xl bg-[#F5F5F0] border border-[#8A9A8A]/40 rounded-3xl p-5 sm:p-6 shadow-2xl text-left text-[#3D3B35] select-none overscroll-contain"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Dekorativer Lichtschein in Salbeigrün & Warmgold */}
+        {/* Dekorativer Lichtschein in Salbeigrün und Warmgold */}
         <div className="absolute -top-20 -right-20 w-44 h-44 bg-[#8A9A8A]/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute -bottom-20 -left-20 w-44 h-44 bg-[#C8A96E]/15 rounded-full blur-3xl pointer-events-none" />
 

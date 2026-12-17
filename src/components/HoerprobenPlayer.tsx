@@ -59,7 +59,7 @@ export function HoerprobenPlayer({ produkt, variant = 'compact', showProductLink
       return 79;
     }
     if (produkt?.id === 'rauhnaechte' || (produkt?.titel && produkt.titel.toLowerCase().includes('rauhn'))) {
-      return 62; // Nach 1:02 Min. Hinweis direkt ins Vorwort & Meditation
+      return 62; // Nach 1:02 Min. Hinweis direkt ins Vorwort und Meditation
     }
     const dur = Number(produkt?.dauer) || 0;
     if (dur > 0 && dur < 90) {

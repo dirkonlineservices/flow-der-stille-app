@@ -71,7 +71,7 @@ export function GamificationRadar() {
   return (
     <div className="bg-[var(--color-bg-card)] rounded-3xl border border-[var(--color-border-main)] shadow-sm p-6 sm:p-8 space-y-6">
       
-      {/* Header mit Titel & Aktionen */}
+      {/* Header mit Titel und Aktionen */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-[var(--color-border-main)]/70">
         <div className="flex items-center gap-3">
           <div className="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
@@ -80,7 +80,7 @@ export function GamificationRadar() {
           <div>
             <div className="flex items-center gap-2">
               <h3 className="text-xl sm:text-2xl font-serif font-bold text-[var(--color-text-main)]">
-                52-Wochen Gamification Radar &amp; Alarm
+                52-Wochen Gamification Radar und Alarm
               </h3>
               <span className="text-[10px] bg-amber-500/20 text-amber-700 dark:text-amber-300 px-2 py-0.5 rounded-full font-bold uppercase tracking-wider">
                 Live-Monitor
@@ -211,7 +211,7 @@ export function GamificationRadar() {
               <span className="text-xs font-bold text-emerald-700 dark:text-emerald-400">Phase 1 (Woche 1–13)</span>
               <span className="text-sm font-bold">{stats?.phaseCounts.phase1 || 0} User</span>
             </div>
-            <p className="text-[10px] text-[var(--color-text-muted)] mt-1">Fundament der Ruhe &amp; Wahrnehmung</p>
+            <p className="text-[10px] text-[var(--color-text-muted)] mt-1">Fundament der Ruhe und Wahrnehmung</p>
           </div>
 
           <div className="p-3 bg-[var(--color-bg-card)] rounded-xl border border-[var(--color-border-main)]">
@@ -219,7 +219,7 @@ export function GamificationRadar() {
               <span className="text-xs font-bold text-blue-700 dark:text-blue-400">Phase 2 (Woche 14–26)</span>
               <span className="text-sm font-bold">{stats?.phaseCounts.phase2 || 0} User</span>
             </div>
-            <p className="text-[10px] text-[var(--color-text-muted)] mt-1">Emotionale Balance &amp; Resilienz</p>
+            <p className="text-[10px] text-[var(--color-text-muted)] mt-1">Emotionale Balance und Resilienz</p>
           </div>
 
           <div className="p-3 bg-[var(--color-bg-card)] rounded-xl border border-[var(--color-border-main)]">
@@ -227,7 +227,7 @@ export function GamificationRadar() {
               <span className="text-xs font-bold text-amber-700 dark:text-amber-400">Phase 3 (Woche 27–39)</span>
               <span className="text-sm font-bold">{stats?.phaseCounts.phase3 || 0} User</span>
             </div>
-            <p className="text-[10px] text-[var(--color-text-muted)] mt-1">Vertiefte Achtsamkeit &amp; Reflexion</p>
+            <p className="text-[10px] text-[var(--color-text-muted)] mt-1">Vertiefte Achtsamkeit und Reflexion</p>
           </div>
 
           <div className="p-3 bg-[var(--color-bg-card)] rounded-xl border border-[var(--color-border-main)]">
@@ -309,7 +309,7 @@ export function GamificationRadar() {
         </div>
       </div>
 
-      {/* 5. Alle Nutzer & Detail-Fortschritt einsehen (Aufklappbar) */}
+      {/* 5. Alle Nutzer und Detail-Fortschritt einsehen (Aufklappbar) */}
       <div className="pt-2">
         <button
           onClick={() => setShowUserList(!showUserList)}

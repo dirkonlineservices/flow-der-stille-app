@@ -111,7 +111,7 @@ const MENSCH_SEIN_CHAPTERS: FormattedAudiobookChapter[] = [
   { 
     id: 'ch3', 
     number: 'Kapitel 3',
-    title: 'In die Tiefe tauchen | Schatten & alte Muster', 
+    title: 'In die Tiefe tauchen | Schatten und alte Muster', 
     subtitle: 'Alte Glaubenssätze erkennen und liebevoll transformieren',
     startTime: 1250, 
     formattedTime: '20:50',
@@ -120,7 +120,7 @@ const MENSCH_SEIN_CHAPTERS: FormattedAudiobookChapter[] = [
   { 
     id: 'ch4', 
     number: 'Kapitel 4',
-    title: 'Die innere Ausrichtung | Klarheit, Willenskraft & Wege', 
+    title: 'Die innere Ausrichtung | Klarheit, Willenskraft und Wege', 
     subtitle: 'Den inneren Kompass neu justieren und fokussieren',
     startTime: 1776, 
     formattedTime: '29:36',
@@ -129,7 +129,7 @@ const MENSCH_SEIN_CHAPTERS: FormattedAudiobookChapter[] = [
   { 
     id: 'ch5', 
     number: 'Kapitel 5',
-    title: 'Die große Ausrichtung | Sehnsucht & Freiheit', 
+    title: 'Die große Ausrichtung | Sehnsucht und Freiheit', 
     subtitle: 'Den eigenen Herzensweg mutig und frei beschreiten',
     startTime: 2295, 
     formattedTime: '38:15',
@@ -138,7 +138,7 @@ const MENSCH_SEIN_CHAPTERS: FormattedAudiobookChapter[] = [
   { 
     id: 'ch6', 
     number: 'Kapitel 6',
-    title: 'Die Heimkehr ins Herz | Kraft bündeln & Wirken', 
+    title: 'Die Heimkehr ins Herz | Kraft bündeln und Wirken', 
     subtitle: 'Ganz bei dir ankommen und aus dem Herzen leben',
     startTime: 2815, 
     formattedTime: '46:55',
@@ -159,7 +159,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
   {
     "id": "hinweis",
     "number": "Hinweis",
-    "title": "Rechtlicher Hinweis & Urhebervermerk",
+    "title": "Rechtlicher Hinweis und Urhebervermerk",
     "subtitle": "Wichtige rechtliche Orientierung vor Beginn der Seelenreisen",
     "startTime": 0,
     "formattedTime": "00:00",
@@ -205,7 +205,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
     "id": "ch3",
     "number": "3. Nacht • Med. 4",
     "title": "3. Rauhnacht: Friggas Spinnrad (März)",
-    "subtitle": "Meditation: Herzöffnung & Vergebung | Krafttier: Schwan am Urdbrunnen",
+    "subtitle": "Meditation: Herzöffnung und Vergebung | Krafttier: Schwan am Urdbrunnen",
     "startTime": 3116,
     "formattedTime": "51:56",
     "duration": "11:20 Min."
@@ -213,7 +213,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
   {
     "id": "ch4",
     "number": "4. Nacht • Med. 5",
-    "title": "4. Rauhnacht: Hel & Hüterin der Schatten (April)",
+    "title": "4. Rauhnacht: Hel und Hüterin der Schatten (April)",
     "subtitle": "Meditation: Hels Tor der Wandlung | Krafttier: Schlange der Häutung",
     "startTime": 3796,
     "formattedTime": "01:03:16",
@@ -250,7 +250,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
     "id": "ch8",
     "number": "8. Nacht • Med. 9",
     "title": "8. Rauhnacht: Thors Hammer (August)",
-    "subtitle": "Meditation: Thors Blitz & Mjölnir | Krafttier: Ziegenbock Tanngrisnir",
+    "subtitle": "Meditation: Thors Blitz und Mjölnir | Krafttier: Ziegenbock Tanngrisnir",
     "startTime": 6808,
     "formattedTime": "01:53:28",
     "duration": "12:42 Min."
@@ -258,7 +258,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
   {
     "id": "ch9",
     "number": "9. Nacht • Med. 10",
-    "title": "9. Rauhnacht: Skuld & das Runenweben (September)",
+    "title": "9. Rauhnacht: Skuld und das Runenweben (September)",
     "subtitle": "Meditation: Skulds Runen der Zukunft | Krafttier: Falke Vedrfölnir",
     "startTime": 7570,
     "formattedTime": "02:06:10",
@@ -268,7 +268,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
     "id": "ch10",
     "number": "10. Nacht • Med. 11",
     "title": "10. Rauhnacht: Odins Speer des Fokus (Oktober)",
-    "subtitle": "Meditation: Odins Speer des Fokus | Krafttier: Raben Hugin & Munin",
+    "subtitle": "Meditation: Odins Speer des Fokus | Krafttier: Raben Hugin und Munin",
     "startTime": 8255,
     "formattedTime": "02:17:35",
     "duration": "11:04 Min."
@@ -277,7 +277,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
     "id": "ch11",
     "number": "11. Nacht • Med. 12",
     "title": "11. Rauhnacht: Das Ahnengedenken (November)",
-    "subtitle": "Meditation: Der Kreis der Ahnen | Krafttier: Wölfe Geri & Freki",
+    "subtitle": "Meditation: Der Kreis der Ahnen | Krafttier: Wölfe Geri und Freki",
     "startTime": 8919,
     "formattedTime": "02:28:39",
     "duration": "12:34 Min."
@@ -295,7 +295,7 @@ const RAUHNAECHTE_CHAPTERS: FormattedAudiobookChapter[] = [
     "id": "outro_rauhnaechte",
     "number": "Abschluss",
     "title": "Rückkehr ins neue Jahr",
-    "subtitle": "Vollendung des heiligen Kreises & Dank",
+    "subtitle": "Vollendung des heiligen Kreises und Dank",
     "startTime": 10486,
     "formattedTime": "02:54:46",
     "duration": "4:14 Min."
@@ -698,7 +698,7 @@ export default function AudiobookPage() {
             </div>
           )}
 
-          {/* Details & Primary Play / Buy Button */}
+          {/* Details und Primary Play / Buy Button */}
           <div className="flex flex-col gap-4 text-center md:text-left flex-1">
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 text-[var(--accent)] text-xs font-semibold uppercase tracking-wider">
@@ -785,7 +785,7 @@ export default function AudiobookPage() {
                   </div>
                 </>
               ) : (
-                /* Fall 2: Produkt NOCH NICHT GEKAUFT -> Kauf-Button & 90s Hörprobe */
+                /* Fall 2: Produkt NOCH NICHT GEKAUFT -> Kauf-Button und 90s Hörprobe */
                 <>
                   <Link
                       to={`/ruhe-shop#product-${productData?.id || productId}`}
@@ -856,18 +856,18 @@ export default function AudiobookPage() {
             <div className="flex items-center gap-2.5 text-left">
               <Sparkles size={16} className="text-[var(--accent)] shrink-0" />
               <span>
-                <strong>Hintergrund, Rituale & News:</strong> Alle 13 Stationen, Krafttiere und Räucheranleitungen findest du auf unserer Themenseite.
+                <strong>Hintergrund, Rituale und News:</strong> Alle 13 Stationen, Krafttiere und Räucheranleitungen findest du auf unserer Themenseite.
               </span>
             </div>
             <Link
               to="/rauhnaechte-vorschau"
               className="px-3.5 py-1.5 rounded-xl bg-[var(--accent)] text-[var(--on-accent)] font-semibold whitespace-nowrap hover:bg-[var(--accent-hover)] transition-colors shrink-0"
             >
-              Zur Themenseite & News →
+              Zur Themenseite und News →
             </Link>
           </div>
         )}
-        {/* Chapters Overview: Harmonisches & synchrones Layout */}
+        {/* Chapters Overview: Harmonisches und synchrones Layout */}
         <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[var(--border)] pb-4">
             <div>
@@ -973,7 +973,7 @@ export default function AudiobookPage() {
           </div>
         </div>
 
-        {/* Protection & Quality Note */}
+        {/* Protection und Quality Note */}
         <div className="p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] text-xs text-[var(--text-muted)] flex items-start gap-3">
           <ShieldCheck size={20} className="text-[var(--accent)] shrink-0 mt-0.5" />
           <div className="space-y-1">

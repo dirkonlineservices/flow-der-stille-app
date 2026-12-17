@@ -1,8 +1,8 @@
 import { getSupabase } from './supabaseClient';
 
 /**
- * adminSecurity.ts – Sicherheits- & Verifizierungs-Engine für den Admin-Bereich
- * Unterstützt Biometrie (Fingerabdruck / Face ID via WebAuthn) & 6-stellige Admin-PIN.
+ * adminSecurity.ts – Sicherheits- und Verifizierungs-Engine für den Admin-Bereich
+ * Unterstützt Biometrie (Fingerabdruck / Face ID via WebAuthn) und 6-stellige Admin-PIN.
  */
 
 // Gehashte Admin-Master-PINs für das Team (Dirk, Jacqueline, Lisa)

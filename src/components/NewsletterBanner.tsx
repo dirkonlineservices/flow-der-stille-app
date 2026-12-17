@@ -187,7 +187,7 @@ export default function NewsletterBanner({ variant }: NewsletterBannerProps) {
         onSubmit={handleSubmit}
         className="flex flex-col lg:flex-row items-center justify-between gap-4"
       >
-        {/* Linke Seite: Icon & Text */}
+        {/* Linke Seite: Icon und Text */}
         <div className="flex items-center gap-3.5 w-full lg:w-auto text-left">
           <div className="w-10 h-10 rounded-xl bg-[var(--accent)]/15 text-[var(--accent)] flex items-center justify-center shrink-0">
             <Mail size={20} />
@@ -202,7 +202,7 @@ export default function NewsletterBanner({ variant }: NewsletterBannerProps) {
           </div>
         </div>
 
-        {/* Rechte Seite: E-Mail-Feld & Button */}
+        {/* Rechte Seite: E-Mail-Feld und Button */}
         <div className="flex flex-col sm:flex-row items-center gap-2.5 w-full lg:w-auto flex-1 lg:justify-end">
           <div className="relative w-full sm:w-64">
             <input

@@ -59,7 +59,7 @@ export default function AdminUnlock() {
   // Tab-Steuerung: 'stats' | 'unlock' | 'update'
   const [activeTab, setActiveTab] = useState<'stats' | 'unlock' | 'update'>('stats');
 
-  // 1. Rollen- & Autorisierungsstatus
+  // 1. Rollen- und Autorisierungsstatus
   const [authChecking, setAuthChecking] = useState(true);
   const [isAdmin, setIsAdmin] = useState(false);
   const [adminRole, setAdminRole] = useState<string | null>(null);
@@ -77,7 +77,7 @@ export default function AdminUnlock() {
   });
   const [loadingStats, setLoadingStats] = useState(false);
 
-  // 3. Produkte aus Supabase & Mehrfachauswahl
+  // 3. Produkte aus Supabase und Mehrfachauswahl
   const [products, setProducts] = useState<ProductItem[]>([]);
   const [loadingProducts, setLoadingProducts] = useState(false);
   const [selectedProductIds, setSelectedProductIds] = useState<string[]>([]);
@@ -143,7 +143,7 @@ export default function AdminUnlock() {
         if (isAdminSessionVerified()) {
           setIsSessionUnlocked(true);
         }
-        // Nach erfolgreicher Autorisierung Daten & Statistiken laden
+        // Nach erfolgreicher Autorisierung Daten und Statistiken laden
         loadProductsAndConfig();
         loadAdminStats();
       } else {
@@ -165,7 +165,7 @@ export default function AdminUnlock() {
     try {
       const supabase = getSupabase();
       
-      // 1. Alle Profile abfragen (inkl. Registrierungsdatum & Rollen)
+      // 1. Alle Profile abfragen (inkl. Registrierungsdatum und Rollen)
       const { data: allProfiles, error: profError } = await supabase
         .from('profiles')
         .select('id, email, first_name, last_name, full_name, rolle, is_premium, created_at, updated_at, premium_type')
@@ -215,7 +215,7 @@ export default function AdminUnlock() {
   }
 
   // ============================================================================
-  // PRODUKTE & APP-CONFIG LADEN
+  // PRODUKTE und APP-CONFIG LADEN
   // ============================================================================
   async function loadProductsAndConfig() {
     setLoadingProducts(true);
@@ -327,7 +327,7 @@ export default function AdminUnlock() {
   }
 
   // ============================================================================
-  // NUTZER AUSWÄHLEN & SEINE BESTEHENDEN FREISCHALTUNGEN LADEN
+  // NUTZER AUSWÄHLEN und SEINE BESTEHENDEN FREISCHALTUNGEN LADEN
   // ============================================================================
   async function handleSelectUser(selected: UserProfile) {
     setSelectedUser(selected);
@@ -505,7 +505,7 @@ export default function AdminUnlock() {
         ]);
       });
 
-      // Formular & Käufe aktualisieren
+      // Formular und Käufe aktualisieren
       loadPurchasesForUser(targetUser.id);
       loadAdminStats();
       setSelectedProductIds([]);
@@ -519,7 +519,7 @@ export default function AdminUnlock() {
   }
 
   // ============================================================================
-  // RENDERING: LADE- & ZUGRIFFSPRÜFUNG
+  // RENDERING: LADE- und ZUGRIFFSPRÜFUNG
   // ============================================================================
   if (authChecking) {
     return (
@@ -553,7 +553,7 @@ export default function AdminUnlock() {
     );
   }
 
-  // 2. STUFE: BIOMETRIE- & 2-FAKTOR-SCHUTZ (Fingerprint / Face ID / PIN)
+  // 2. STUFE: BIOMETRIE- und 2-FAKTOR-SCHUTZ (Fingerprint / Face ID / PIN)
   if (!isSessionUnlocked) {
     return (
       <div className="py-8 px-4 font-sans min-h-[75vh] flex flex-col justify-center">
@@ -620,7 +620,7 @@ export default function AdminUnlock() {
         </div>
       </div>
 
-      {/* HEADER & TITEL */}
+      {/* HEADER und TITEL */}
       <div>
         <div className="flex items-center gap-3 mb-2">
           <div className="w-12 h-12 rounded-2xl bg-[var(--accent)]/10 text-[var(--accent)] flex items-center justify-center">
@@ -631,7 +631,7 @@ export default function AdminUnlock() {
               Admin-Zentrale
             </h1>
             <p className="text-xs sm:text-sm text-[var(--text-muted)]">
-              Statistiken, Nutzerverwaltung, kostenfreie Freischaltungen &amp; App-Release Steuerung.
+              Statistiken, Nutzerverwaltung, kostenfreie Freischaltungen und App-Release Steuerung.
             </p>
           </div>
         </div>
@@ -648,7 +648,7 @@ export default function AdminUnlock() {
           }`}
         >
           <Users size={16} />
-          <span>Statistiken &amp; Nutzer ({stats.totalUsers})</span>
+          <span>Statistiken und Nutzer ({stats.totalUsers})</span>
         </button>
 
         <button
@@ -676,7 +676,7 @@ export default function AdminUnlock() {
         </button>
       </div>
 
-      {/* FEHLER- & ERFOLGS-BANNER */}
+      {/* FEHLER- und ERFOLGS-BANNER */}
       {errorMessage && (
         <div className="p-4 bg-red-50 dark:bg-red-950/40 text-red-800 dark:text-red-200 rounded-2xl border border-red-200 dark:border-red-800/50 text-xs sm:text-sm flex items-center justify-between gap-3 shadow-xs">
           <div className="flex items-center gap-2.5">
@@ -702,7 +702,7 @@ export default function AdminUnlock() {
       )}
 
       {/* ========================================================================= */}
-      {/* TAB 1: NUTZER & STATISTIKEN                                                */}
+      {/* TAB 1: NUTZER und STATISTIKEN                                                */}
       {/* ========================================================================= */}
       {activeTab === 'stats' && (
         <div className="space-y-6">
@@ -756,7 +756,7 @@ export default function AdminUnlock() {
               </span>
             </div>
 
-            {/* Premium & Käufe */}
+            {/* Premium und Käufe */}
             <div className="bg-[var(--bg-card)] p-5 rounded-3xl border border-[var(--border)] shadow-xs relative overflow-hidden">
               <div className="flex items-center justify-between mb-2">
                 <span className="text-xs font-semibold text-[var(--text-muted)] uppercase tracking-wider">Freigeschaltet</span>
@@ -768,12 +768,12 @@ export default function AdminUnlock() {
                 {loadingStats ? <Loader2 size={24} className="animate-spin" /> : stats.totalPurchasesCount}
               </div>
               <span className="text-[11px] text-[var(--text-muted)] mt-1 block">
-                Käufe &amp; Geschenke in <code>kaeufe</code>
+                Käufe und Geschenke in <code>kaeufe</code>
               </span>
             </div>
           </div>
 
-          {/* 52-Wochen Gamification Radar & Alarm */}
+          {/* 52-Wochen Gamification Radar und Alarm */}
           <GamificationRadar />
 
           {/* NEUESTE REGISTRIERUNGEN TABELLE */}
@@ -885,7 +885,7 @@ export default function AdminUnlock() {
       )}
 
       {/* ========================================================================= */}
-      {/* TAB 2: PRODUKTE FREISCHALTEN & ROLLEN                                      */}
+      {/* TAB 2: PRODUKTE FREISCHALTEN und ROLLEN                                      */}
       {/* ========================================================================= */}
       {activeTab === 'unlock' && (
         <form onSubmit={handleUnlockProducts} className="space-y-6">

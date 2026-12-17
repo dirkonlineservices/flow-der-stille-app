@@ -86,7 +86,7 @@ export function AdminWelcomeModal() {
             <X size={18} />
           </button>
 
-          {/* Deko & Badge */}
+          {/* Deko und Badge */}
           <div className="flex flex-col items-center text-center space-y-4">
             <div className="w-16 h-16 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shadow-inner">
               <ShieldCheck size={36} />
@@ -112,7 +112,7 @@ export function AdminWelcomeModal() {
               </div>
               <ul className="list-disc list-inside space-y-1 pl-1">
                 <li>Beliebige Produkte für Nutzer kostenfrei freischalten</li>
-                <li>Benutzerprofile & Freischaltungen einsehen</li>
+                <li>Benutzerprofile und Freischaltungen einsehen</li>
                 <li>Schnellzugriff über das Burger-Menü (»Mehr«)</li>
               </ul>
             </div>

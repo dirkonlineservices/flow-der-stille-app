@@ -332,7 +332,7 @@ export const AdventskalenderPage: React.FC = () => {
         </div>
       )}
 
-      {/* ─── HERO BEREICH: HELL & RUHIG IN SALBEIGRÜN / BEIGE ──────────────── */}
+      {/* ─── HERO BEREICH: HELL und RUHIG IN SALBEIGRÜN / BEIGE ──────────────── */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#8A9A8A]/20 via-[#F5F5F0] to-[#F5F5F0] pt-10 sm:pt-14 pb-12 sm:pb-16 md:py-20 px-3.5 sm:px-6 border-b border-[#E3E1D9]">
         <div className="absolute -top-32 -right-32 w-[28rem] h-[28rem] rounded-full bg-[#8A9A8A]/20 blur-3xl pointer-events-none" />
         <div className="absolute -bottom-32 -left-24 w-[24rem] h-[24rem] rounded-full bg-[#C8A96E]/15 blur-3xl pointer-events-none" />
@@ -415,7 +415,7 @@ export const AdventskalenderPage: React.FC = () => {
         </div>
       </section>
 
-      {/* ─── HAUPTBEREICH: 24-TÜRCHEN-RASTER (SALBEIGRÜN & WARMES BEIGE) ───── */}
+      {/* ─── HAUPTBEREICH: 24-TÜRCHEN-RASTER (SALBEIGRÜN und WARMES BEIGE) ───── */}
       <section className="max-w-6xl mx-auto px-3.5 sm:px-6 pt-6 sm:pt-8 pb-4 sm:pb-6">
         <div className="mb-6 sm:mb-8 text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
           <div>
@@ -886,7 +886,7 @@ export const AdventskalenderPage: React.FC = () => {
                 </div>
               )}
 
-              {/* Gewinnspiel-Interaktion & Fristen */}
+              {/* Gewinnspiel-Interaktion und Fristen */}
               {activeDay.category === 'gewinnspiel' && (
                 <div className="rounded-2xl bg-gradient-to-br from-[#C8A96E]/20 via-[#C8A96E]/10 to-white border border-[#C8A96E]/40 p-5 sm:p-6 space-y-4">
                   <div>

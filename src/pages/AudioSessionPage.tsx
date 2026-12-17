@@ -126,7 +126,7 @@ export default function AudioSessionPage() {
   const category = productData?.kategorie || (resolvedId.includes('meditation') ? 'Meditation' : 'Selbsthypnose');
   const priceDisplay = isFreeProduct ? '100% Kostenfrei' : (productData?.preis ? `${productData.preis} €` : '1,99 €');
 
-  // Meta „ViewContent“: einmal pro Produkt, sobald die Produktdaten geladen sind (Retargeting & Optimierung)
+  // Meta „ViewContent“: einmal pro Produkt, sobald die Produktdaten geladen sind (Retargeting und Optimierung)
   useEffect(() => {
     if (!productData?.id) return;
     trackMetaViewContent({
@@ -237,7 +237,7 @@ export default function AudioSessionPage() {
             )}
           </div>
 
-          {/* Details & Beschreibung */}
+          {/* Details und Beschreibung */}
           <div className="space-y-3.5 text-center md:text-left flex-1 min-w-0">
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 text-[var(--accent)] text-xs font-semibold uppercase tracking-wider">
@@ -254,7 +254,7 @@ export default function AudioSessionPage() {
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-[#5F6F5F]/15 text-[#3F4F3F] dark:text-[#C9D1C6] text-xs font-semibold">
                     <Lock size={12} />
-                    <span>{isFreeProduct ? 'Gratis nach Registrierung (Wert: 1,99&nbsp;€)' : `Einmalig ${priceDisplay} • Kein Abo`}</span>
+                    <span>{isFreeProduct ? 'Gratis nach Registrierung (Wert: 1,99\u00a0€)' : `Einmalig ${priceDisplay} • Kein Abo`}</span>
                   </span>
                   {!isFreeProduct && (
                     <Link
@@ -294,12 +294,12 @@ export default function AudioSessionPage() {
           </div>
         </div>
 
-        {/* 2. AUDIO PLAYER BEREICH (Schlank, modern & einladend) */}
+        {/* 2. AUDIO PLAYER BEREICH (Schlank, modern und einladend) */}
         <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md space-y-5">
           <div className="border-b border-[var(--border)] pb-3 flex items-center justify-between">
             <h3 className="font-serif font-semibold text-lg text-[var(--text-main)] flex items-center gap-2">
               <Headphones size={18} className="text-[var(--accent)]" />
-              <span>{hasFullAccess ? 'Deine Audio-Sitzung' : 'Hörprobe & Freischaltung'}</span>
+              <span>{hasFullAccess ? 'Deine Audio-Sitzung' : 'Hörprobe und Freischaltung'}</span>
             </h3>
 
             {isFreeProduct && user && (
@@ -420,7 +420,7 @@ export default function AudioSessionPage() {
           )}
         </div>
 
-        {/* 3. AUSFÜHRLICHE ERKLÄRUNG ZUR NUTZUNG & VORBEREITUNG */}
+        {/* 3. AUSFÜHRLICHE ERKLÄRUNG ZUR NUTZUNG und VORBEREITUNG */}
         <div className="bg-[var(--bg-card)] rounded-3xl p-6 sm:p-8 border border-[var(--border)] shadow-md space-y-6">
           <div className="border-b border-[var(--border)] pb-3">
             <h3 className="font-serif font-semibold text-xl text-[var(--text-main)] flex items-center gap-2">
@@ -455,7 +455,7 @@ export default function AudioSessionPage() {
               </p>
             </div>
 
-            {/* Schritt 3: Augen schließen & Atmen */}
+            {/* Schritt 3: Augen schließen und Atmen */}
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2.5 text-[var(--accent)] font-bold text-xs uppercase tracking-wide">
                 <Wind size={16} />
@@ -466,7 +466,7 @@ export default function AudioSessionPage() {
               </p>
             </div>
 
-            {/* Schritt 4: Smartphone & Flugmodus */}
+            {/* Schritt 4: Smartphone und Flugmodus */}
             <div className="p-4 sm:p-5 rounded-2xl bg-[var(--bg-alt)] border border-[var(--border)] space-y-2">
               <div className="flex items-center gap-2.5 text-[var(--accent)] font-bold text-xs uppercase tracking-wide">
                 <Smartphone size={16} />

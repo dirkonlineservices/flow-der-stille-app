@@ -31,7 +31,7 @@ const HYPNOSES: HypnosisItem[] = [
   {
     id: 'selbsthypnose_besser_und_erholsamer_schlaf',
     title: 'Selbsthypnose: Tiefer und erholsamer Schlaf',
-    subtitle: 'Gedankenkarussell stoppen & sanft in die Tiefschlafphase gleiten',
+    subtitle: 'Gedankenkarussell stoppen und sanft in die Tiefschlafphase gleiten',
     duration: '12:54 Min.',
     isFree: true,
     cover: '/images/products/cover_schlaf.jpg',
@@ -40,33 +40,33 @@ const HYPNOSES: HypnosisItem[] = [
   },
   {
     id: 'selbshypnose_mehr_selbsbewusstsein_&_inneres_vertrauen',
-    title: 'Selbsthypnose: Mehr Selbstbewusstsein & Inneres Vertrauen',
-    subtitle: 'Selbstzweifel auflösen & eine ruhige innere Stärke verankern',
+    title: 'Selbsthypnose: Mehr Selbstbewusstsein und Inneres Vertrauen',
+    subtitle: 'Selbstzweifel auflösen und eine ruhige innere Stärke verankern',
     duration: '15:30 Min.',
-    price: '1,99&nbsp;€',
+    price: '1,99\u00a0€',
     cover: '/images/products/cover_vertrauen.jpg',
     description: 'Echtes Selbstvertrauen ist nicht laut. Es ist eine unerschütterliche Ruhe in dir selbst. Verankere den Glauben an deine Fähigkeiten tief in deinem Unterbewusstsein.',
-    focusTag: 'Innere Stärke & Gelassenheit'
+    focusTag: 'Innere Stärke und Gelassenheit'
   },
   {
     id: 'selbsthypnose_fokus&konzentration',
-    title: 'Selbsthypnose: Fokus & Absolute Konzentration',
-    subtitle: 'Mentale Zerstreuung beenden & mühelos in den Flow-Zustand kommen',
+    title: 'Selbsthypnose: Fokus und Absolute Konzentration',
+    subtitle: 'Mentale Zerstreuung beenden und mühelos in den Flow-Zustand kommen',
     duration: '15:41 Min.',
     price: '1,99 €',
     cover: '/images/products/cover_fokus.jpg',
     description: 'Schalte das permanente Grundrauschen aus. Diese Sitzung bündelt deine Aufmerksamkeit und lässt dich anspruchsvolle Aufgaben mit Leichtigkeit und Klarheit bewältigen.',
-    focusTag: 'Klarheit & Produktivität'
+    focusTag: 'Klarheit und Produktivität'
   },
   {
     id: 'selbsthypnose_ernaehrung',
-    title: 'Selbsthypnose: Gesunde Ernährung & Aktiver Lebensstil',
-    subtitle: 'Heißhunger mindern & die intuitive Lust auf Wohlbefinden stärken',
+    title: 'Selbsthypnose: Gesunde Ernährung und Aktiver Lebensstil',
+    subtitle: 'Heißhunger mindern und die intuitive Lust auf Wohlbefinden stärken',
     duration: '14:07 Min.',
     price: '1,99 €',
     cover: '/images/products/cover_ernaehrung.jpg',
     description: 'Veränderung ohne Quälerei und Verzicht: Richte deine unbewussten Gewohnheiten neu aus, sodass gesunde Entscheidungen sich ganz natürlich und leicht anfühlen.',
-    focusTag: 'Körpergefühl & Balance'
+    focusTag: 'Körpergefühl und Balance'
   }
 ];
 
@@ -156,7 +156,7 @@ export default function HypnosisLanding() {
             const cur = audioRef.current.currentTime;
             setCurrentTime(cur);
 
-            // Für nicht eingeloggte Nutzer: Stopp bei Sekunde 45 & Registrierungs-Modal
+            // Für nicht eingeloggte Nutzer: Stopp bei Sekunde 45 und Registrierungs-Modal
             if (!user && cur >= GUEST_PREVIEW_LIMIT) {
               audioRef.current.pause();
               audioRef.current.currentTime = GUEST_PREVIEW_LIMIT;
@@ -217,7 +217,7 @@ export default function HypnosisLanding() {
               <CheckCircle2 size={14} className="text-[var(--accent)]" /> Sofort im Web abspielbar
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={14} className="text-[var(--accent)]" /> 100% Werbe- & Abofrei
+              <CheckCircle2 size={14} className="text-[var(--accent)]" /> 100% Werbe- und Abofrei
             </span>
           </div>
         </div>

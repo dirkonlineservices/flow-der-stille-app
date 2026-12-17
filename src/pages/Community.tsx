@@ -32,7 +32,7 @@ export default function Community() {
   const communitySchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Geschützte Hörer-Community & Social Media | Flow der Stille",
+    "name": "Geschützte Hörer-Community und Social Media | Flow der Stille",
     "description": "Die geschützte Community von Flow der Stille für registrierte Hörer. Folge uns auf Facebook und Instagram für tägliche Achtsamkeits-Impulse.",
     "url": "https://flow-der-stille.de/community"
   };
@@ -217,7 +217,7 @@ export default function Community() {
           </section>
         )}
 
-        {/* ─── ÖFFENTLICHE SOCIAL-MEDIA KANÄLE: FACEBOOK & INSTAGRAM ─── */}
+        {/* ─── ÖFFENTLICHE SOCIAL-MEDIA KANÄLE: FACEBOOK und INSTAGRAM ─── */}
         <section className="bg-gradient-to-br from-[var(--bg-card)] to-[var(--bg-alt)] border border-[var(--border)] rounded-3xl p-6 sm:p-8 shadow-sm space-y-4">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
             <div className="space-y-1">

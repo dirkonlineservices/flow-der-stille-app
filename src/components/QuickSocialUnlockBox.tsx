@@ -243,7 +243,7 @@ export default function QuickSocialUnlockBox({
         </button>
       </div>
 
-      {/* Transparenter Haftungsausschluss & Kenntnisnahme bei der 1-Klick-Registrierung */}
+      {/* Transparenter Haftungsausschluss und Kenntnisnahme bei der 1-Klick-Registrierung */}
       <div className="mt-3 p-2.5 rounded-xl bg-[var(--bg-alt)]/70 border border-[var(--border)] text-[11px] text-[var(--text-muted)] space-y-1 text-left">
         <div className="flex items-center gap-1.5 font-semibold text-[var(--text-main)]">
           <ShieldCheck size={14} className="text-[#344034] dark:text-[#C9D1C6] shrink-0" />

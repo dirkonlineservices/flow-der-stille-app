@@ -6,7 +6,7 @@ import './index.css';
 import { logSupabaseEnvStatus } from './lib/verifySupabaseEnv';
 import { initConsentState } from './lib/tracking';
 
-// Client-side environment verification for Supabase credentials & Google Consent Mode init
+// Client-side environment verification for Supabase credentials and Google Consent Mode init
 logSupabaseEnvStatus();
 initConsentState();
 

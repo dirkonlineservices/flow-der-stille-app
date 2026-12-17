@@ -43,9 +43,9 @@ export const FriendInviteWidget: React.FC = () => {
   const referralCode = getPersonalizedRefCode(user);
   const referralLink = `${baseDomain}/register?ref=${referralCode}`;
 
-  const shareText = `Entdecke Flow der Stille für geführte Meditationen, Entspannung & Achtsamkeit 🌿 Über meinen persönlichen Link kannst du dich direkt anmelden:`;
+  const shareText = `Entdecke Flow der Stille für geführte Meditationen, Entspannung und Achtsamkeit 🌿 Über meinen persönlichen Link kannst du dich direkt anmelden:`;
 
-  const storyText = `Ich nutze aktuell Flow der Stille für tägliche Meditation & tiefes Durchatmen 🌿✨ Probier es aus – über meinen Link gibt's direkten Zugriff: ${referralLink}`;
+  const storyText = `Ich nutze aktuell Flow der Stille für tägliche Meditation und tiefes Durchatmen 🌿✨ Probier es aus – über meinen Link gibt's direkten Zugriff: ${referralLink}`;
 
   const triggerToast = (msg: string) => {
     setToastMessage(msg);
@@ -182,7 +182,7 @@ export const FriendInviteWidget: React.FC = () => {
             <Lock size={20} />
           </div>
           <h3 className="text-xl font-serif text-[var(--color-text-main)] font-medium">
-            Empfehlungs-Link & Community
+            Empfehlungs-Link und Community
           </h3>
         </div>
         
@@ -195,7 +195,7 @@ export const FriendInviteWidget: React.FC = () => {
             to="/login?redirectTo=/?scroll=freunde-werben"
             className="py-3 px-6 rounded-xl bg-[var(--color-accent-primary)] text-[var(--on-accent)] font-semibold text-sm shadow-sm hover:bg-[var(--color-accent-hover)] transition-all flex items-center justify-center gap-2"
           >
-            Anmelden & Teilnehmen
+            Anmelden und Teilnehmen
           </Link>
           <Link
             to="/register?redirectTo=/?scroll=freunde-werben"
@@ -218,7 +218,7 @@ export const FriendInviteWidget: React.FC = () => {
         </div>
       )}
 
-      {/* Haupt-Karte: Personalisierter Empfehlungslink & Brand CI Social Sharing */}
+      {/* Haupt-Karte: Personalisierter Empfehlungslink und Brand CI Social Sharing */}
       <div id="freunde-werben" className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-3xl p-6 md:p-8 shadow-sm text-[var(--color-text-main)]">
         <div className="flex items-center gap-3 mb-3">
           <div className="w-10 h-10 rounded-2xl bg-[var(--color-accent-primary)]/10 text-[var(--color-accent-primary)] flex items-center justify-center">
@@ -226,7 +226,7 @@ export const FriendInviteWidget: React.FC = () => {
           </div>
           <div>
             <h3 className="text-xl font-serif text-[var(--color-text-main)] font-medium">
-              Freunde werben & Empfehlungslink
+              Freunde werben und Empfehlungslink
             </h3>
             <p className="text-xs text-[var(--color-text-muted)] mt-0.5">
               Personalisierter Einladungs-Code: <span className="font-mono font-bold text-[var(--color-accent-primary)]">{referralCode}</span>
@@ -305,7 +305,7 @@ export const FriendInviteWidget: React.FC = () => {
                 {/* 3. Instagram */}
                 <button
                   onClick={handleInstagramShare}
-                  title="Text & Link für Instagram Story kopieren"
+                  title="Text und Link für Instagram Story kopieren"
                   className="py-3 px-3 rounded-xl bg-[var(--color-bg-card)] border border-[var(--color-border-main)] hover:border-[var(--color-accent-primary)] text-[var(--color-text-main)] font-semibold text-xs transition-all flex items-center justify-center gap-2 cursor-pointer shadow-xs group"
                 >
                   <Instagram size={16} className="text-[var(--color-accent-primary)] shrink-0 group-hover:scale-110 transition-transform" />
@@ -337,7 +337,7 @@ export const FriendInviteWidget: React.FC = () => {
         </div>
       </div>
 
-      {/* Reel & Story Vorlage Section */}
+      {/* Reel und Story Vorlage Section */}
       <div className="bg-[var(--color-bg-card)] border border-[var(--color-border-main)] rounded-3xl p-6 md:p-8 shadow-sm text-[var(--color-text-main)]">
         <div className="flex items-center gap-3 mb-3">
           <div className="w-10 h-10 rounded-2xl bg-[#5F6F5F]/15 text-[#4F614F] dark:text-[#C9D1C6] flex items-center justify-center">
@@ -345,7 +345,7 @@ export const FriendInviteWidget: React.FC = () => {
           </div>
           <div>
             <h3 className="text-lg font-serif font-medium">
-              Story & Reel Textvorlage (Instagram / TikTok)
+              Story und Reel Textvorlage (Instagram / TikTok)
             </h3>
             <p className="text-xs text-[var(--color-text-muted)] mt-0.5">
               Fertiger Text zum Posten in deiner Instagram-Story, deinem Reel oder TikTok-Video
@@ -362,7 +362,7 @@ export const FriendInviteWidget: React.FC = () => {
           className="py-3 px-5 rounded-xl border border-[var(--color-border-main)] bg-[var(--color-bg-alt)] hover:border-[var(--color-accent-primary)] text-[var(--color-text-main)] font-semibold text-xs transition-all flex items-center justify-center gap-2 cursor-pointer active:scale-95"
         >
           {copiedStory ? <CheckCircle2 size={16} className="text-[var(--color-accent-primary)]" /> : <Copy size={16} />}
-          <span>{copiedStory ? 'Story-Text kopiert!' : 'Story & Reel Text kopieren'}</span>
+          <span>{copiedStory ? 'Story-Text kopiert!' : 'Story und Reel Text kopieren'}</span>
         </button>
       </div>
 
@@ -373,7 +373,7 @@ export const FriendInviteWidget: React.FC = () => {
             <Heart size={20} />
           </div>
           <h3 className="text-lg font-serif font-medium">
-            Empfehlungen & Dashboard-Inhalte
+            Empfehlungen und Dashboard-Inhalte
           </h3>
         </div>
         <p className="text-sm text-[var(--color-text-muted)] mb-6">

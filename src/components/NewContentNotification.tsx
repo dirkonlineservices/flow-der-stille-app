@@ -1,5 +1,5 @@
 /**
- * NewContentNotification.tsx – Automatischer Hinweis bei neuen Produkten & App-Updates.
+ * NewContentNotification.tsx – Automatischer Hinweis bei neuen Produkten und App-Updates.
  *
  * Liest das neueste Produkt aus Supabase (sortiert nach `created_at`).
  * Wenn der Erstellungs-Zeitpunkt neuer ist als der in `localStorage` gespeicherte Stand,

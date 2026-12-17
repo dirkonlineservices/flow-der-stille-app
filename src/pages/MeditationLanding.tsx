@@ -31,7 +31,7 @@ const MEDITATIONS: MeditationItem[] = [
   {
     id: 'meditation_zur_herzoeffnung',
     title: 'Meditation zur Herzöffnung',
-    subtitle: 'Brustraum weiten, Schutzpanzer lösen & innere Wärme zulassen',
+    subtitle: 'Brustraum weiten, Schutzpanzer lösen und innere Wärme zulassen',
     duration: '16:45 Min.',
     isFree: true,
     cover: '/images/products/cover_herzoeffnung.jpg',
@@ -41,17 +41,17 @@ const MEDITATIONS: MeditationItem[] = [
   {
     id: 'meditation_innere_ruhe',
     title: 'Meditation Innere Ruhe',
-    subtitle: 'Gedanklichen Druck sanft abgeben & wieder festen Boden spüren',
+    subtitle: 'Gedanklichen Druck sanft abgeben und wieder festen Boden spüren',
     duration: '19:10 Min.',
     price: '1,99 €',
     cover: '/images/products/cover_innere_ruhe.jpg',
     description: 'Wenn Reizüberflutung und To-Do-Listen den Kopf einnehmen: Diese Session holt dich in dein natürliches Tempo zurück und verankert Ruhe in deinem Nervensystem.',
-    focusTag: 'Nervensystem & Stressabbau'
+    focusTag: 'Nervensystem und Stressabbau'
   },
   {
     id: 'meditation_inneres_kind',
     title: 'Meditation Inneres Kind',
-    subtitle: 'Bedürfnissen achtsam zuhören & alte Schutzmuster auflösen',
+    subtitle: 'Bedürfnissen achtsam zuhören und alte Schutzmuster auflösen',
     duration: '16:10 Min.',
     price: '1,99 €',
     cover: '/images/products/cover_inneres_kind.jpg',
@@ -66,7 +66,7 @@ const MEDITATIONS: MeditationItem[] = [
     price: '1,99 €',
     cover: '/images/products/cover_herzkompass.jpg',
     description: 'Schenke deinen Empfindungen ungeteilte Aufmerksamkeit. Du löst innere Blockaden und stärkst das Vertrauen in deine eigene Intuition und Wahrheit.',
-    focusTag: 'Klarheit & Selbstverbundenheit'
+    focusTag: 'Klarheit und Selbstverbundenheit'
   }
 ];
 
@@ -156,7 +156,7 @@ export default function MeditationLanding() {
             const cur = audioRef.current.currentTime;
             setCurrentTime(cur);
 
-            // Für nicht eingeloggte Nutzer: Stopp bei Sekunde 45 & Registrierungs-Modal
+            // Für nicht eingeloggte Nutzer: Stopp bei Sekunde 45 und Registrierungs-Modal
             if (!user && cur >= GUEST_PREVIEW_LIMIT) {
               audioRef.current.pause();
               audioRef.current.currentTime = GUEST_PREVIEW_LIMIT;
@@ -217,7 +217,7 @@ export default function MeditationLanding() {
               <CheckCircle2 size={14} className="text-[var(--accent)]" /> Sofort im Web abspielbar
             </span>
             <span className="flex items-center gap-1.5">
-              <CheckCircle2 size={14} className="text-[var(--accent)]" /> 100% Werbe- & Abofrei
+              <CheckCircle2 size={14} className="text-[var(--accent)]" /> 100% Werbe- und Abofrei
             </span>
           </div>
         </div>
@@ -397,7 +397,7 @@ export default function MeditationLanding() {
         </div>
       </section>
 
-      {/* 4. SCHNUPPERÜBUNGEN SEKTION (Atemübungen & PMR) */}
+      {/* 4. SCHNUPPERÜBUNGEN SEKTION (Atemübungen und PMR) */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 bg-[var(--bg-alt)]/40 border-y border-[var(--border)]">
         <div className="max-w-4xl mx-auto space-y-8">
           <div className="text-center space-y-2">
@@ -495,7 +495,7 @@ export default function MeditationLanding() {
               <div className="w-10 h-10 rounded-xl bg-[var(--accent)]/10 text-[var(--accent)] mx-auto flex items-center justify-center">
                 <Moon size={20} />
               </div>
-              <h4 className="font-semibold text-sm text-[var(--text-main)]">Flugmodus & Offline</h4>
+              <h4 className="font-semibold text-sm text-[var(--text-main)]">Flugmodus und Offline</h4>
               <p className="text-xs text-[var(--text-muted)] leading-relaxed">
                 Speichere deine Lieblingsmeditationen direkt in der App. Perfekt für störungsfreie Nächte ohne WLAN.
               </p>

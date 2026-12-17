@@ -14,7 +14,7 @@ export default function Morning() {
         schemaJson={{
           "@context": "https://schema.org",
           "@type": "Article",
-          "headline": "Dein Morgenritual für mehr Klarheit & Vagusnerv-Aktivierung",
+          "headline": "Dein Morgenritual für mehr Klarheit und Vagusnerv-Aktivierung",
           "description": "Anleitung für ein bewusstes Morgenritual mit Vagusnerv-Aktivierung, Tagesintention und geführter Meditation.",
           "author": {
             "@type": "Person",
@@ -80,7 +80,7 @@ export default function Morning() {
           <ul className="space-y-4">
              <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />
-                <span><strong>Licht & Rehydrierung:</strong> Trinke direkt nach dem Aufstehen ein großes Glas lauwarmes Wasser und schaue für 2 Minuten ins Tageslicht.</span>
+                <span><strong>Licht und Rehydrierung:</strong> Trinke direkt nach dem Aufstehen ein großes Glas lauwarmes Wasser und schaue für 2 Minuten ins Tageslicht.</span>
              </li>
              <li className="flex items-start gap-3 text-[var(--text-muted)]">
                 <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-primary)] mt-2 shrink-0" />

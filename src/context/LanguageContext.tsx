@@ -61,7 +61,7 @@ const translations: Translations = {
     'recipes.card.salad.desc': 'Magnesium is crucial for nervous system regulation.',
     'recipes.card.omega.title': 'Omega-3 Bowl',
     'recipes.card.omega.desc': 'Healthy fats support brain health and reduce cortisol.',
-    'recipes.card.tea.title': 'Chamomile & Lavender Tea',
+    'recipes.card.tea.title': 'Chamomile and Lavender Tea',
     'recipes.card.tea.desc': 'Classic calming herbs to soothe the nervous system.',
     'recipes.card.smoothie.title': 'Green Calm Smoothie',
     'recipes.card.smoothie.desc': 'Packed with magnesium and B vitamins.',
@@ -69,7 +69,7 @@ const translations: Translations = {
     'recipes.card.soup.desc': 'Rich in collagen and amino acids.',
     'recipes.card.oats.title': 'Overnight Oats',
     'recipes.card.oats.desc': 'Steady energy release for stable mood.',
-    'recipes.card.water.title': 'Lemon & Cucumber Water',
+    'recipes.card.water.title': 'Lemon and Cucumber Water',
     'recipes.card.water.desc': 'Hydration is key for nervous system function.',
 
     'ingredient.smoothie.spinach': 'Spinach',
@@ -122,7 +122,7 @@ const translations: Translations = {
     'learn.tip.safety.text': 'Social connection, soothing sounds, and nature views tell your amygdala that you are safe.',
 
     // Settings
-    'settings.title': 'Routine & Settings',
+    'settings.title': 'Routine and Settings',
     'settings.subtitle': 'Create a secure environment through consistency.',
     'settings.sleep.title': 'Sleep Schedule',
     'settings.sleep.bedtime': 'Bedtime',
@@ -257,7 +257,7 @@ const translations: Translations = {
     'recipes.card.salad.desc': 'Magnesium ist entscheidend für die Regulierung des Nervensystems.',
     'recipes.card.omega.title': 'Omega-3 Bowl',
     'recipes.card.omega.desc': 'Gesunde Fette unterstützen die Gehirngesundheit und reduzieren Cortisol.',
-    'recipes.card.tea.title': 'Kamillen- & Lavendeltee',
+    'recipes.card.tea.title': 'Kamillen- und Lavendeltee',
     'recipes.card.tea.desc': 'Klassische beruhigende Kräuter zur Besänftigung des Nervensystems.',
     'recipes.card.smoothie.title': 'Grüner Ruhe-Smoothie',
     'recipes.card.smoothie.desc': 'Vollgepackt mit Magnesium und B-Vitaminen.',
@@ -318,7 +318,7 @@ const translations: Translations = {
     'learn.tip.safety.text': 'Soziale Verbindung, beruhigende Klänge und Naturansichten sagen deiner Amygdala, dass du sicher bist.',
 
     // Settings
-    'settings.title': 'Routine & Einstellungen',
+    'settings.title': 'Routine und Einstellungen',
     'settings.subtitle': 'Schaffe Sicherheit durch Beständigkeit.',
     'settings.sleep.title': 'Schlafplan',
     'settings.sleep.bedtime': 'Schlafenszeit',

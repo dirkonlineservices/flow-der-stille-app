@@ -31,40 +31,40 @@ const STATIONS: MeditationStation[] = [
     number: 'Auftakt • Meditation 1',
     date: '21. Dezember',
     month: 'Wintersonnenwende (Julzeit)',
-    title: 'Die Wintersonnenwende | Das Julfeuer & Yggdrasils Wurzeln',
+    title: 'Die Wintersonnenwende | Das Julfeuer und Yggdrasils Wurzeln',
     focus: 'Die dunkelste Nacht ehren, das innere Licht entzünden und sich an den Wurzeln des Weltenbaums erden.',
     animal: 'Der weise Uhu (Blick in die Dunkelheit)',
-    herb: 'Fichtenharz & Wacholderspitzen',
+    herb: 'Fichtenharz und Wacholderspitzen',
     description: 'Der feierliche Auftakt noch vor den eigentlichen 12 Nächten. An der Wintersonnenwende kehrt das Licht zurück. Du steigst hinab zu den uralten Wurzeln von Yggdrasil an den Brunnen Urdars.'
   },
   {
     number: '1. Rauhnacht • Meditation 2',
     date: '24./25. Dezember',
     month: 'Januar (Das Fundament)',
-    title: 'Basis & Urvertrauen | Die Wurzeln des neuen Jahres',
+    title: 'Basis und Urvertrauen | Die Wurzeln des neuen Jahres',
     focus: 'Erdung, Verankerung im Körper, Loslassen von Existenzängsten und Festigung des inneren Fundaments.',
-    animal: 'Die Schneeeule (Klarheit & Schutz)',
-    herb: 'Fichtenharz & Kiefernnadeln',
+    animal: 'Die Schneeeule (Klarheit und Schutz)',
+    herb: 'Fichtenharz und Kiefernnadeln',
     description: 'Die erste geweihte Nacht legt den Grundstein für das gesamte kommende Jahr. Sie steht für den Monat Januar und schenkt dir Stabilität und tiefes Urvertrauen.'
   },
   {
     number: '2. Rauhnacht • Meditation 3',
     date: '25./26. Dezember',
     month: 'Februar (Die innere Stimme)',
-    title: 'Stille & Höheres Selbst | Der Flügelschlag der Intuition',
+    title: 'Stille und Höheres Selbst | Der Flügelschlag der Intuition',
     focus: 'Verbindung mit der eigenen inneren Weisheit, Lauschen in die Stille jenseits des Verstandeslärms.',
-    animal: 'Der stolze Hirsch (Führung & Würde)',
-    herb: 'Wacholderholz & Salbeiblätter',
+    animal: 'Der stolze Hirsch (Führung und Würde)',
+    herb: 'Wacholderholz und Salbeiblätter',
     description: 'Dem Februar zugeordnet, bringt diese Nacht Klärung. Der Hirsch führt dich durch die verschneite Waldlichtung zu deiner eigenen inneren Wahrhaftigkeit.'
   },
   {
     number: '3. Rauhnacht • Meditation 4',
     date: '26./27. Dezember',
     month: 'März (Die Herzöffnung)',
-    title: 'Herzöffnung & Mitgefühl | Die Quelle der Liebe',
+    title: 'Herzöffnung und Mitgefühl | Die Quelle der Liebe',
     focus: 'Alte Kränkungen und Groll sanft erlösen, Selbstliebe und weiche Hingabe ans Leben stärken.',
-    animal: 'Der weiße Schwan (Reinheit & Vergebung)',
-    herb: 'Wilde Rose, Beifuß & Lavendel',
+    animal: 'Der weiße Schwan (Reinheit und Vergebung)',
+    herb: 'Wilde Rose, Beifuß und Lavendel',
     description: 'Die Nacht des Frühlingserwachens (März). Dein Herzchakra wird von alten Schutzpanzern befreit, damit neue Liebe und Freundschaft einströmen dürfen.'
   },
   {
@@ -73,88 +73,88 @@ const STATIONS: MeditationStation[] = [
     month: 'April (Die Transformation)',
     title: 'Auflösung des Alten | Das alchemistische Julfeuer',
     focus: 'Radikales Entrümpeln mentaler und emotionaler Lasten, Wandlung von Begrenzungen in Lebenskraft.',
-    animal: 'Die Schlange (Häutung & Regeneration)',
-    herb: 'Weißer Salbei & Weihrauch',
+    animal: 'Die Schlange (Häutung und Regeneration)',
+    herb: 'Weißer Salbei und Weihrauch',
     description: 'Im Zeichen des Monats April vollzieht sich eine reinigende Wandlung. Was dir nicht mehr dient, wird symbolisch dem heiligen Feuer übergeben.'
   },
   {
     number: '5. Rauhnacht • Meditation 6',
     date: '28./29. Dezember',
-    month: 'Mai (Gemeinschaft & Freundschaft)',
-    title: 'Herzensbande & Treue | Der Kreis der Gefährten',
+    month: 'Mai (Gemeinschaft und Freundschaft)',
+    title: 'Herzensbande und Treue | Der Kreis der Gefährten',
     focus: 'Echtes Miteinander, heilsame Beziehungen und die Verbundenheit mit Seelenverwandten stärken.',
-    animal: 'Der treue Wolf (Loyalität & Rudelkraft)',
-    herb: 'Lindenblüten & Quendel (Wilder Thymian)',
+    animal: 'Der treue Wolf (Loyalität und Rudelkraft)',
+    herb: 'Lindenblüten und Quendel (Wilder Thymian)',
     description: 'Zugeordnet dem Wonnemonat Mai. Diese Seelenreise stärkt dein soziales Band und öffnet den Raum für Menschen, die dich in deinem wahren Wesen erkennen.'
   },
   {
     number: '6. Rauhnacht • Meditation 7',
     date: '29./30. Dezember',
-    month: 'Juni (Ahnenkraft & Bereinigung)',
+    month: 'Juni (Ahnenkraft und Bereinigung)',
     title: 'Der Segen der Ahnen | Die Kraft der Generationen',
     focus: 'Dank an die Vorfahren, Erlösung vererbter Bürden und Empfang des uralten Familiensegens.',
-    animal: 'Der Höhlenbär (Urmut & Erdverbundenheit)',
-    herb: 'Myrrhe, Engelwurz & Wacholder',
+    animal: 'Der Höhlenbär (Urmut und Erdverbundenheit)',
+    herb: 'Myrrhe, Engelwurz und Wacholder',
     description: 'Mitte des Jahreszyklus (Juni). Du betrittst den Kreis der Ahnen und empfängst deren unerschütterliche Kraft für deinen eigenen Lebensweg.'
   },
   {
     number: '7. Rauhnacht • Meditation 8',
     date: '30./31. Dezember',
-    month: 'Juli (Gefühlsreichtum & Lebensfreude)',
+    month: 'Juli (Gefühlsreichtum und Lebensfreude)',
     title: 'Auf der Brücke Bifröst | Das Farbenspiel der Gefühle',
     focus: 'Freude, Schöpferkraft, Leichtigkeit und die Versöhnung aller inneren Gemütszustände.',
     animal: 'Der goldene Hahn Gullinkambi (Erwachen)',
-    herb: 'Johanniskraut & Ringelblume',
+    herb: 'Johanniskraut und Ringelblume',
     description: 'Der Hochsommermonat Juli lädt ein zur puren Lebensfreude. Auf der schimmernden Regenbogenbrücke Bifröst verbinden sich Himmel und Erde.'
   },
   {
     number: '8. Rauhnacht • Meditation 9',
     date: '31. Dez. / 01. Jan.',
-    month: 'August (Urkraft & Neubeginn)',
-    title: 'Thors Hammer | Entschlusskraft & Manifestation',
+    month: 'August (Urkraft und Neubeginn)',
+    title: 'Thors Hammer | Entschlusskraft und Manifestation',
     focus: 'Die Schwellennacht zum neuen bürgerlichen Jahr. Willenskraft bündeln, klare Grenzen setzen.',
     animal: 'Der gehörnte Bock Tanngrisnir (Ausdauer)',
-    herb: 'Meisterwurz & Alantwurzel',
+    herb: 'Meisterwurz und Alantwurzel',
     description: 'An der Schwelle von Alt zu Neu (August). Mit Thors Blitz und dem heiligen Hammer Mjöllnir schlägst du einen Funken für deinen wahrhaftigen Lebensweg.'
   },
   {
     number: '9. Rauhnacht • Meditation 10',
     date: '01./02. Januar',
-    month: 'September (Zukunft & Schicksalsfäden)',
+    month: 'September (Zukunft und Schicksalsfäden)',
     title: 'Skulds Runen | Das Weben der Zukunft',
     focus: 'Blick auf das Schicksal, Erkennen göttlicher Synchronizitäten und bewusste Lebensgestaltung.',
     animal: 'Der Himmelsfalke Vedrfölnir (Weitblick)',
-    herb: 'Eichenmistel & Beifußspitzen',
+    herb: 'Eichenmistel und Beifußspitzen',
     description: 'Der September steht für die Norn Skuld. In dieser Meditation darfst du die goldenen Schicksalsfäden deines neuen Jahres bewusst mitweben.'
   },
   {
     number: '10. Rauhnacht • Meditation 11',
     date: '02./03. Januar',
     month: 'Oktober (Geistige Klarheit)',
-    title: 'Odins Speer des Fokus | Konzentration & Weisheit',
+    title: 'Odins Speer des Fokus | Konzentration und Weisheit',
     focus: 'Überwindung von Zerstreuung und Zweifel, scharfe Ausrichtung auf deine wahren Lebensziele.',
-    animal: 'Die Raben Hugin (Gedanke) & Munin (Erinnerung)',
-    herb: 'Kiefernharz & Rosmarin',
+    animal: 'Die Raben Hugin (Gedanke) und Munin (Erinnerung)',
+    herb: 'Kiefernharz und Rosmarin',
     description: 'Dem Monat Oktober zugeordnet. Die beiden Raben Odins schenken dir den klaren Blick aus der Vogelperspektive auf alle Lebensbereiche.'
   },
   {
     number: '11. Rauhnacht • Meditation 12',
     date: '03./04. Januar',
-    month: 'November (Loslassen & Wandlung)',
-    title: 'Das Ahnengedenken | Friede mit dem Werden & Vergehen',
+    month: 'November (Loslassen und Wandlung)',
+    title: 'Das Ahnengedenken | Friede mit dem Werden und Vergehen',
     focus: 'Tiefer Seelenfrieden mit Vergänglichkeit, Versöhnung mit Verlusten und Vertrauen in den ewigen Kreislauf.',
-    animal: 'Die Wölfe Geri & Freki (Unbeirrbarkeit)',
-    herb: 'Holunderholz & Weihrauch',
+    animal: 'Die Wölfe Geri und Freki (Unbeirrbarkeit)',
+    herb: 'Holunderholz und Weihrauch',
     description: 'Der November erinnert an den Übergang. Eine meditative Einkehr voller Sanftmut, die dich spüren lässt, dass keine Energie im Kosmos je verloren geht.'
   },
   {
     number: '12. Rauhnacht • Meditation 13',
     date: '04./05. Januar',
-    month: 'Dezember (Vollendung & Segen)',
+    month: 'Dezember (Vollendung und Segen)',
     title: 'Frau Holle schüttelt das Tor | Der ewige Segen',
     focus: 'Integration aller 12 Nächte, Vollendung des Reifeprozesses und Empfang des Segens für das ganze Jahr.',
     animal: 'Der weiße Hirsch von Yggdrasil (Reines Licht)',
-    herb: 'Styrax, Weihrauch & Fichtenharz',
+    herb: 'Styrax, Weihrauch und Fichtenharz',
     description: 'Die krönende 12. Rauhnacht vollendet den Kreis. Frau Holle schüttelt ihr Segensbett und lässt weiße Kristalle des Friedens über dein Leben rieseln.'
   }
 ];
@@ -381,7 +381,7 @@ export default function RauhnaechtePreviewPage() {
             <span>Jetzt vorab verfügbar • Höre hinein, wann immer es für dich stimmig ist</span>
           </div>
 
-          {/* Haupttitel & Subline */}
+          {/* Haupttitel und Subline */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             <div className="lg:col-span-7 space-y-4 text-left">
@@ -492,7 +492,7 @@ export default function RauhnaechtePreviewPage() {
                 <span>Kostenlose Hörprobe</span>
               </div>
               <h3 className="font-serif font-bold text-lg sm:text-xl text-[var(--text-main)]">
-                Rechtlicher Hinweis & Vorwort
+                Rechtlicher Hinweis und Vorwort
               </h3>
               <p className="text-xs text-[var(--text-muted)]">
                 Gesprochen von Lisa Ragusa • Einstimmung auf die schamanische Seelenreise
@@ -539,25 +539,25 @@ export default function RauhnaechtePreviewPage() {
 
           {currentTime >= PREVIEW_LIMIT && (
             <div className="mt-4 p-3 rounded-xl bg-[var(--bg-alt)] border border-[var(--border)] text-xs text-[var(--text-muted)] text-center">
-              Die Hörprobe ist beendet. Sichere dir das vollständige Hörbuch mit allen 13 Meditationen für 9,99&nbsp;€ oder trage dich unten für News & Impulse ein.
+              Die Hörprobe ist beendet. Sichere dir das vollständige Hörbuch mit allen 13 Meditationen für 9,99&nbsp;€ oder trage dich unten für News und Impulse ein.
             </div>
           )}
 
         </div>
       </div>
 
-      {/* NEU: E-Mail Benachrichtigung & News-Eintragung */}
+      {/* NEU: E-Mail Benachrichtigung und News-Eintragung */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 mt-12 sm:mt-16">
         <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-[var(--bg-card)] via-[var(--bg-card)] to-[var(--bg-alt)] border border-[var(--border)] shadow-lg text-left relative overflow-hidden">
           
           <div className="max-w-2xl space-y-3 relative z-10">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[var(--accent)]/15 border border-[var(--accent)]/30 text-[var(--accent)] text-xs font-semibold uppercase tracking-wider">
               <Mail size={13} />
-              <span>Rauhnächte-News & Begleit-Impulse</span>
+              <span>Rauhnächte-News und Begleit-Impulse</span>
             </div>
 
             <h3 className="font-serif font-bold text-xl sm:text-2xl text-[var(--text-main)]">
-              Bleibe informiert & erhalte heilsame Impulse
+              Bleibe informiert und erhalte heilsame Impulse
             </h3>
 
             <p className="text-xs sm:text-sm text-[var(--text-muted)] leading-relaxed">
@@ -598,7 +598,7 @@ export default function RauhnaechtePreviewPage() {
                     ) : (
                       <>
                         <Mail size={16} />
-                        <span>Für News & Impulse eintragen</span>
+                        <span>Für News und Impulse eintragen</span>
                       </>
                     )}
                   </button>
@@ -715,7 +715,7 @@ export default function RauhnaechtePreviewPage() {
 
       </div>
 
-      {/* Schamanischer Hintergrund & Weltenbaum Yggdrasil */}
+      {/* Schamanischer Hintergrund und Weltenbaum Yggdrasil */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 mt-14 sm:mt-20">
         <div className="p-6 sm:p-10 rounded-3xl bg-[var(--bg-card)] border border-[var(--border)] shadow-md text-left space-y-6">
           <div className="space-y-2">
