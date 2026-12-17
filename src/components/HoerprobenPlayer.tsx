@@ -186,7 +186,7 @@ export function HoerprobenPlayer({ produkt, variant = 'compact', showProductLink
               <span className="text-xs sm:text-sm font-semibold text-[var(--text-main)] leading-snug">
                 Kostenlose Klangprobe:
               </span>
-              <span className="font-serif italic font-normal text-xs sm:text-sm text-[var(--text-muted)] truncate max-w-[180px] sm:max-w-none">
+              <span className="font-serif italic font-normal text-xs sm:text-sm text-[var(--text-muted)] leading-snug break-words min-w-0">
                 {produkt.titel}
               </span>
               {startTime > 0 && (

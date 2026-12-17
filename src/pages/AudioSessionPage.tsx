@@ -124,7 +124,11 @@ export default function AudioSessionPage() {
   const title = productData?.titel || 'Selbsthypnose: Tiefer und erholsamer Schlaf';
   const description = productData?.beschreibung || 'Gedankenkarussell abschalten: Gleite durch sanfte Trance-Impulse in eine schwere, wohlige Tiefenentspannung und regenerierenden Schlaf.';
   const category = productData?.kategorie || (resolvedId.includes('meditation') ? 'Meditation' : 'Selbsthypnose');
-  const priceDisplay = isFreeProduct ? '100% Kostenfrei' : (productData?.preis ? `${productData.preis} €` : '1,99 €');
+  // Preis mit Komma und geschütztem Leerzeichen, damit das Euro-Zeichen nie allein umbricht
+  const priceNumber = Number(String(productData?.preis ?? '').replace(',', '.'));
+  const priceDisplay = isFreeProduct
+    ? '100% Kostenfrei'
+    : `${(Number.isFinite(priceNumber) && priceNumber > 0 ? priceNumber : 1.99).toFixed(2).replace('.', ',')}\u00a0€`;
 
   // Meta „ViewContent“: einmal pro Produkt, sobald die Produktdaten geladen sind (Retargeting und Optimierung)
   useEffect(() => {
